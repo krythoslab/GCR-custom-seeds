@@ -217,22 +217,6 @@
         "category": "FA"
       }
     ],
-    "cataloguePastSeasons": {
-      "1": [
-        {
-          "year": 2025,
-          "category": "FA",
-          "teamId": 1,
-          "races": 22,
-          "position": 1,
-          "points": 452,
-          "wins": 9,
-          "podiums": 15,
-          "poles": 11,
-          "fastestLaps": 6
-        }
-      ]
-    },
     "teamPastSeasons": {
       "1": [
         {
