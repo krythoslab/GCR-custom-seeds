@@ -20,6 +20,10 @@ The validator is scoped to `2026_all_generations.json` and checks:
 - Formula A engine references and the Rage, McLovin and Audas works-engine constraints.
 - Starting summary IDs, historical award references and pre-career driver season rows.
 
+## Executed structural audit
+
+The committed JSON was independently re-read and checked after the final feeder-calendar correction. Results: 265 unique driver IDs; 22/22/30 occupied FA/FB/FC seats; 189 retired/legacy records; two free agents; 11/11/10 teams; 23 unique rounds; six sprint weekends; 14 FB weekends; nine FC weekends; valid engine references; and the three works-engine constraints satisfied.
+
 ## Importer status
 
 No claim is made that the game importer has accepted the file. The validator is a project-side structural check; only importing the JSON through Grand Chelem Racing can confirm the private importer accepts every field.
