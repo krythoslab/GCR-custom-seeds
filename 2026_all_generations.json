@@ -618,6 +618,14 @@
       },
       {
         "year": 1960,
+        "type": "RUNNER_UP",
+        "winnerId": 328,
+        "teamId": 49,
+        "value": 34,
+        "category": "FA"
+      },
+      {
+        "year": 1960,
         "type": "TEAM_CHAMPION",
         "winnerId": 49,
         "teamId": 49,
@@ -2118,6 +2126,14 @@
         "winnerId": 152,
         "teamId": 8,
         "value": 14,
+        "category": "FA"
+      },
+      {
+        "year": 1992,
+        "type": "RUNNER_UP",
+        "winnerId": 178,
+        "teamId": 8,
+        "value": 56,
         "category": "FA"
       },
       {
@@ -22505,17 +22521,183 @@
       "age": 72,
       "status": "RETIRED",
       "firstName": "Riccardo",
-      "lastName": "Paletti",
-      "pastSeasons": [],
-      "code": "PAL",
-      "careerStats": {
-        "FA": {
-          "races": 2,
+      "lastName": "Patrese",
+      "pastSeasons": [
+        {
+          "year": 1977,
+          "races": 9,
+          "position": 19,
+          "points": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1978,
+          "races": 14,
+          "position": 12,
+          "points": 11,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1979,
+          "races": 14,
+          "position": 19,
+          "points": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1980,
+          "races": 14,
+          "position": 9,
+          "points": 7,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1981,
+          "races": 15,
+          "position": 11,
+          "points": 10,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 1,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1982,
+          "races": 15,
+          "position": 10,
+          "points": 21,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 0,
+          "fastestLaps": 2
+        },
+        {
+          "year": 1983,
+          "races": 15,
+          "position": 9,
+          "points": 13,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 1,
+          "fastestLaps": 1
+        },
+        {
+          "year": 1984,
+          "races": 16,
+          "position": 13,
+          "points": 8,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1986,
+          "races": 16,
+          "position": 17,
+          "points": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1987,
+          "races": 16,
+          "position": 13,
+          "points": 6,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1988,
+          "races": 16,
+          "position": 11,
+          "points": 8,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
           "fastestLaps": 0,
-          "points": 0,
+          "teamId": 8
+        },
+        {
+          "year": 1989,
+          "races": 16,
+          "position": 3,
+          "points": 40,
+          "wins": 0,
+          "podiums": 6,
+          "poles": 1,
+          "fastestLaps": 1,
+          "teamId": 8
+        },
+        {
+          "year": 1990,
+          "races": 16,
+          "position": 7,
+          "points": 23,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 4,
+          "teamId": 8
+        },
+        {
+          "year": 1991,
+          "races": 16,
+          "position": 3,
+          "points": 53,
+          "wins": 2,
+          "podiums": 8,
+          "poles": 4,
+          "fastestLaps": 2,
+          "teamId": 8
+        },
+        {
+          "year": 1992,
+          "races": 16,
+          "position": 2,
+          "points": 56,
+          "wins": 1,
+          "podiums": 9,
+          "poles": 1,
+          "fastestLaps": 3,
+          "teamId": 8
+        },
+        {
+          "year": 1993,
+          "races": 16,
+          "position": 5,
+          "points": 20,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
+          "fastestLaps": 0
+        }
+      ],
+      "code": "PAT",
+      "careerStats": {
+        "FA": {
+          "races": 256,
+          "wins": 6,
+          "podiums": 37,
+          "poles": 8,
+          "fastestLaps": 13,
+          "points": 281,
           "sprintWins": 0,
           "grandChelems": 0,
           "championships": 0
@@ -25888,7 +26070,152 @@
     {
       "catalogueId": 328,
       "age": 89,
-      "status": "RETIRED"
+      "status": "RETIRED",
+      "firstName": "Bruce",
+      "lastName": "McLaren",
+      "code": "MCL",
+      "careerStats": {
+        "FA": {
+          "races": 100,
+          "wins": 4,
+          "podiums": 27,
+          "poles": 0,
+          "fastestLaps": 3,
+          "points": 196.5,
+          "sprintWins": 0,
+          "grandChelems": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 1959,
+          "races": 7,
+          "position": 6,
+          "points": 16.5,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 0,
+          "fastestLaps": 1,
+          "teamId": 49
+        },
+        {
+          "year": 1960,
+          "races": 8,
+          "position": 2,
+          "points": 34,
+          "wins": 1,
+          "podiums": 6,
+          "poles": 0,
+          "fastestLaps": 1,
+          "teamId": 49
+        },
+        {
+          "year": 1961,
+          "races": 8,
+          "position": 8,
+          "points": 11,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 49
+        },
+        {
+          "year": 1962,
+          "races": 9,
+          "position": 3,
+          "points": 27,
+          "wins": 1,
+          "podiums": 5,
+          "poles": 0,
+          "fastestLaps": 1,
+          "teamId": 49
+        },
+        {
+          "year": 1963,
+          "races": 10,
+          "position": 6,
+          "points": 17,
+          "wins": 0,
+          "podiums": 3,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 49
+        },
+        {
+          "year": 1964,
+          "races": 10,
+          "position": 7,
+          "points": 13,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 49
+        },
+        {
+          "year": 1965,
+          "races": 10,
+          "position": 9,
+          "points": 10,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 49
+        },
+        {
+          "year": 1966,
+          "races": 4,
+          "position": 16,
+          "points": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1967,
+          "races": 9,
+          "position": 14,
+          "points": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1968,
+          "races": 11,
+          "position": 5,
+          "points": 22,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1969,
+          "races": 9,
+          "position": 3,
+          "points": 26,
+          "wins": 0,
+          "podiums": 3,
+          "poles": 0,
+          "fastestLaps": 0
+        },
+        {
+          "year": 1970,
+          "races": 3,
+          "position": 14,
+          "points": 6,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0
+        }
+      ]
     },
     {
       "catalogueId": 329,
