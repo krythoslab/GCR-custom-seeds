@@ -20,3 +20,49 @@ CUSTOMIZATION FILE — overrides only; invalid values silently skipped; never ch
 LOGO PACK — ZIP/RAR; exactly one manifest.json <=256 KB; format "gcr-logo-pack", version 1; teams/engines/series/ima map ids to relative paths (/ separator, no leading /, no ..); ids must exist in career (unknown id rejects whole pack); PNG/JPEG/WebP (.png/.jpg/.jpeg/.webp), each <=10 MB, archive <=100 MB; game trims transparent margins, caps longest side at 128 px, 90% display for wide logos (>=1.5:1) else 80%; at least one image must match (case-insensitive).
 
 MOST IMPORTANT RULES: schemaVersion 5; plain JSON no comments; only known exact field names/case; startYear 1950-2200; calendar 1-40 unique trackIds; FA 2-20 teams with two seats 0-1 each; engineId in engineManufacturers + works rules; extraCatalogue ids 900000-999999; extraEngineManufacturers ids mod-*; each driver catalogueId once, exactly one seat or status; age 14-100, attributes 0-100; all ids must exist in catalogue/career.
+
+
+## Importer feedback correction — Max Vroomstappen (catalogue ID 1)
+
+A real GCR import attempt rejected the original flat object at
+`career.catalogueCareerStats.1.races`. The seed's existing driver-level
+`careerStats` records are grouped by series (`FA`, `FB`, `FC`), so the
+catalogue-level record has been changed to the same per-series shape:
+
+```json
+"catalogueCareerStats": {
+  "1": {
+    "FA": {
+      "races": 233,
+      "wins": 71,
+      "poles": 48,
+      "podiums": 127,
+      "fastestLaps": 36,
+      "points": 3444.5,
+      "championships": 4
+    }
+  }
+}
+```
+
+The seed starts in 2026, so these are Max Verstappen's Formula 1 career totals
+through the end of 2025, not totals including the 2026 season. Catalogue ID 1
+is Max Vroomstappen, the GCR catalogue's fictionalised Max Verstappen entry.
+
+Research cross-checks:
+- F1 official driver profile (career totals as currently published):
+  https://www.formula1.com/en/drivers/max-verstappen
+- 2025 career totals through the end of 2025 (233 starts, 71 wins, 127 podiums,
+  48 poles, 36 fastest laps, 3,444.5 points, four titles):
+  https://gpracingstats.com/drivers/max-verstappen/
+- 2025 sprint record (13 sprint wins through 2025):
+  https://gpracingstats.com/drivers/max-verstappen/sprint/
+- F1 official 2025 classification:
+  https://www.fia.com/events/fia-formula-one-world-championship/season-2025/2025-classifications
+
+Schema interpretation: the importer error establishes that the old flat
+`races` property was invalid at the catalogue-ID level. The per-series
+nesting is inferred from the accepted driver-level `careerStats` structure
+already present in this seed. It still requires confirmation by a fresh GCR
+import. The validator now checks this inferred nesting and non-negative
+numeric values; it is not a substitute for the GCR importer.
