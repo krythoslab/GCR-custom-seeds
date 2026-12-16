@@ -116,7 +116,7 @@
         "trackId": 23,
         "contractEndYear": 2030,
         "isSprintWeekend": false,
-        "hasFormulaBWeekend": false,
+        "hasFormulaBWeekend": true,
         "hasFormulaCWeekend": true
       },
       {
@@ -130,7 +130,7 @@
         "trackId": 26,
         "contractEndYear": 2030,
         "isSprintWeekend": false,
-        "hasFormulaBWeekend": true,
+        "hasFormulaBWeekend": false,
         "hasFormulaCWeekend": false
       },
       {
