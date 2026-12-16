@@ -16,7 +16,7 @@ Key schema points applied to `2026_all_generations.json`:
 
 ## Seed design
 
-The seed starts in 2026 and contains the complete 2026 Formula A grid, the full 2026 F2 and F3 season-opening grids, two free agents, and 189 retired/legacy drivers. The calendar contains 23 rounds and assigns the 14 F2 and 9 F3 weekends according to their 2026 schedules.
+The seed starts in 2026 and contains the complete 2026 Formula A grid, the full 2026 F2 and F3 season-opening grids, two free agents, and 263 retired/legacy drivers. The calendar contains 23 rounds and assigns the 14 F2 and 9 F3 weekends according to their 2026 schedules.
 
 The 2025 past-season rows are limited to the top three F1 drivers, whose season results were cross-checked. No lifetime totals or season results are invented for the remaining historical drivers.
 
