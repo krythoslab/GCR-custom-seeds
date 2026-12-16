@@ -87,3 +87,38 @@ The researched lifetime figures are preserved in this report only, not
 misrepresented as accepted seed fields. Reintroduce catalogue career totals
 only after the exact field schema is confirmed from the official guide or a
 known-good seed/export.
+
+
+## Follow-up importer result — cataloguePastSeasons
+
+The next GCR import rejected
+`career.cataloguePastSeasons.1[].category`. The report's earlier
+documentation described the cataloguePastSeasons map only as keyed by
+catalogue ID; it did not establish its row schema. The `category` field was
+copied from the documented driver-level `pastSeasons` shape without proof
+that catalogue-level rows share that schema.
+
+To avoid another unsupported field-name guess, the optional
+`career.cataloguePastSeasons` property has been removed from the reference
+seed. The Max Vroomstappen 2025 season record that was removed is preserved
+below for later restoration once the catalogue-level schema is established:
+
+```json
+{
+  "year": 2025,
+  "category": "FA",
+  "teamId": 1,
+  "races": 22,
+  "position": 1,
+  "points": 452,
+  "wins": 9,
+  "podiums": 15,
+  "poles": 11,
+  "fastestLaps": 6
+}
+```
+
+The lifetime statistics and this 2025 season record remain research/reference
+data in this report; they are not currently serialized into unsupported seed
+fields. The next import should establish whether the importer progresses past
+this optional section.
