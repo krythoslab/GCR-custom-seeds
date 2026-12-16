@@ -104,7 +104,7 @@ The catalogue's driving attributes, development values, preferred-car-style valu
 
 ## External championship research
 
-- The 2025 Formula 1 championship concluded with Lando Norris as Drivers' Champion and McLaren as Constructors' Champion.
+- The 2026 Formula 1 official final standings were used as a cross-check of the real-world identities of the catalogue's active Formula A drivers. These 2026 results were not written as pre-career history because this seed starts in 2026.\n- The 2025 Formula 1 championship concluded with Lando Norris as Drivers' Champion and McLaren as Constructors' Champion.
 - 2025 F1 top-three season records used in driver history:
   - Max Verstappen: 24 starts, P2, 421 points, 8 wins, 15 podiums, 8 poles, 3 fastest laps.
   - Lando Norris: 24 starts, P1, 423 points, 7 wins, 18 podiums, 7 poles, 6 fastest laps.
@@ -150,7 +150,7 @@ This is a manual structural review, not an execution of the game's private impor
 
 ## Research references
 
-- [Formula 1 — 2025 Drivers' Standings](https://www.formula1.com/en/results/2025/drivers)
+- [Formula 1 — 2026 Drivers' Standings](https://www.formula1.com/en/results/2026/drivers)\n- [Formula 1 — 2025 Drivers' Standings](https://www.formula1.com/en/results/2025/drivers)
 - [2025 F1 season statistics](https://f1pitwall.com/2025/drivers)
 - [Max Verstappen — 2025 season record](https://www.planetf1.com/driver/max-verstappen/standings/2025)
 - [Max Verstappen — career statistics through 2025](https://gpracingstats.com/drivers/max-verstappen/)
