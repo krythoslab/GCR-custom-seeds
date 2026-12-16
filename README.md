@@ -2,7 +2,7 @@
 
 The active custom career seed is **[2026_all_generations.json](2026_all_generations.json)**.
 
-It contains the complete 2026 Formula A grid, the full 2026 FIA Formula 2 and Formula 3 opening grids, and a 189-driver retired/legacy Formula A pool.
+It contains the complete 2026 Formula A grid, the full 2026 FIA Formula 2 and Formula 3 opening grids, and a 263-driver retired/legacy Formula A pool.
 
 - [Roster research and catalogue ID mapping](ROSTER_RESEARCH.md)
 - [Seed summary](SEED_SUMMARY.md)
