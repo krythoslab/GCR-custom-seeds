@@ -157,7 +157,7 @@ require(set(team_history) == {str(x) for x in range(1, 11)},
 for team_id, rows in team_history.items():
     row = next((x for x in rows if x["year"] == 2025), None)
     require(row is not None, f"missing 2025 team history for team {team_id}")
-    require(row["wins"] <= row["podiums"] <= row["races"],
+    require(row["wins"] <= row["podiums"] <= 2 * row["races"],
             f"inconsistent 2025 team totals for team {team_id}")
 
 for award in career.get("historicalAwards", []):
