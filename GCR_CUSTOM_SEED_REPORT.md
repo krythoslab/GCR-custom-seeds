@@ -12,7 +12,7 @@ Key schema points applied to `2026_all_generations.json`:
 - `drivers[].pastSeasons` is the documented location for season history belonging to drivers instantiated in `drivers`.
 - `career.catalogueCareerStats` and `career.cataloguePastSeasons` are reserved for catalogue drivers not instantiated in `drivers`; they are not used here.
 - Formula A has two seats per team. Formula B/C capacities are declared by each junior team's `driverCount`.
-- Engine suppliers must be listed in `FA.engineManufacturers`; the Rage Bull, McLovin and Audas works-engine constraints are respected.
+- Engine suppliers must be listed in `FA.engineManufacturers`; the active Rage Bull and Audas works-engine constraints are respected. The McLovin works supplier is not declared; the McLovin team uses Mercury, matching the 2026 Mercedes-powered McLaren entry.
 
 ## Seed design
 
