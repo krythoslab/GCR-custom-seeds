@@ -21984,7 +21984,8 @@
         }
       },
       "superLicencePoints": 40,
-      "rookie": false
+      "rookie": false,
+      "status": "FREE_AGENT"
     },
     {
       "catalogueId": 174,
@@ -24940,7 +24941,6 @@
     {
       "catalogueId": 288,
       "age": 19,
-      "status": "RETIRED",
       "seat": {
         "series": "FB",
         "teamId": 103,
@@ -24948,7 +24948,11 @@
         "salaryMEur": 0.7,
         "yearsRemaining": 1,
         "startSeason": 1
-      }
+      },
+      "firstName": "Emerson",
+      "lastName": "Fittipaldi",
+      "code": "FIT",
+      "countryCode": "BR"
     },
     {
       "catalogueId": 289,
