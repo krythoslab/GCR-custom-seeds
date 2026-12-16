@@ -246,6 +246,12 @@ Everything except `catalogueId` and `seat`/`status` is optional; omitted fields 
 
 **Note:** Drivers in a Formula B seat lose 2 points in each driving attribute when the career is built. Write them slightly above the desired on-screen level. The game shows attributes on a 0–20 scale: 5 points in the file = 1 point on screen.
 
+### 6.5 Reference-seed junior grid
+
+The reference seed fills every Formula B and Formula C seat on day one. Formula B has nine seats across teams 101–104 (capacities 2, 2, 3, 2); Formula C has six seats across teams 201–203 (capacity 2 each). Official junior drivers are drawn from the 2026 entries in the Drivers catalogue. Custom catalogue driver 900001 is instantiated in an FC seat; defining a driver in extraCatalogue alone does not place that driver in the career roster.
+
+The standalone validate_seed.py checks seat coverage, unique driver identities, custom-driver instantiation, and selected historical-event invariants. It is a project-side validator, not a substitute for GCR's importer.
+
 ## 7. History
 
 All history is optional. It fills statistics, records, and award pages from day one.
@@ -309,7 +315,7 @@ Scripted events during the career. Each needs a unique id (text, up to 120 chara
 - `title`, `description`, `beforeLabel`, `afterLabel`: text.
 - `mode`: `STANDARD` or `ENGINE_REGULATION`.
 - `winningChoice`: `FOR` (change comes in) or `AGAINST` (it does not).
-- The vote must change its rule away from the value in force; a vote to keep a rule as-is is refused.
+- The proposal in `regulationChanges` must differ from the rule currently in force. `winningChoice: FOR` adopts the proposal; `AGAINST` rejects it and leaves the current rule unchanged.
 
 **Vote frequency rules:**
 - At most two standard votes a year, or one in a year with an engine formula vote.
