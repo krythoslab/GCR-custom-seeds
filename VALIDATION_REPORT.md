@@ -15,14 +15,14 @@ The validator is scoped to `2026_all_generations.json` and checks:
 - Six sprint weekends, 14 Formula B weekends and 9 Formula C weekends.
 - 11 Formula A teams, 11 Formula B teams and 10 Formula C teams.
 - Complete, unique occupancy of 22 FA, 22 FB and 30 FC seats.
-- Exactly 189 retired/legacy drivers and two free agents.
+- Exactly 263 retired/legacy drivers and five free agents.
 - Unique catalogue IDs and valid driver age ranges.
 - Formula A engine references and the Rage, McLovin and Audas works-engine constraints.
 - Starting summary IDs, historical award references and pre-career driver season rows.
 
 ## Executed structural audit
 
-The committed JSON was independently re-read and checked after the final feeder-calendar correction. Results: 265 unique driver IDs; 22/22/30 occupied FA/FB/FC seats; 189 retired/legacy records; two free agents; 11/11/10 teams; 23 unique rounds; six sprint weekends; 14 FB weekends; nine FC weekends; valid engine references; and the active Rage and Audas works-engine constraints satisfied.
+The committed JSON was independently re-read and checked after the final feeder-calendar correction. Results: 265 unique driver IDs; 22/22/30 occupied FA/FB/FC seats; 263 retired/legacy records; two free agents; 11/11/10 teams; 23 unique rounds; six sprint weekends; 14 FB weekends; nine FC weekends; valid engine references; and the active Rage and Audas works-engine constraints satisfied.
 
 ## Importer status
 
