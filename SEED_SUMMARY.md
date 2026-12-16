@@ -19,7 +19,7 @@
   - Formula B: 14 rounds
   - Formula C: 9 rounds
   - Sprint weekends: 6
-- File size: approximately 79 KB, well below the 10 MB limit.
+- File size: approximately 77 KB, well below the 10 MB limit.
 
 ## Grid research
 
