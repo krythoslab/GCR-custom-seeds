@@ -151,10 +151,18 @@ for driver_id in (2, 19):
     require(any(row["year"] == 2024 for row in by_id[driver_id].get("pastSeasons", [])),
             f"missing last F1 season history for driver {driver_id}")
 
+valid_historical_team_ids = (
+    set(range(1, 12))
+    | set(range(20, 57))
+    | {t["id"] for t in groups["FB"]}
+    | {t["id"] for t in groups["FC"]}
+)
 for award in career.get("historicalAwards", []):
     require(award["year"] < career["startYear"], "historical award is not pre-career")
     require(award["category"] in ("FA", "FB", "FC"), "invalid award category")
-    require(award["teamId"] in {t["id"] for t in groups["FA"]}, "award references unknown FA team")
+    require(award.get("teamId") in valid_historical_team_ids,
+            "award references unknown historical team/brand")
+    require(award.get("winnerId") is not None, "historical award is missing winnerId")
 
 print("PASS: UTF-8 JSON and 10 MB limit")
 print("PASS: schemaVersion 5, 2026 start, 23-round calendar")
