@@ -6,25 +6,117 @@
   "career": {
     "startYear": 2026,
     "summary": {
-      "currentChampionDriverId": 1,
-      "bestDriverIds": [1, 5, 9],
-      "bestTeamIds": [1, 2, 3]
+      "currentChampionDriverId": 7,
+      "bestDriverIds": [
+        7,
+        1,
+        8
+      ],
+      "bestTeamIds": [
+        4,
+        3,
+        1
+      ]
     },
     "calendar": [
-      {"trackId": 1, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": true, "hasFormulaCWeekend": false},
-      {"trackId": 2, "contractEndYear": 2030, "isSprintWeekend": true, "hasFormulaBWeekend": false, "hasFormulaCWeekend": true},
-      {"trackId": 3, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": true, "hasFormulaCWeekend": false},
-      {"trackId": 4, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": false, "hasFormulaCWeekend": true},
-      {"trackId": 5, "contractEndYear": 2030, "isSprintWeekend": true, "hasFormulaBWeekend": true, "hasFormulaCWeekend": false},
-      {"trackId": 6, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": false, "hasFormulaCWeekend": false},
-      {"trackId": 7, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": true, "hasFormulaCWeekend": false},
-      {"trackId": 8, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": false, "hasFormulaCWeekend": true},
-      {"trackId": 9, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": true, "hasFormulaCWeekend": false},
-      {"trackId": 10, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": false, "hasFormulaCWeekend": false},
-      {"trackId": 11, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": true, "hasFormulaCWeekend": false},
-      {"trackId": 12, "contractEndYear": 2030, "isSprintWeekend": true, "hasFormulaBWeekend": false, "hasFormulaCWeekend": true},
-      {"trackId": 13, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": false, "hasFormulaCWeekend": false},
-      {"trackId": 14, "contractEndYear": 2030, "isSprintWeekend": false, "hasFormulaBWeekend": true, "hasFormulaCWeekend": false}
+      {
+        "trackId": 1,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 2,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 3,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 4,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 5,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 6,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 7,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 8,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 9,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 10,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 11,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 12,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 13,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 14,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      }
     ],
     "regulations": {
       "qualifyingFormat": "KNOCKOUT_15_10",
@@ -34,22 +126,34 @@
       "sprintPointsSystem": "TOP8_STANDARD",
       "driverNumberSystem": "DRIVER_CHOICE",
       "summerBreak": "OFF",
-      "qualifying": {"polePositionPoints": 2},
+      "qualifying": {
+        "polePositionPoints": 2
+      },
       "engine": {
         "architecture": "V6",
         "technology": "TURBO",
         "fuel": "SUSTAINABLE_FUEL",
         "electrification": "HYBRID_50"
       },
-      "performanceModel": {"engineImportance": 1},
+      "performanceModel": {
+        "engineImportance": 1
+      },
       "engineDevelopmentMode": "ADUO",
       "aduoPowerDeficitThreshold": 0.05,
       "aduoMetric": "POWER",
       "aduoFreeUpgrade": "DEPLOYMENT",
-      "powerUnitComponents": {"engine": 4, "ers": 4, "gearbox": 4},
-      "car": {"minimumWeightKg": 798},
+      "powerUnitComponents": {
+        "engine": 4,
+        "ers": 4,
+        "gearbox": 4
+      },
+      "car": {
+        "minimumWeightKg": 798
+      },
       "budgetCapMEur": 160,
-      "aero": {"dirtyAirSeverity": 0.65},
+      "aero": {
+        "dirtyAirSeverity": 0.65
+      },
       "tyres": {
         "tyreCatalog": "MODERN",
         "compoundsPerWeekend": 3,
@@ -70,10 +174,10 @@
     },
     "historicalEvents": [
       {
-        "id": "team-entry-audas-2027",
+        "id": "team-entry-voltic-2027",
         "type": "TEAM_ENTRY",
         "effectiveYear": 2027,
-        "teamId": 10,
+        "teamId": 20,
         "announcementYear": 2026,
         "announcementRound": 14
       },
@@ -90,128 +194,1710 @@
         "beforeLabel": "ADUO Development",
         "afterLabel": "Frozen Development",
         "winningChoice": "AGAINST",
-        "regulationChanges": {"engineDevelopmentMode": "ADUO"}
+        "regulationChanges": {
+          "engineDevelopmentMode": "FROZEN"
+        }
       }
     ],
     "historicalAwards": [
-      {"year": 2025, "type": "WORLD_CHAMPION", "winnerId": 1, "teamId": 1, "value": 0, "category": "FA"},
-      {"year": 2025, "type": "TEAM_CHAMPION", "winnerId": 1, "teamId": 1, "value": 0, "category": "FA"}
-    ],
-    "catalogueCareerStats": {
-      "1": {"races": 156, "wins": 54, "poles": 61, "podiums": 102, "fastestLaps": 38, "dnfs": 12, "sprintWins": 18, "grandChelems": 8, "points": 2845.5, "championships": 3}
-    },
-    "cataloguePastSeasons": {
-      "1": [{"year": 2025, "category": "FA", "teamId": 1, "races": 22, "position": 1, "points": 452, "wins": 9, "podiums": 15, "poles": 11, "fastestLaps": 6}]
-    },
-    "teamPastSeasons": {
-      "1": [{"year": 2025, "races": 22, "position": 1, "points": 784, "wins": 14, "podiums": 28, "poles": 16, "fastestLaps": 12}]
-    }
+      {
+        "year": 2025,
+        "type": "WORLD_CHAMPION",
+        "winnerId": 7,
+        "teamId": 4,
+        "value": 0,
+        "category": "FA"
+      },
+      {
+        "year": 2025,
+        "type": "TEAM_CHAMPION",
+        "winnerId": 4,
+        "teamId": 4,
+        "value": 0,
+        "category": "FA"
+      }
+    ]
   },
   "FA": {
     "engineManufacturers": {
-      "mercury-dynamics": {"power": 78, "deployment": 82, "reliability": 85},
-      "burrari-engines": {"power": 80, "deployment": 76, "reliability": 82},
-      "rage-powertrains": {"power": 82, "deployment": 80, "reliability": 84},
-      "mclovin-power": {"power": 79, "deployment": 78, "reliability": 81},
-      "hondo-power": {"power": 75, "deployment": 74, "reliability": 88},
-      "audas-power": {"power": 77, "deployment": 79, "reliability": 83}
+      "mercury-dynamics": {
+        "power": 78,
+        "deployment": 82,
+        "reliability": 85
+      },
+      "burrari-engines": {
+        "power": 80,
+        "deployment": 76,
+        "reliability": 82
+      },
+      "rage-powertrains": {
+        "power": 82,
+        "deployment": 80,
+        "reliability": 84
+      },
+      "mclovin-power": {
+        "power": 79,
+        "deployment": 78,
+        "reliability": 81
+      },
+      "hondo-power": {
+        "power": 75,
+        "deployment": 74,
+        "reliability": 88
+      },
+      "audas-power": {
+        "power": 77,
+        "deployment": 79,
+        "reliability": 83
+      },
+      "voltic-systems": {
+        "power": 76,
+        "deployment": 75,
+        "reliability": 82
+      }
     },
     "teams": [
-      {"id": 1, "engineId": "rage-powertrains", "colors": {"primary": "#233fde", "secondary": "#ffdf5d"}, "car": {"mechanicalGrip": 72, "aerodynamics": 75, "tyreConservation": 54, "driveDifficulty": 76, "dirtyAirEfficiency": 47, "balance": 60, "weightKg": 798}, "reliabilityRating": 87, "careerStats": {"races": 200, "wins": 45, "poles": 52, "podiums": 110, "fastestLaps": 34, "sprintWins": 12, "grandChelems": 6, "points": 4200, "driverChampionships": 3, "constructorChampionships": 4}},
-      {"id": 2, "engineId": "burrari-engines", "colors": {"primary": "#ed1131", "secondary": "#f5f0a0"}, "car": {"mechanicalGrip": 75, "aerodynamics": 78, "tyreConservation": 60, "driveDifficulty": 72, "dirtyAirEfficiency": 50, "balance": 55, "weightKg": 798}, "reliabilityRating": 84, "careerStats": {"races": 350, "wins": 98, "poles": 105, "podiums": 195, "fastestLaps": 76, "sprintWins": 24, "grandChelems": 12, "points": 6800, "driverChampionships": 6, "constructorChampionships": 8}},
-      {"id": 3, "engineId": "mercury-dynamics", "colors": {"primary": "#27f4d2", "secondary": "#d3d7db"}, "car": {"mechanicalGrip": 74, "aerodynamics": 76, "tyreConservation": 62, "driveDifficulty": 68, "dirtyAirEfficiency": 52, "balance": 58, "weightKg": 798}, "reliabilityRating": 86},
-      {"id": 4, "engineId": "mclovin-power", "colors": {"primary": "#f47600", "secondary": "#1b1f29"}, "car": {"mechanicalGrip": 68, "aerodynamics": 70, "tyreConservation": 58, "driveDifficulty": 82, "dirtyAirEfficiency": 45, "balance": 62, "weightKg": 798}, "reliabilityRating": 80},
-      {"id": 5, "engineId": "hondo-power", "colors": {"primary": "#229971", "secondary": "#0b0c0f"}, "car": {"mechanicalGrip": 70, "aerodynamics": 68, "tyreConservation": 72, "driveDifficulty": 65, "dirtyAirEfficiency": 48, "balance": 55, "weightKg": 798}, "reliabilityRating": 89},
-      {"id": 6, "engineId": "mercury-dynamics", "colors": {"primary": "#479fe2", "secondary": "#fc87ba"}, "car": {"mechanicalGrip": 71, "aerodynamics": 73, "tyreConservation": 65, "driveDifficulty": 70, "dirtyAirEfficiency": 49, "balance": 57, "weightKg": 798}, "reliabilityRating": 83},
-      {"id": 7, "engineId": "rage-powertrains", "colors": {"primary": "#6a8ad6", "secondary": "#ffffff"}, "car": {"mechanicalGrip": 69, "aerodynamics": 71, "tyreConservation": 59, "driveDifficulty": 74, "dirtyAirEfficiency": 46, "balance": 61, "weightKg": 798}, "reliabilityRating": 82},
-      {"id": 8, "engineId": "mercury-dynamics", "colors": {"primary": "#3267d4", "secondary": "#e8e8e8"}, "car": {"mechanicalGrip": 73, "aerodynamics": 74, "tyreConservation": 61, "driveDifficulty": 69, "dirtyAirEfficiency": 51, "balance": 59, "weightKg": 798}, "reliabilityRating": 85},
-      {"id": 9, "engineId": "burrari-engines", "colors": {"primary": "#f0f2f5", "secondary": "#ff2b2b"}, "car": {"mechanicalGrip": 67, "aerodynamics": 69, "tyreConservation": 57, "driveDifficulty": 78, "dirtyAirEfficiency": 44, "balance": 63, "weightKg": 798}, "reliabilityRating": 81},
-      {"id": 10, "engineId": "audas-power", "colors": {"primary": "#eb4526", "secondary": "#c8d0d8"}, "car": {"mechanicalGrip": 70, "aerodynamics": 72, "tyreConservation": 63, "driveDifficulty": 71, "dirtyAirEfficiency": 50, "balance": 56, "weightKg": 798}, "reliabilityRating": 84},
-      {"id": 11, "engineId": "burrari-engines", "colors": {"primary": "#505c65", "secondary": "#d6dadf"}, "car": {"mechanicalGrip": 66, "aerodynamics": 67, "tyreConservation": 55, "driveDifficulty": 80, "dirtyAirEfficiency": 43, "balance": 64, "weightKg": 798}, "reliabilityRating": 79}
+      {
+        "id": 1,
+        "engineId": "rage-powertrains",
+        "colors": {
+          "primary": "#233fde",
+          "secondary": "#ffdf5d"
+        },
+        "car": {
+          "mechanicalGrip": 72,
+          "aerodynamics": 75,
+          "tyreConservation": 54,
+          "driveDifficulty": 76,
+          "dirtyAirEfficiency": 47,
+          "balance": 60,
+          "weightKg": 798
+        },
+        "reliabilityRating": 87,
+        "careerStats": {
+          "races": 200,
+          "wins": 45,
+          "poles": 52,
+          "podiums": 110,
+          "fastestLaps": 34,
+          "sprintWins": 12,
+          "grandChelems": 6,
+          "points": 4200,
+          "driverChampionships": 3,
+          "constructorChampionships": 4
+        }
+      },
+      {
+        "id": 2,
+        "engineId": "burrari-engines",
+        "colors": {
+          "primary": "#ed1131",
+          "secondary": "#f5f0a0"
+        },
+        "car": {
+          "mechanicalGrip": 75,
+          "aerodynamics": 78,
+          "tyreConservation": 60,
+          "driveDifficulty": 72,
+          "dirtyAirEfficiency": 50,
+          "balance": 55,
+          "weightKg": 798
+        },
+        "reliabilityRating": 84,
+        "careerStats": {
+          "races": 350,
+          "wins": 98,
+          "poles": 105,
+          "podiums": 195,
+          "fastestLaps": 76,
+          "sprintWins": 24,
+          "grandChelems": 12,
+          "points": 6800,
+          "driverChampionships": 6,
+          "constructorChampionships": 8
+        }
+      },
+      {
+        "id": 3,
+        "engineId": "mercury-dynamics",
+        "colors": {
+          "primary": "#27f4d2",
+          "secondary": "#d3d7db"
+        },
+        "car": {
+          "mechanicalGrip": 74,
+          "aerodynamics": 76,
+          "tyreConservation": 62,
+          "driveDifficulty": 68,
+          "dirtyAirEfficiency": 52,
+          "balance": 58,
+          "weightKg": 798
+        },
+        "reliabilityRating": 86
+      },
+      {
+        "id": 4,
+        "engineId": "mclovin-power",
+        "colors": {
+          "primary": "#f47600",
+          "secondary": "#1b1f29"
+        },
+        "car": {
+          "mechanicalGrip": 68,
+          "aerodynamics": 70,
+          "tyreConservation": 58,
+          "driveDifficulty": 82,
+          "dirtyAirEfficiency": 45,
+          "balance": 62,
+          "weightKg": 798
+        },
+        "reliabilityRating": 80
+      },
+      {
+        "id": 5,
+        "engineId": "hondo-power",
+        "colors": {
+          "primary": "#229971",
+          "secondary": "#0b0c0f"
+        },
+        "car": {
+          "mechanicalGrip": 70,
+          "aerodynamics": 68,
+          "tyreConservation": 72,
+          "driveDifficulty": 65,
+          "dirtyAirEfficiency": 48,
+          "balance": 55,
+          "weightKg": 798
+        },
+        "reliabilityRating": 89
+      },
+      {
+        "id": 6,
+        "engineId": "mercury-dynamics",
+        "colors": {
+          "primary": "#479fe2",
+          "secondary": "#fc87ba"
+        },
+        "car": {
+          "mechanicalGrip": 71,
+          "aerodynamics": 73,
+          "tyreConservation": 65,
+          "driveDifficulty": 70,
+          "dirtyAirEfficiency": 49,
+          "balance": 57,
+          "weightKg": 798
+        },
+        "reliabilityRating": 83
+      },
+      {
+        "id": 7,
+        "engineId": "rage-powertrains",
+        "colors": {
+          "primary": "#6a8ad6",
+          "secondary": "#ffffff"
+        },
+        "car": {
+          "mechanicalGrip": 69,
+          "aerodynamics": 71,
+          "tyreConservation": 59,
+          "driveDifficulty": 74,
+          "dirtyAirEfficiency": 46,
+          "balance": 61,
+          "weightKg": 798
+        },
+        "reliabilityRating": 82
+      },
+      {
+        "id": 8,
+        "engineId": "mercury-dynamics",
+        "colors": {
+          "primary": "#3267d4",
+          "secondary": "#e8e8e8"
+        },
+        "car": {
+          "mechanicalGrip": 73,
+          "aerodynamics": 74,
+          "tyreConservation": 61,
+          "driveDifficulty": 69,
+          "dirtyAirEfficiency": 51,
+          "balance": 59,
+          "weightKg": 798
+        },
+        "reliabilityRating": 85
+      },
+      {
+        "id": 9,
+        "engineId": "burrari-engines",
+        "colors": {
+          "primary": "#f0f2f5",
+          "secondary": "#ff2b2b"
+        },
+        "car": {
+          "mechanicalGrip": 67,
+          "aerodynamics": 69,
+          "tyreConservation": 57,
+          "driveDifficulty": 78,
+          "dirtyAirEfficiency": 44,
+          "balance": 63,
+          "weightKg": 798
+        },
+        "reliabilityRating": 81
+      },
+      {
+        "id": 10,
+        "engineId": "audas-power",
+        "colors": {
+          "primary": "#eb4526",
+          "secondary": "#c8d0d8"
+        },
+        "car": {
+          "mechanicalGrip": 70,
+          "aerodynamics": 72,
+          "tyreConservation": 63,
+          "driveDifficulty": 71,
+          "dirtyAirEfficiency": 50,
+          "balance": 56,
+          "weightKg": 798
+        },
+        "reliabilityRating": 84
+      },
+      {
+        "id": 11,
+        "engineId": "burrari-engines",
+        "colors": {
+          "primary": "#505c65",
+          "secondary": "#d6dadf"
+        },
+        "car": {
+          "mechanicalGrip": 66,
+          "aerodynamics": 67,
+          "tyreConservation": 55,
+          "driveDifficulty": 80,
+          "dirtyAirEfficiency": 43,
+          "balance": 64,
+          "weightKg": 798
+        },
+        "reliabilityRating": 79
+      }
     ]
   },
   "feeder": {
     "FB": {
       "teams": [
-        {"id": 101, "name": "Arc Vector", "countryCode": "FR", "colors": {"primary": "#1f62ff", "secondary": "#ffffff"}, "driverCount": 2},
-        {"id": 102, "name": "Aerden International", "countryCode": "GB", "colors": {"primary": "#2563eb", "secondary": "#ef4444"}, "driverCount": 2},
-        {"id": 103, "name": "Addax Vector", "countryCode": "ES", "colors": {"primary": "#7c3aed", "secondary": "#f8fafc"}, "driverCount": 2},
-        {"id": 104, "name": "Compass Torque", "countryCode": "ES", "colors": {"primary": "#ffc400", "secondary": "#1c1c1c"}, "driverCount": 2}
+        {
+          "id": 101,
+          "name": "Arc Vector",
+          "countryCode": "FR",
+          "colors": {
+            "primary": "#1f62ff",
+            "secondary": "#ffffff"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 102,
+          "name": "Aerden International",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#2563eb",
+            "secondary": "#ef4444"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 103,
+          "name": "Addax Vector",
+          "countryCode": "ES",
+          "colors": {
+            "primary": "#7c3aed",
+            "secondary": "#f8fafc"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 104,
+          "name": "Compass Torque",
+          "countryCode": "ES",
+          "colors": {
+            "primary": "#ffc400",
+            "secondary": "#1c1c1c"
+          },
+          "driverCount": 2
+        }
       ]
     },
     "FC": {
       "teams": [
-        {"id": 201, "name": "Arc Echo", "countryCode": "FR", "colors": {"primary": "#1f62ff", "secondary": "#ffffff"}, "driverCount": 2},
-        {"id": 202, "name": "Compass Zenith", "countryCode": "ES", "colors": {"primary": "#ffc400", "secondary": "#1c1c1c"}, "driverCount": 2},
-        {"id": 203, "name": "Carlane Formula", "countryCode": "GB", "colors": {"primary": "#22c55e", "secondary": "#111827"}, "driverCount": 2}
+        {
+          "id": 201,
+          "name": "Arc Echo",
+          "countryCode": "FR",
+          "colors": {
+            "primary": "#1f62ff",
+            "secondary": "#ffffff"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 202,
+          "name": "Compass Zenith",
+          "countryCode": "ES",
+          "colors": {
+            "primary": "#ffc400",
+            "secondary": "#1c1c1c"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 203,
+          "name": "Carlane Formula",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#22c55e",
+            "secondary": "#111827"
+          },
+          "driverCount": 2
+        }
       ]
     }
   },
-  "juniorEngineManufacturer": {"power": 80, "deployment": 75, "reliability": 82},
+  "juniorEngineManufacturer": {
+    "power": 80,
+    "deployment": 75,
+    "reliability": 82
+  },
   "drivers": [
-    {"catalogueId": 1, "age": 29, "seat": {"series": "FA", "teamId": 1, "seatIndex": 0, "salaryMEur": 45, "yearsRemaining": 3, "startSeason": 1}, "pace": 82, "consistency": 72, "wheelToWheel": 86, "composure": 76, "tyreManagement": 79, "wetWeather": 88, "adaptability": 85, "feedback": 75, "growthBase": 98, "developmentSpeed": 97, "cliffSpeed": 24, "preferredCarStyle": 48, "ambition": 99, "reputation": 95, "happiness": 88, "number": 1, "traits": ["RACER", "RAINMASTER"]},
-    {"catalogueId": 2, "age": 36, "seat": {"series": "FA", "teamId": 1, "seatIndex": 1, "salaryMEur": 28, "yearsRemaining": 1, "startSeason": 1}, "pace": 54, "consistency": 56, "wheelToWheel": 55, "composure": 56, "tyreManagement": 58, "wetWeather": 57, "adaptability": 60, "feedback": 57, "growthBase": 92, "developmentSpeed": 96, "cliffSpeed": 31, "preferredCarStyle": 12, "ambition": 94, "reputation": 78, "happiness": 72, "number": 11, "traits": ["TYRE_WHISPERER"]},
-    {"catalogueId": 3, "age": 29, "seat": {"series": "FA", "teamId": 2, "seatIndex": 0, "salaryMEur": 38, "yearsRemaining": 2, "startSeason": 1}, "pace": 70, "consistency": 68, "wheelToWheel": 72, "composure": 70, "tyreManagement": 68, "wetWeather": 72, "adaptability": 74, "feedback": 69, "growthBase": 96, "developmentSpeed": 94, "cliffSpeed": 27, "preferredCarStyle": 35, "ambition": 96, "reputation": 88, "happiness": 82, "number": 16, "traits": ["ONE_LAP_WONDER"]},
-    {"catalogueId": 4, "age": 32, "seat": {"series": "FA", "teamId": 2, "seatIndex": 1, "salaryMEur": 32, "yearsRemaining": 2, "startSeason": 1}, "pace": 77, "consistency": 76, "wheelToWheel": 78, "composure": 75, "tyreManagement": 77, "wetWeather": 80, "adaptability": 80, "feedback": 78, "growthBase": 91, "developmentSpeed": 88, "cliffSpeed": 36, "preferredCarStyle": 12, "ambition": 91, "reputation": 85, "happiness": 80, "number": 55, "traits": ["CAR_CHAMELEON"]},
-    {"catalogueId": 5, "age": 41, "seat": {"series": "FA", "teamId": 3, "seatIndex": 0, "salaryMEur": 42, "yearsRemaining": 1, "startSeason": 1}, "pace": 85, "consistency": 83, "wheelToWheel": 87, "composure": 85, "tyreManagement": 82, "wetWeather": 89, "adaptability": 88, "feedback": 84, "growthBase": 100, "developmentSpeed": 100, "cliffSpeed": 10, "preferredCarStyle": 44, "ambition": 99, "reputation": 98, "happiness": 85, "number": 44, "traits": ["RAINMASTER", "RACER"]},
-    {"catalogueId": 6, "age": 28, "seat": {"series": "FA", "teamId": 3, "seatIndex": 1, "salaryMEur": 22, "yearsRemaining": 2, "startSeason": 1}, "pace": 72, "consistency": 70, "wheelToWheel": 71, "composure": 72, "tyreManagement": 69, "wetWeather": 72, "adaptability": 75, "feedback": 72, "growthBase": 94, "developmentSpeed": 92, "cliffSpeed": 29, "preferredCarStyle": 31, "ambition": 96, "reputation": 75, "happiness": 78, "number": 63, "traits": ["SETUP_SPECIALIST"]},
-    {"catalogueId": 7, "age": 27, "seat": {"series": "FA", "teamId": 4, "seatIndex": 0, "salaryMEur": 18, "yearsRemaining": 3, "startSeason": 1}, "pace": 71, "consistency": 69, "wheelToWheel": 72, "composure": 69, "tyreManagement": 70, "wetWeather": 73, "adaptability": 75, "feedback": 70, "growthBase": 95, "developmentSpeed": 94, "cliffSpeed": 27, "preferredCarStyle": 28, "ambition": 95, "reputation": 80, "happiness": 76, "number": 4, "traits": ["ONE_LAP_WONDER"]},
-    {"catalogueId": 8, "age": 25, "seat": {"series": "FA", "teamId": 4, "seatIndex": 1, "salaryMEur": 20, "yearsRemaining": 2, "startSeason": 1}, "pace": 89, "consistency": 84, "wheelToWheel": 84, "composure": 84, "tyreManagement": 85, "wetWeather": 89, "adaptability": 77, "feedback": 92, "growthBase": 80, "developmentSpeed": 40, "cliffSpeed": 0, "preferredCarStyle": 85, "ambition": 85, "reputation": 82, "happiness": 84, "number": 81, "traits": ["ICE_COLD"]},
-    {"catalogueId": 9, "age": 45, "seat": {"series": "FA", "teamId": 5, "seatIndex": 0, "salaryMEur": 35, "yearsRemaining": 1, "startSeason": 1}, "pace": 96, "consistency": 95, "wheelToWheel": 96, "composure": 97, "tyreManagement": 97, "wetWeather": 98, "adaptability": 99, "feedback": 97, "growthBase": 100, "developmentSpeed": 100, "cliffSpeed": 1, "preferredCarStyle": 20, "ambition": 75, "reputation": 99, "happiness": 90, "number": 14, "traits": ["RAINMASTER", "CAR_CHAMELEON", "ICE_COLD"]},
-    {"catalogueId": 10, "age": 28, "seat": {"series": "FA", "teamId": 5, "seatIndex": 1, "salaryMEur": 25, "yearsRemaining": 1, "startSeason": 1}, "pace": 80, "consistency": 79, "wheelToWheel": 78, "composure": 58, "tyreManagement": 79, "wetWeather": 87, "adaptability": 54, "feedback": 65, "growthBase": 83, "developmentSpeed": 54, "cliffSpeed": 74, "preferredCarStyle": 1, "ambition": 75, "reputation": 68, "happiness": 70, "number": 18, "traits": ["PAY_DRIVER", "WALL_MAGNET"]},
-    {"catalogueId": 11, "age": 30, "seat": {"series": "FA", "teamId": 6, "seatIndex": 0, "salaryMEur": 15, "yearsRemaining": 2, "startSeason": 1}, "pace": 82, "consistency": 79, "wheelToWheel": 75, "composure": 69, "tyreManagement": 75, "wetWeather": 85, "adaptability": 59, "feedback": 71, "growthBase": 86, "developmentSpeed": 56, "cliffSpeed": 62, "preferredCarStyle": 38, "ambition": 75, "reputation": 72, "happiness": 68, "number": 31, "traits": ["IMMOVABLE_OBJECT"]},
-    {"catalogueId": 12, "age": 30, "seat": {"series": "FA", "teamId": 6, "seatIndex": 1, "salaryMEur": 14, "yearsRemaining": 1, "startSeason": 1}, "pace": 82, "consistency": 79, "wheelToWheel": 80, "composure": 73, "tyreManagement": 74, "wetWeather": 84, "adaptability": 63, "feedback": 75, "growthBase": 87, "developmentSpeed": 70, "cliffSpeed": 78, "preferredCarStyle": -12, "ambition": 75, "reputation": 74, "happiness": 70, "number": 10, "traits": ["ONE_LAP_WONDER"]},
-    {"catalogueId": 13, "age": 24, "seat": {"series": "FA", "teamId": 7, "seatIndex": 0, "salaryMEur": 12, "yearsRemaining": 3, "startSeason": 1}, "pace": 82, "consistency": 80, "wheelToWheel": 85, "composure": 67, "tyreManagement": 82, "wetWeather": 79, "adaptability": 62, "feedback": 72, "growthBase": 88, "developmentSpeed": 70, "cliffSpeed": 80, "preferredCarStyle": -11, "ambition": 75, "reputation": 70, "happiness": 72, "number": 22, "traits": ["RECKLESS"]},
-    {"catalogueId": 14, "age": 19, "seat": {"series": "FA", "teamId": 7, "seatIndex": 1, "salaryMEur": 8, "yearsRemaining": 4, "startSeason": 1}, "pace": 80, "consistency": 74, "wheelToWheel": 79, "composure": 66, "tyreManagement": 76, "wetWeather": 68, "adaptability": 69, "feedback": 65, "growthBase": 90, "developmentSpeed": 89, "cliffSpeed": 58, "preferredCarStyle": 18, "ambition": 75, "reputation": 65, "happiness": 74, "number": 19, "traits": ["COLD_TYRES"]},
-    {"catalogueId": 15, "age": 30, "seat": {"series": "FA", "teamId": 8, "seatIndex": 0, "salaryMEur": 10, "yearsRemaining": 2, "startSeason": 1}, "pace": 67, "consistency": 66, "wheelToWheel": 70, "composure": 67, "tyreManagement": 68, "wetWeather": 70, "adaptability": 72, "feedback": 67, "growthBase": 90, "developmentSpeed": 88, "cliffSpeed": 34, "preferredCarStyle": 18, "ambition": 91, "reputation": 60, "happiness": 68, "number": 24, "traits": ["COMEBACK_KING"]},
-    {"catalogueId": 16, "age": 23, "seat": {"series": "FA", "teamId": 8, "seatIndex": 1, "salaryMEur": 7, "yearsRemaining": 3, "startSeason": 1}, "pace": 76, "consistency": 80, "wheelToWheel": 73, "composure": 58, "tyreManagement": 73, "wetWeather": 73, "adaptability": 62, "feedback": 60, "growthBase": 85, "developmentSpeed": 78, "cliffSpeed": 50, "preferredCarStyle": -16, "ambition": 75, "reputation": 58, "happiness": 66, "number": 12, "traits": ["ERRATIC"]},
-    {"catalogueId": 17, "age": 21, "seat": {"series": "FA", "teamId": 9, "seatIndex": 0, "salaryMEur": 16, "yearsRemaining": 3, "startSeason": 1}, "pace": 85, "consistency": 88, "wheelToWheel": 86, "composure": 68, "tyreManagement": 79, "wetWeather": 84, "adaptability": 71, "feedback": 74, "growthBase": 93, "developmentSpeed": 96, "cliffSpeed": 44, "preferredCarStyle": -15, "ambition": 75, "reputation": 78, "happiness": 80, "number": 77, "traits": []},
-    {"catalogueId": 18, "age": 39, "seat": {"series": "FA", "teamId": 9, "seatIndex": 1, "salaryMEur": 9, "yearsRemaining": 1, "startSeason": 1}, "pace": 55, "consistency": 56, "wheelToWheel": 55, "composure": 57, "tyreManagement": 56, "wetWeather": 58, "adaptability": 61, "feedback": 59, "growthBase": 93, "developmentSpeed": 95, "cliffSpeed": 30, "preferredCarStyle": 28, "ambition": 95, "reputation": 85, "happiness": 72, "number": 27, "traits": ["QUALIFIER"]},
-    {"catalogueId": 19, "age": 37, "seat": {"series": "FA", "teamId": 10, "seatIndex": 0, "salaryMEur": 11, "yearsRemaining": 1, "startSeason": 1}, "pace": 53, "consistency": 57, "wheelToWheel": 53, "composure": 57, "tyreManagement": 56, "wetWeather": 58, "adaptability": 59, "feedback": 60, "growthBase": 93, "developmentSpeed": 97, "cliffSpeed": 30, "preferredCarStyle": 16, "ambition": 95, "reputation": 88, "happiness": 70, "number": 77, "traits": ["METRONOME"]},
-    {"catalogueId": 20, "age": 22, "seat": {"series": "FA", "teamId": 10, "seatIndex": 1, "salaryMEur": 6, "yearsRemaining": 3, "startSeason": 1}, "pace": 79, "consistency": 81, "wheelToWheel": 81, "composure": 86, "tyreManagement": 81, "wetWeather": 78, "adaptability": 73, "feedback": 67, "growthBase": 93, "developmentSpeed": 98, "cliffSpeed": 46, "preferredCarStyle": -23, "ambition": 75, "reputation": 70, "happiness": 72, "number": 23, "traits": []},
-    {"catalogueId": 21, "age": 20, "seat": {"series": "FA", "teamId": 11, "seatIndex": 0, "salaryMEur": 14, "yearsRemaining": 3, "startSeason": 1}, "pace": 87, "consistency": 88, "wheelToWheel": 86, "composure": 75, "tyreManagement": 84, "wetWeather": 83, "adaptability": 86, "feedback": 78, "growthBase": 98, "developmentSpeed": 100, "cliffSpeed": 40, "preferredCarStyle": 13, "ambition": 75, "reputation": 80, "happiness": 78, "number": 17, "traits": ["RESTART_GOD"]},
-    {"catalogueId": 22, "age": 22, "seat": {"series": "FA", "teamId": 11, "seatIndex": 1, "salaryMEur": 12, "yearsRemaining": 2, "startSeason": 1}, "pace": 83, "consistency": 84, "wheelToWheel": 78, "composure": 67, "tyreManagement": 82, "wetWeather": 80, "adaptability": 74, "feedback": 70, "growthBase": 93, "developmentSpeed": 86, "cliffSpeed": 46, "preferredCarStyle": -21, "ambition": 75, "reputation": 75, "happiness": 74, "number": 4, "traits": ["INTENSE"]},
-    {"catalogueId": 23, "status": "FREE_AGENT", "age": 22, "pace": 78, "consistency": 82, "wheelToWheel": 78, "composure": 88, "tyreManagement": 76, "wetWeather": 74, "adaptability": 79, "feedback": 80, "growthBase": 88, "developmentSpeed": 78, "cliffSpeed": 46, "preferredCarStyle": 12, "ambition": 88, "reputation": 72, "happiness": 74, "number": 84, "traits": ["METRONOME"]},
-    {"catalogueId": 24, "status": "FREE_AGENT", "age": 24, "pace": 77, "consistency": 78, "wheelToWheel": 76, "composure": 80, "tyreManagement": 74, "wetWeather": 79, "adaptability": 78, "feedback": 77, "growthBase": 86, "developmentSpeed": 74, "cliffSpeed": 42, "preferredCarStyle": -8, "ambition": 86, "reputation": 68, "happiness": 70, "number": 3, "traits": ["CONSERVATIVE"]},
-    {"catalogueId": 25, "status": "RETIRED", "age": 43, "pace": 61, "consistency": 58, "wheelToWheel": 62, "composure": 59, "tyreManagement": 59, "wetWeather": 63, "adaptability": 64, "feedback": 60, "growthBase": 90, "developmentSpeed": 89, "cliffSpeed": 33, "preferredCarStyle": 32, "ambition": 92, "reputation": 82, "happiness": 80, "number": 12, "careerStats": {"FA": {"races": 180, "wins": 22, "poles": 15, "podiums": 55, "fastestLaps": 18, "points": 1450, "championships": 0}}},
-    {"catalogueId": 27, "status": "RETIRED", "age": 71, "pace": 98, "consistency": 100, "wheelToWheel": 95, "composure": 100, "tyreManagement": 99, "wetWeather": 99, "adaptability": 100, "feedback": 99, "growthBase": 31, "developmentSpeed": 63, "cliffSpeed": 0, "preferredCarStyle": 75, "ambition": 75, "reputation": 99, "happiness": 92, "number": 20, "careerStats": {"FA": {"races": 120, "wins": 25, "poles": 40, "podiums": 75, "fastestLaps": 28, "points": 1950, "championships": 3}}, "traits": ["METRONOME", "TYRE_WHISPERER", "ICE_COLD", "NATURAL_LEADER"]},
-    {"catalogueId": 28, "status": "RETIRED", "age": 67, "pace": 93, "consistency": 90, "wheelToWheel": 94, "composure": 90, "tyreManagement": 91, "wetWeather": 92, "adaptability": 93, "feedback": 91, "growthBase": 30, "developmentSpeed": 50, "cliffSpeed": 0, "preferredCarStyle": 30, "ambition": 75, "reputation": 95, "happiness": 90, "number": 39, "careerStats": {"FA": {"races": 100, "wins": 18, "poles": 32, "podiums": 62, "fastestLaps": 22, "points": 1700, "championships": 2}}, "traits": ["RACER", "METRONOME"]},
-    {"catalogueId": 37, "status": "RETIRED", "age": 67, "pace": 87, "consistency": 74, "wheelToWheel": 89, "composure": 72, "tyreManagement": 79, "wetWeather": 83, "adaptability": 87, "feedback": 87, "growthBase": 20, "developmentSpeed": 40, "cliffSpeed": 0, "preferredCarStyle": 52, "ambition": 75, "reputation": 85, "happiness": 80, "number": 75, "careerStats": {"FA": {"races": 95, "wins": 12, "poles": 18, "podiums": 42, "fastestLaps": 15, "points": 1200, "championships": 0}}, "traits": ["RECKLESS", "ERRATIC"]},
-    {"catalogueId": 29, "age": 62, "seat": {"series": "FB", "teamId": 101, "seatIndex": 0, "salaryMEur": 1.5, "yearsRemaining": 2, "startSeason": 1}, "pace": 83, "consistency": 80, "wheelToWheel": 84, "composure": 81, "tyreManagement": 80, "wetWeather": 82, "adaptability": 82, "feedback": 82, "growthBase": 40, "developmentSpeed": 20, "cliffSpeed": 42, "preferredCarStyle": 31, "ambition": 75, "reputation": 70, "happiness": 75, "number": 10, "traits": ["STREET_FIGHTER"], "superLicencePoints": 12, "rookie": false},
-    {"catalogueId": 30, "age": 50, "seat": {"series": "FB", "teamId": 101, "seatIndex": 1, "salaryMEur": 1.5, "yearsRemaining": 1, "startSeason": 1}, "pace": 53, "consistency": 61, "wheelToWheel": 52, "composure": 60, "tyreManagement": 51, "wetWeather": 51, "adaptability": 60, "feedback": 54, "growthBase": 30, "developmentSpeed": 10, "cliffSpeed": 53, "preferredCarStyle": -12, "ambition": 73, "reputation": 60, "happiness": 70, "number": 11, "traits": [], "superLicencePoints": 8, "rookie": false},
-    {"catalogueId": 31, "age": 60, "seat": {"series": "FB", "teamId": 102, "seatIndex": 0, "salaryMEur": 1.5, "yearsRemaining": 1, "startSeason": 1}, "pace": 64, "consistency": 60, "wheelToWheel": 52, "composure": 64, "tyreManagement": 57, "wetWeather": 60, "adaptability": 64, "feedback": 64, "growthBase": 25, "developmentSpeed": 15, "cliffSpeed": 60, "preferredCarStyle": 38, "ambition": 78, "reputation": 70, "happiness": 72, "number": 12, "traits": [], "superLicencePoints": 10, "rookie": false},
-    {"catalogueId": 32, "age": 35, "seat": {"series": "FB", "teamId": 102, "seatIndex": 1, "salaryMEur": 1.5, "yearsRemaining": 2, "startSeason": 1}, "pace": 49, "consistency": 45, "wheelToWheel": 51, "composure": 53, "tyreManagement": 55, "wetWeather": 46, "adaptability": 57, "feedback": 46, "growthBase": 50, "developmentSpeed": 75, "cliffSpeed": 48, "preferredCarStyle": 6, "ambition": 75, "reputation": 65, "happiness": 74, "number": 13, "traits": [], "superLicencePoints": 8, "rookie": true},
-    {"catalogueId": 33, "age": 52, "seat": {"series": "FB", "teamId": 103, "seatIndex": 0, "salaryMEur": 1.5, "yearsRemaining": 1, "startSeason": 1}, "pace": 57, "consistency": 48, "wheelToWheel": 56, "composure": 52, "tyreManagement": 48, "wetWeather": 51, "adaptability": 49, "feedback": 51, "growthBase": 20, "developmentSpeed": 10, "cliffSpeed": 54, "preferredCarStyle": -20, "ambition": 79, "reputation": 75, "happiness": 70, "number": 14, "traits": [], "superLicencePoints": 10, "rookie": false},
-    {"catalogueId": 34, "age": 57, "seat": {"series": "FB", "teamId": 103, "seatIndex": 1, "salaryMEur": 1.5, "yearsRemaining": 1, "startSeason": 1}, "pace": 66, "consistency": 65, "wheelToWheel": 67, "composure": 66, "tyreManagement": 65, "wetWeather": 68, "adaptability": 67, "feedback": 67, "growthBase": 30, "developmentSpeed": 15, "cliffSpeed": 30, "preferredCarStyle": 18, "ambition": 93, "reputation": 85, "happiness": 72, "number": 15, "traits": ["ONE_LAP_WONDER"], "superLicencePoints": 12, "rookie": false},
-    {"catalogueId": 35, "age": 45, "seat": {"series": "FB", "teamId": 104, "seatIndex": 0, "salaryMEur": 1.5, "yearsRemaining": 2, "startSeason": 1}, "pace": 53, "consistency": 53, "wheelToWheel": 56, "composure": 54, "tyreManagement": 50, "wetWeather": 55, "adaptability": 47, "feedback": 48, "growthBase": 40, "developmentSpeed": 66, "cliffSpeed": 31, "preferredCarStyle": 57, "ambition": 66, "reputation": 70, "happiness": 71, "number": 16, "traits": [], "superLicencePoints": 8, "rookie": false},
-    {"catalogueId": 36, "age": 62, "seat": {"series": "FB", "teamId": 104, "seatIndex": 1, "salaryMEur": 1.5, "yearsRemaining": 1, "startSeason": 1}, "pace": 59, "consistency": 52, "wheelToWheel": 56, "composure": 59, "tyreManagement": 48, "wetWeather": 49, "adaptability": 59, "feedback": 57, "growthBase": 30, "developmentSpeed": 15, "cliffSpeed": 45, "preferredCarStyle": -28, "ambition": 87, "reputation": 80, "happiness": 70, "number": 17, "traits": ["CAR_CHAMELEON"], "superLicencePoints": 10, "rookie": false},
-    {"catalogueId": 38, "age": 62, "seat": {"series": "FB", "teamId": 101, "seatIndex": 2, "salaryMEur": 1.5, "yearsRemaining": 1, "startSeason": 1}, "pace": 62, "consistency": 63, "wheelToWheel": 63, "composure": 62, "tyreManagement": 64, "wetWeather": 65, "adaptability": 64, "feedback": 64, "growthBase": 30, "developmentSpeed": 15, "cliffSpeed": 43, "preferredCarStyle": 7, "ambition": 85, "reputation": 70, "happiness": 70, "number": 18, "traits": [], "superLicencePoints": 10, "rookie": false},
-    {"catalogueId": 39, "age": 47, "seat": {"series": "FC", "teamId": 201, "seatIndex": 0, "salaryMEur": 0.8, "yearsRemaining": 2, "startSeason": 1}, "pace": 54, "consistency": 55, "wheelToWheel": 60, "composure": 54, "tyreManagement": 52, "wetWeather": 55, "adaptability": 58, "feedback": 58, "growthBase": 40, "developmentSpeed": 70, "cliffSpeed": 42, "preferredCarStyle": -33, "ambition": 78, "reputation": 70, "happiness": 72, "number": 20, "traits": [], "superLicencePoints": 4, "rookie": false},
-    {"catalogueId": 40, "age": 33, "seat": {"series": "FC", "teamId": 201, "seatIndex": 1, "salaryMEur": 0.8, "yearsRemaining": 2, "startSeason": 1}, "pace": 55, "consistency": 52, "wheelToWheel": 61, "composure": 49, "tyreManagement": 49, "wetWeather": 53, "adaptability": 60, "feedback": 50, "growthBase": 55, "developmentSpeed": 73, "cliffSpeed": 58, "preferredCarStyle": -33, "ambition": 89, "reputation": 65, "happiness": 72, "number": 21, "traits": [], "superLicencePoints": 4, "rookie": true},
-    {"catalogueId": 41, "age": 46, "seat": {"series": "FC", "teamId": 202, "seatIndex": 0, "salaryMEur": 0.8, "yearsRemaining": 1, "startSeason": 1}, "pace": 53, "consistency": 54, "wheelToWheel": 50, "composure": 55, "tyreManagement": 61, "wetWeather": 61, "adaptability": 61, "feedback": 57, "growthBase": 25, "developmentSpeed": 15, "cliffSpeed": 62, "preferredCarStyle": 36, "ambition": 77, "reputation": 65, "happiness": 70, "number": 22, "traits": [], "superLicencePoints": 4, "rookie": false},
-    {"catalogueId": 42, "age": 66, "seat": {"series": "FC", "teamId": 202, "seatIndex": 1, "salaryMEur": 0.8, "yearsRemaining": 1, "startSeason": 1}, "pace": 99, "consistency": 95, "wheelToWheel": 97, "composure": 98, "tyreManagement": 94, "wetWeather": 100, "adaptability": 96, "feedback": 98, "growthBase": 0, "developmentSpeed": 0, "cliffSpeed": 0, "preferredCarStyle": 32, "ambition": 75, "reputation": 99, "happiness": 90, "number": 7, "traits": ["QUALIFIER", "RAINMASTER", "INTENSE", "STREET_FIGHTER"], "superLicencePoints": 0, "rookie": false},
-    {"catalogueId": 43, "age": 62, "seat": {"series": "FC", "teamId": 203, "seatIndex": 0, "salaryMEur": 0.8, "yearsRemaining": 1, "startSeason": 1}, "pace": 46, "consistency": 48, "wheelToWheel": 51, "composure": 45, "tyreManagement": 48, "wetWeather": 55, "adaptability": 57, "feedback": 50, "growthBase": 20, "developmentSpeed": 10, "cliffSpeed": 87, "preferredCarStyle": -47, "ambition": 81, "reputation": 65, "happiness": 68, "number": 23, "traits": [], "superLicencePoints": 2, "rookie": false},
-    {"catalogueId": 44, "age": 64, "seat": {"series": "FC", "teamId": 203, "seatIndex": 1, "salaryMEur": 0.8, "yearsRemaining": 1, "startSeason": 1}, "pace": 55, "consistency": 52, "wheelToWheel": 52, "composure": 47, "tyreManagement": 55, "wetWeather": 48, "adaptability": 58, "feedback": 48, "growthBase": 20, "developmentSpeed": 15, "cliffSpeed": 53, "preferredCarStyle": 31, "ambition": 73, "reputation": 65, "happiness": 69, "number": 24, "traits": [], "superLicencePoints": 2, "rookie": false}
-  ],
-  "extraCatalogue": [
     {
-      "id": 900001,
-      "firstName": "Rook",
-      "lastName": "Rookie",
-      "code": "ROO",
-      "countryCode": "GB",
-      "birthYear": 2008,
-      "referenceAge": 18,
-      "attributes": {"pace": 70, "consistency": 68, "wheelToWheel": 72, "composure": 65, "tyreManagement": 70, "wetWeather": 68, "adaptability": 75, "feedback": 68},
+      "catalogueId": 1,
+      "age": 29,
+      "seat": {
+        "series": "FA",
+        "teamId": 1,
+        "seatIndex": 0,
+        "salaryMEur": 45,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 72,
+      "wheelToWheel": 86,
+      "composure": 76,
+      "tyreManagement": 79,
+      "wetWeather": 88,
+      "adaptability": 85,
+      "feedback": 75,
+      "growthBase": 98,
+      "developmentSpeed": 97,
+      "cliffSpeed": 24,
+      "preferredCarStyle": 48,
+      "ambition": 99,
+      "reputation": 95,
+      "happiness": 88,
+      "number": 1,
+      "traits": [
+        "RACER",
+        "RAINMASTER"
+      ],
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "category": "FA",
+          "teamId": 1,
+          "races": 24,
+          "position": 2,
+          "points": 421,
+          "wins": 8,
+          "podiums": 15,
+          "poles": 8,
+          "fastestLaps": 3
+        }
+      ]
+    },
+    {
+      "catalogueId": 2,
+      "age": 36,
+      "seat": {
+        "series": "FA",
+        "teamId": 1,
+        "seatIndex": 1,
+        "salaryMEur": 28,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 54,
+      "consistency": 56,
+      "wheelToWheel": 55,
+      "composure": 56,
+      "tyreManagement": 58,
+      "wetWeather": 57,
+      "adaptability": 60,
+      "feedback": 57,
+      "growthBase": 92,
+      "developmentSpeed": 96,
+      "cliffSpeed": 31,
+      "preferredCarStyle": 12,
+      "ambition": 94,
+      "reputation": 78,
+      "happiness": 72,
+      "number": 11,
+      "traits": [
+        "TYRE_WHISPERER"
+      ]
+    },
+    {
+      "catalogueId": 3,
+      "age": 29,
+      "seat": {
+        "series": "FA",
+        "teamId": 2,
+        "seatIndex": 0,
+        "salaryMEur": 38,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 70,
+      "consistency": 68,
+      "wheelToWheel": 72,
+      "composure": 70,
+      "tyreManagement": 68,
+      "wetWeather": 72,
+      "adaptability": 74,
+      "feedback": 69,
+      "growthBase": 96,
+      "developmentSpeed": 94,
+      "cliffSpeed": 27,
+      "preferredCarStyle": 35,
+      "ambition": 96,
+      "reputation": 88,
+      "happiness": 82,
+      "number": 16,
+      "traits": [
+        "ONE_LAP_WONDER"
+      ]
+    },
+    {
+      "catalogueId": 4,
+      "age": 32,
+      "seat": {
+        "series": "FA",
+        "teamId": 2,
+        "seatIndex": 1,
+        "salaryMEur": 32,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 77,
+      "consistency": 76,
+      "wheelToWheel": 78,
+      "composure": 75,
+      "tyreManagement": 77,
+      "wetWeather": 80,
+      "adaptability": 80,
+      "feedback": 78,
+      "growthBase": 91,
+      "developmentSpeed": 88,
+      "cliffSpeed": 36,
+      "preferredCarStyle": 12,
+      "ambition": 91,
+      "reputation": 85,
+      "happiness": 80,
+      "number": 55,
+      "traits": [
+        "CAR_CHAMELEON"
+      ]
+    },
+    {
+      "catalogueId": 5,
+      "age": 41,
+      "seat": {
+        "series": "FA",
+        "teamId": 3,
+        "seatIndex": 0,
+        "salaryMEur": 42,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 85,
+      "consistency": 83,
+      "wheelToWheel": 87,
+      "composure": 85,
+      "tyreManagement": 82,
+      "wetWeather": 89,
+      "adaptability": 88,
+      "feedback": 84,
+      "growthBase": 100,
+      "developmentSpeed": 100,
+      "cliffSpeed": 10,
+      "preferredCarStyle": 44,
+      "ambition": 99,
+      "reputation": 98,
+      "happiness": 85,
+      "number": 44,
+      "traits": [
+        "RAINMASTER",
+        "RACER"
+      ]
+    },
+    {
+      "catalogueId": 6,
+      "age": 28,
+      "seat": {
+        "series": "FA",
+        "teamId": 3,
+        "seatIndex": 1,
+        "salaryMEur": 22,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 72,
+      "consistency": 70,
+      "wheelToWheel": 71,
+      "composure": 72,
+      "tyreManagement": 69,
+      "wetWeather": 72,
+      "adaptability": 75,
+      "feedback": 72,
+      "growthBase": 94,
+      "developmentSpeed": 92,
+      "cliffSpeed": 29,
+      "preferredCarStyle": 31,
+      "ambition": 96,
+      "reputation": 75,
+      "happiness": 78,
+      "number": 63,
+      "traits": [
+        "SETUP_SPECIALIST"
+      ]
+    },
+    {
+      "catalogueId": 7,
+      "age": 27,
+      "seat": {
+        "series": "FA",
+        "teamId": 4,
+        "seatIndex": 0,
+        "salaryMEur": 18,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 71,
+      "consistency": 69,
+      "wheelToWheel": 72,
+      "composure": 69,
+      "tyreManagement": 70,
+      "wetWeather": 73,
+      "adaptability": 75,
+      "feedback": 70,
+      "growthBase": 95,
+      "developmentSpeed": 94,
+      "cliffSpeed": 27,
+      "preferredCarStyle": 28,
+      "ambition": 95,
+      "reputation": 80,
+      "happiness": 76,
+      "number": 4,
+      "traits": [
+        "ONE_LAP_WONDER"
+      ],
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "category": "FA",
+          "teamId": 4,
+          "races": 24,
+          "position": 1,
+          "points": 423,
+          "wins": 7,
+          "podiums": 18,
+          "poles": 7,
+          "fastestLaps": 6
+        }
+      ]
+    },
+    {
+      "catalogueId": 8,
+      "age": 25,
+      "seat": {
+        "series": "FA",
+        "teamId": 4,
+        "seatIndex": 1,
+        "salaryMEur": 20,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 89,
+      "consistency": 84,
+      "wheelToWheel": 84,
+      "composure": 84,
+      "tyreManagement": 85,
+      "wetWeather": 89,
+      "adaptability": 77,
+      "feedback": 92,
+      "growthBase": 80,
+      "developmentSpeed": 40,
+      "cliffSpeed": 0,
+      "preferredCarStyle": 85,
+      "ambition": 85,
+      "reputation": 82,
+      "happiness": 84,
+      "number": 81,
+      "traits": [
+        "ICE_COLD"
+      ],
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "category": "FA",
+          "teamId": 4,
+          "races": 24,
+          "position": 3,
+          "points": 410,
+          "wins": 7,
+          "podiums": 16,
+          "poles": 6,
+          "fastestLaps": 6
+        }
+      ]
+    },
+    {
+      "catalogueId": 9,
+      "age": 45,
+      "seat": {
+        "series": "FA",
+        "teamId": 5,
+        "seatIndex": 0,
+        "salaryMEur": 35,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 96,
+      "consistency": 95,
+      "wheelToWheel": 96,
+      "composure": 97,
+      "tyreManagement": 97,
+      "wetWeather": 98,
+      "adaptability": 99,
+      "feedback": 97,
+      "growthBase": 100,
+      "developmentSpeed": 100,
+      "cliffSpeed": 1,
+      "preferredCarStyle": 20,
+      "ambition": 75,
+      "reputation": 99,
+      "happiness": 90,
+      "number": 14,
+      "traits": [
+        "RAINMASTER",
+        "CAR_CHAMELEON",
+        "ICE_COLD"
+      ]
+    },
+    {
+      "catalogueId": 10,
+      "age": 28,
+      "seat": {
+        "series": "FA",
+        "teamId": 5,
+        "seatIndex": 1,
+        "salaryMEur": 25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 80,
+      "consistency": 79,
+      "wheelToWheel": 78,
+      "composure": 58,
+      "tyreManagement": 79,
+      "wetWeather": 87,
+      "adaptability": 54,
+      "feedback": 65,
+      "growthBase": 83,
+      "developmentSpeed": 54,
+      "cliffSpeed": 74,
+      "preferredCarStyle": 1,
+      "ambition": 75,
+      "reputation": 68,
+      "happiness": 70,
+      "number": 18,
+      "traits": [
+        "PAY_DRIVER",
+        "WALL_MAGNET"
+      ]
+    },
+    {
+      "catalogueId": 11,
+      "age": 30,
+      "seat": {
+        "series": "FA",
+        "teamId": 6,
+        "seatIndex": 0,
+        "salaryMEur": 15,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 79,
+      "wheelToWheel": 75,
+      "composure": 69,
+      "tyreManagement": 75,
+      "wetWeather": 85,
+      "adaptability": 59,
+      "feedback": 71,
+      "growthBase": 86,
+      "developmentSpeed": 56,
+      "cliffSpeed": 62,
+      "preferredCarStyle": 38,
+      "ambition": 75,
+      "reputation": 72,
+      "happiness": 68,
+      "number": 31,
+      "traits": [
+        "IMMOVABLE_OBJECT"
+      ]
+    },
+    {
+      "catalogueId": 12,
+      "age": 30,
+      "seat": {
+        "series": "FA",
+        "teamId": 6,
+        "seatIndex": 1,
+        "salaryMEur": 14,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 79,
+      "wheelToWheel": 80,
+      "composure": 73,
+      "tyreManagement": 74,
+      "wetWeather": 84,
+      "adaptability": 63,
+      "feedback": 75,
+      "growthBase": 87,
+      "developmentSpeed": 70,
+      "cliffSpeed": 78,
+      "preferredCarStyle": -12,
+      "ambition": 75,
+      "reputation": 74,
+      "happiness": 70,
+      "number": 10,
+      "traits": [
+        "ONE_LAP_WONDER"
+      ]
+    },
+    {
+      "catalogueId": 13,
+      "age": 24,
+      "seat": {
+        "series": "FA",
+        "teamId": 7,
+        "seatIndex": 0,
+        "salaryMEur": 12,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 80,
+      "wheelToWheel": 85,
+      "composure": 67,
+      "tyreManagement": 82,
+      "wetWeather": 79,
+      "adaptability": 62,
+      "feedback": 72,
+      "growthBase": 88,
+      "developmentSpeed": 70,
+      "cliffSpeed": 80,
+      "preferredCarStyle": -11,
+      "ambition": 75,
+      "reputation": 70,
+      "happiness": 72,
+      "number": 22,
+      "traits": [
+        "RECKLESS"
+      ]
+    },
+    {
+      "catalogueId": 14,
+      "age": 19,
+      "seat": {
+        "series": "FA",
+        "teamId": 7,
+        "seatIndex": 1,
+        "salaryMEur": 8,
+        "yearsRemaining": 4,
+        "startSeason": 1
+      },
+      "pace": 80,
+      "consistency": 74,
+      "wheelToWheel": 79,
+      "composure": 66,
+      "tyreManagement": 76,
+      "wetWeather": 68,
+      "adaptability": 69,
+      "feedback": 65,
+      "growthBase": 90,
+      "developmentSpeed": 89,
+      "cliffSpeed": 58,
+      "preferredCarStyle": 18,
+      "ambition": 75,
+      "reputation": 65,
+      "happiness": 74,
+      "number": 19,
+      "traits": [
+        "COLD_TYRES"
+      ]
+    },
+    {
+      "catalogueId": 15,
+      "age": 30,
+      "seat": {
+        "series": "FA",
+        "teamId": 8,
+        "seatIndex": 0,
+        "salaryMEur": 10,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 67,
+      "consistency": 66,
+      "wheelToWheel": 70,
+      "composure": 67,
+      "tyreManagement": 68,
+      "wetWeather": 70,
+      "adaptability": 72,
+      "feedback": 67,
+      "growthBase": 90,
+      "developmentSpeed": 88,
+      "cliffSpeed": 34,
+      "preferredCarStyle": 18,
+      "ambition": 91,
+      "reputation": 60,
+      "happiness": 68,
+      "number": 24,
+      "traits": [
+        "COMEBACK_KING"
+      ]
+    },
+    {
+      "catalogueId": 16,
+      "age": 23,
+      "seat": {
+        "series": "FA",
+        "teamId": 8,
+        "seatIndex": 1,
+        "salaryMEur": 7,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 76,
+      "consistency": 80,
+      "wheelToWheel": 73,
+      "composure": 58,
+      "tyreManagement": 73,
+      "wetWeather": 73,
+      "adaptability": 62,
+      "feedback": 60,
       "growthBase": 85,
-      "developmentSpeed": 90,
+      "developmentSpeed": 78,
+      "cliffSpeed": 50,
+      "preferredCarStyle": -16,
+      "ambition": 75,
+      "reputation": 58,
+      "happiness": 66,
+      "number": 12,
+      "traits": [
+        "ERRATIC"
+      ]
+    },
+    {
+      "catalogueId": 17,
+      "age": 21,
+      "seat": {
+        "series": "FA",
+        "teamId": 9,
+        "seatIndex": 0,
+        "salaryMEur": 16,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 85,
+      "consistency": 88,
+      "wheelToWheel": 86,
+      "composure": 68,
+      "tyreManagement": 79,
+      "wetWeather": 84,
+      "adaptability": 71,
+      "feedback": 74,
+      "growthBase": 93,
+      "developmentSpeed": 96,
+      "cliffSpeed": 44,
+      "preferredCarStyle": -15,
+      "ambition": 75,
+      "reputation": 78,
+      "happiness": 80,
+      "number": 77,
+      "traits": []
+    },
+    {
+      "catalogueId": 18,
+      "age": 39,
+      "seat": {
+        "series": "FA",
+        "teamId": 9,
+        "seatIndex": 1,
+        "salaryMEur": 9,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 55,
+      "consistency": 56,
+      "wheelToWheel": 55,
+      "composure": 57,
+      "tyreManagement": 56,
+      "wetWeather": 58,
+      "adaptability": 61,
+      "feedback": 59,
+      "growthBase": 93,
+      "developmentSpeed": 95,
+      "cliffSpeed": 30,
+      "preferredCarStyle": 28,
+      "ambition": 95,
+      "reputation": 85,
+      "happiness": 72,
+      "number": 27,
+      "traits": [
+        "QUALIFIER"
+      ]
+    },
+    {
+      "catalogueId": 19,
+      "age": 37,
+      "seat": {
+        "series": "FA",
+        "teamId": 10,
+        "seatIndex": 0,
+        "salaryMEur": 11,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 53,
+      "consistency": 57,
+      "wheelToWheel": 53,
+      "composure": 57,
+      "tyreManagement": 56,
+      "wetWeather": 58,
+      "adaptability": 59,
+      "feedback": 60,
+      "growthBase": 93,
+      "developmentSpeed": 97,
+      "cliffSpeed": 30,
+      "preferredCarStyle": 16,
+      "ambition": 95,
+      "reputation": 88,
+      "happiness": 70,
+      "number": 77,
+      "traits": [
+        "METRONOME"
+      ]
+    },
+    {
+      "catalogueId": 20,
+      "age": 22,
+      "seat": {
+        "series": "FA",
+        "teamId": 10,
+        "seatIndex": 1,
+        "salaryMEur": 6,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 79,
+      "consistency": 81,
+      "wheelToWheel": 81,
+      "composure": 86,
+      "tyreManagement": 81,
+      "wetWeather": 78,
+      "adaptability": 73,
+      "feedback": 67,
+      "growthBase": 93,
+      "developmentSpeed": 98,
+      "cliffSpeed": 46,
+      "preferredCarStyle": -23,
+      "ambition": 75,
+      "reputation": 70,
+      "happiness": 72,
+      "number": 23,
+      "traits": []
+    },
+    {
+      "catalogueId": 21,
+      "age": 20,
+      "seat": {
+        "series": "FA",
+        "teamId": 11,
+        "seatIndex": 0,
+        "salaryMEur": 14,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 87,
+      "consistency": 88,
+      "wheelToWheel": 86,
+      "composure": 75,
+      "tyreManagement": 84,
+      "wetWeather": 83,
+      "adaptability": 86,
+      "feedback": 78,
+      "growthBase": 98,
+      "developmentSpeed": 100,
       "cliffSpeed": 40,
-      "preferredCarStyle": 0,
-      "ambition": 80,
-      "traits": ["SETUP_SPECIALIST"],
-      "retirementAgeBias": 0,
-      "wants1IfChampion": true,
-      "debutYear": 2028
+      "preferredCarStyle": 13,
+      "ambition": 75,
+      "reputation": 80,
+      "happiness": 78,
+      "number": 17,
+      "traits": [
+        "RESTART_GOD"
+      ]
+    },
+    {
+      "catalogueId": 22,
+      "age": 22,
+      "seat": {
+        "series": "FA",
+        "teamId": 11,
+        "seatIndex": 1,
+        "salaryMEur": 12,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 83,
+      "consistency": 84,
+      "wheelToWheel": 78,
+      "composure": 67,
+      "tyreManagement": 82,
+      "wetWeather": 80,
+      "adaptability": 74,
+      "feedback": 70,
+      "growthBase": 93,
+      "developmentSpeed": 86,
+      "cliffSpeed": 46,
+      "preferredCarStyle": -21,
+      "ambition": 75,
+      "reputation": 75,
+      "happiness": 74,
+      "number": 4,
+      "traits": [
+        "INTENSE"
+      ]
+    },
+    {
+      "catalogueId": 23,
+      "status": "FREE_AGENT",
+      "age": 22,
+      "pace": 78,
+      "consistency": 82,
+      "wheelToWheel": 78,
+      "composure": 88,
+      "tyreManagement": 76,
+      "wetWeather": 74,
+      "adaptability": 79,
+      "feedback": 80,
+      "growthBase": 88,
+      "developmentSpeed": 78,
+      "cliffSpeed": 46,
+      "preferredCarStyle": 12,
+      "ambition": 88,
+      "reputation": 72,
+      "happiness": 74,
+      "number": 84,
+      "traits": [
+        "METRONOME"
+      ]
+    },
+    {
+      "catalogueId": 24,
+      "status": "FREE_AGENT",
+      "age": 24,
+      "pace": 77,
+      "consistency": 78,
+      "wheelToWheel": 76,
+      "composure": 80,
+      "tyreManagement": 74,
+      "wetWeather": 79,
+      "adaptability": 78,
+      "feedback": 77,
+      "growthBase": 86,
+      "developmentSpeed": 74,
+      "cliffSpeed": 42,
+      "preferredCarStyle": -8,
+      "ambition": 86,
+      "reputation": 68,
+      "happiness": 70,
+      "number": 3,
+      "traits": [
+        "CONSERVATIVE"
+      ]
+    },
+    {
+      "catalogueId": 25,
+      "status": "RETIRED",
+      "age": 43,
+      "pace": 61,
+      "consistency": 58,
+      "wheelToWheel": 62,
+      "composure": 59,
+      "tyreManagement": 59,
+      "wetWeather": 63,
+      "adaptability": 64,
+      "feedback": 60,
+      "growthBase": 90,
+      "developmentSpeed": 89,
+      "cliffSpeed": 33,
+      "preferredCarStyle": 32,
+      "ambition": 92,
+      "reputation": 82,
+      "happiness": 80,
+      "number": 12,
+      "careerStats": {
+        "FA": {
+          "races": 180,
+          "wins": 22,
+          "poles": 15,
+          "podiums": 55,
+          "fastestLaps": 18,
+          "points": 1450,
+          "championships": 0
+        }
+      }
+    },
+    {
+      "catalogueId": 27,
+      "status": "RETIRED",
+      "age": 71,
+      "pace": 98,
+      "consistency": 100,
+      "wheelToWheel": 95,
+      "composure": 100,
+      "tyreManagement": 99,
+      "wetWeather": 99,
+      "adaptability": 100,
+      "feedback": 99,
+      "growthBase": 31,
+      "developmentSpeed": 63,
+      "cliffSpeed": 0,
+      "preferredCarStyle": 75,
+      "ambition": 75,
+      "reputation": 99,
+      "happiness": 92,
+      "number": 20,
+      "careerStats": {
+        "FA": {
+          "races": 120,
+          "wins": 25,
+          "poles": 40,
+          "podiums": 75,
+          "fastestLaps": 28,
+          "points": 1950,
+          "championships": 3
+        }
+      },
+      "traits": [
+        "METRONOME",
+        "TYRE_WHISPERER",
+        "ICE_COLD",
+        "NATURAL_LEADER"
+      ]
+    },
+    {
+      "catalogueId": 28,
+      "status": "RETIRED",
+      "age": 67,
+      "pace": 93,
+      "consistency": 90,
+      "wheelToWheel": 94,
+      "composure": 90,
+      "tyreManagement": 91,
+      "wetWeather": 92,
+      "adaptability": 93,
+      "feedback": 91,
+      "growthBase": 30,
+      "developmentSpeed": 50,
+      "cliffSpeed": 0,
+      "preferredCarStyle": 30,
+      "ambition": 75,
+      "reputation": 95,
+      "happiness": 90,
+      "number": 39,
+      "careerStats": {
+        "FA": {
+          "races": 100,
+          "wins": 18,
+          "poles": 32,
+          "podiums": 62,
+          "fastestLaps": 22,
+          "points": 1700,
+          "championships": 2
+        }
+      },
+      "traits": [
+        "RACER",
+        "METRONOME"
+      ]
+    },
+    {
+      "catalogueId": 37,
+      "status": "RETIRED",
+      "age": 67,
+      "pace": 87,
+      "consistency": 74,
+      "wheelToWheel": 89,
+      "composure": 72,
+      "tyreManagement": 79,
+      "wetWeather": 83,
+      "adaptability": 87,
+      "feedback": 87,
+      "growthBase": 20,
+      "developmentSpeed": 40,
+      "cliffSpeed": 0,
+      "preferredCarStyle": 52,
+      "ambition": 75,
+      "reputation": 85,
+      "happiness": 80,
+      "number": 75,
+      "careerStats": {
+        "FA": {
+          "races": 95,
+          "wins": 12,
+          "poles": 18,
+          "podiums": 42,
+          "fastestLaps": 15,
+          "points": 1200,
+          "championships": 0
+        }
+      },
+      "traits": [
+        "RECKLESS",
+        "ERRATIC"
+      ]
+    },
+    {
+      "catalogueId": 285,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 101,
+        "seatIndex": 0,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 79,
+      "consistency": 75,
+      "wheelToWheel": 69,
+      "composure": 76,
+      "tyreManagement": 74,
+      "wetWeather": 78,
+      "adaptability": 76,
+      "feedback": 69,
+      "growthBase": 87,
+      "developmentSpeed": 65,
+      "cliffSpeed": 31,
+      "preferredCarStyle": 42,
+      "ambition": 91,
+      "traits": [
+        "RACER"
+      ],
+      "rookie": false
+    },
+    {
+      "catalogueId": 277,
+      "age": 20,
+      "seat": {
+        "series": "FB",
+        "teamId": 101,
+        "seatIndex": 1,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 81,
+      "consistency": 77,
+      "wheelToWheel": 81,
+      "composure": 72,
+      "tyreManagement": 73,
+      "wetWeather": 78,
+      "adaptability": 72,
+      "feedback": 82,
+      "growthBase": 88,
+      "developmentSpeed": 71,
+      "cliffSpeed": 54,
+      "preferredCarStyle": 28,
+      "ambition": 85,
+      "traits": [
+        "TYRE_WHISPERER"
+      ],
+      "rookie": true
+    },
+    {
+      "catalogueId": 272,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 102,
+        "seatIndex": 0,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 80,
+      "consistency": 79,
+      "wheelToWheel": 74,
+      "composure": 70,
+      "tyreManagement": 75,
+      "wetWeather": 72,
+      "adaptability": 75,
+      "feedback": 81,
+      "growthBase": 89,
+      "developmentSpeed": 68,
+      "cliffSpeed": 52,
+      "preferredCarStyle": -49,
+      "ambition": 75,
+      "traits": [
+        "QUALIFIER"
+      ],
+      "rookie": true
+    },
+    {
+      "catalogueId": 280,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 102,
+        "seatIndex": 1,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 80,
+      "consistency": 79,
+      "wheelToWheel": 77,
+      "composure": 84,
+      "tyreManagement": 76,
+      "wetWeather": 74,
+      "adaptability": 73,
+      "feedback": 83,
+      "growthBase": 82,
+      "developmentSpeed": 58,
+      "cliffSpeed": 40,
+      "preferredCarStyle": 18,
+      "ambition": 75,
+      "traits": [
+        "METRONOME"
+      ],
+      "rookie": true
+    },
+    {
+      "catalogueId": 276,
+      "age": 22,
+      "seat": {
+        "series": "FB",
+        "teamId": 103,
+        "seatIndex": 0,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 70,
+      "consistency": 73,
+      "wheelToWheel": 69,
+      "composure": 77,
+      "tyreManagement": 68,
+      "wetWeather": 74,
+      "adaptability": 74,
+      "feedback": 76,
+      "growthBase": 75,
+      "developmentSpeed": 64,
+      "cliffSpeed": 45,
+      "preferredCarStyle": 6,
+      "ambition": 79,
+      "traits": [],
+      "rookie": true
+    },
+    {
+      "catalogueId": 278,
+      "age": 22,
+      "seat": {
+        "series": "FB",
+        "teamId": 103,
+        "seatIndex": 1,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 73,
+      "consistency": 74,
+      "wheelToWheel": 69,
+      "composure": 73,
+      "tyreManagement": 70,
+      "wetWeather": 67,
+      "adaptability": 74,
+      "feedback": 76,
+      "growthBase": 82,
+      "developmentSpeed": 75,
+      "cliffSpeed": 58,
+      "preferredCarStyle": -14,
+      "ambition": 90,
+      "traits": [],
+      "rookie": false
+    },
+    {
+      "catalogueId": 284,
+      "age": 20,
+      "seat": {
+        "series": "FB",
+        "teamId": 103,
+        "seatIndex": 2,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 70,
+      "consistency": 74,
+      "wheelToWheel": 70,
+      "composure": 68,
+      "tyreManagement": 71,
+      "wetWeather": 68,
+      "adaptability": 69,
+      "feedback": 76,
+      "growthBase": 81,
+      "developmentSpeed": 68,
+      "cliffSpeed": 48,
+      "preferredCarStyle": 49,
+      "ambition": 75,
+      "traits": [],
+      "rookie": true
+    },
+    {
+      "catalogueId": 292,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 104,
+        "seatIndex": 0,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 70,
+      "consistency": 69,
+      "wheelToWheel": 70,
+      "composure": 70,
+      "tyreManagement": 68,
+      "wetWeather": 70,
+      "adaptability": 64,
+      "feedback": 75,
+      "growthBase": 85,
+      "developmentSpeed": 76,
+      "cliffSpeed": 35,
+      "preferredCarStyle": 9,
+      "ambition": 75,
+      "traits": [],
+      "rookie": false
+    },
+    {
+      "catalogueId": 273,
+      "age": 23,
+      "seat": {
+        "series": "FB",
+        "teamId": 104,
+        "seatIndex": 1,
+        "salaryMEur": 1.5,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 67,
+      "consistency": 68,
+      "wheelToWheel": 68,
+      "composure": 62,
+      "tyreManagement": 66,
+      "wetWeather": 63,
+      "adaptability": 64,
+      "feedback": 73,
+      "growthBase": 82,
+      "developmentSpeed": 58,
+      "cliffSpeed": 28,
+      "preferredCarStyle": 9,
+      "ambition": 75,
+      "traits": [],
+      "rookie": false
+    },
+    {
+      "catalogueId": 295,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 201,
+        "seatIndex": 0,
+        "salaryMEur": 0.8,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 66,
+      "consistency": 62,
+      "wheelToWheel": 65,
+      "composure": 56,
+      "tyreManagement": 60,
+      "wetWeather": 62,
+      "adaptability": 57,
+      "feedback": 67,
+      "growthBase": 88,
+      "developmentSpeed": 70,
+      "cliffSpeed": 28,
+      "preferredCarStyle": 16,
+      "ambition": 75,
+      "traits": [
+        "RACER"
+      ],
+      "rookie": true
+    },
+    {
+      "catalogueId": 298,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 201,
+        "seatIndex": 1,
+        "salaryMEur": 0.8,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 64,
+      "consistency": 61,
+      "wheelToWheel": 64,
+      "composure": 55,
+      "tyreManagement": 59,
+      "wetWeather": 63,
+      "adaptability": 59,
+      "feedback": 55,
+      "growthBase": 94,
+      "developmentSpeed": 73,
+      "cliffSpeed": 70,
+      "preferredCarStyle": 17,
+      "ambition": 75,
+      "traits": [],
+      "rookie": true
+    },
+    {
+      "catalogueId": 301,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 202,
+        "seatIndex": 0,
+        "salaryMEur": 0.8,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 53,
+      "consistency": 50,
+      "wheelToWheel": 51,
+      "composure": 53,
+      "tyreManagement": 47,
+      "wetWeather": 50,
+      "adaptability": 57,
+      "feedback": 54,
+      "growthBase": 88,
+      "developmentSpeed": 69,
+      "cliffSpeed": 58,
+      "preferredCarStyle": 6,
+      "ambition": 75,
+      "traits": [],
+      "rookie": false
+    },
+    {
+      "catalogueId": 303,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 202,
+        "seatIndex": 1,
+        "salaryMEur": 0.8,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 59,
+      "consistency": 56,
+      "wheelToWheel": 56,
+      "composure": 57,
+      "tyreManagement": 54,
+      "wetWeather": 56,
+      "adaptability": 61,
+      "feedback": 51,
+      "growthBase": 82,
+      "developmentSpeed": 81,
+      "cliffSpeed": 65,
+      "preferredCarStyle": 49,
+      "ambition": 75,
+      "traits": [],
+      "rookie": true
+    },
+    {
+      "catalogueId": 294,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 203,
+        "seatIndex": 0,
+        "salaryMEur": 0.8,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 64,
+      "consistency": 64,
+      "wheelToWheel": 64,
+      "composure": 55,
+      "tyreManagement": 62,
+      "wetWeather": 64,
+      "adaptability": 62,
+      "feedback": 55,
+      "growthBase": 84,
+      "developmentSpeed": 63,
+      "cliffSpeed": 33,
+      "preferredCarStyle": 13,
+      "ambition": 75,
+      "traits": [
+        "CAR_CHAMELEON"
+      ],
+      "rookie": false
+    },
+    {
+      "catalogueId": 309,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 203,
+        "seatIndex": 1,
+        "salaryMEur": 0.8,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 59,
+      "consistency": 56,
+      "wheelToWheel": 57,
+      "composure": 59,
+      "tyreManagement": 57,
+      "wetWeather": 59,
+      "adaptability": 49,
+      "feedback": 49,
+      "growthBase": 79,
+      "developmentSpeed": 68,
+      "cliffSpeed": 48,
+      "preferredCarStyle": 43,
+      "ambition": 75,
+      "traits": [],
+      "rookie": true
     }
   ],
   "extraEngineManufacturers": [
@@ -220,10 +1906,41 @@
       "name": "Apex Power",
       "color": "#e11d48",
       "affinities": {
-        "architecture": {"V6": 0.90, "V8": 0.40, "V10": 0.35, "V12": 0.30, "NO_ICE": 0.50},
-        "technology": {"NATURALLY_ASPIRATED": 0.30, "TURBO": 0.85, "BI_TURBO": 0.70, "E_TURBO": 0.90, "HEAT_RECOVERY": 0.60, "HIGH_EFFICIENCY_COMBUSTION": 0.50, "ELECTRIC_DRIVE": 0.40},
-        "fuel": {"STANDARD_FUEL": 0.50, "SUSTAINABLE_FUEL": 0.90, "SYNTHETIC_FUEL": 0.60, "BIOFUEL": 0.40, "HYDROGEN_COMBUSTION": 0.30, "NO_FUEL": 0.20},
-        "electrification": {"COMBUSTION": 0.40, "HYBRID_15": 0.50, "HYBRID_25": 0.60, "HYBRID_30": 0.70, "HYBRID_40": 0.80, "HYBRID_50": 0.85, "HYBRID_60": 0.75, "HYBRID_75": 0.60, "FULL_ELECTRIC": 0.30}
+        "architecture": {
+          "V6": 0.9,
+          "V8": 0.4,
+          "V10": 0.35,
+          "V12": 0.3,
+          "NO_ICE": 0.5
+        },
+        "technology": {
+          "NATURALLY_ASPIRATED": 0.3,
+          "TURBO": 0.85,
+          "BI_TURBO": 0.7,
+          "E_TURBO": 0.9,
+          "HEAT_RECOVERY": 0.6,
+          "HIGH_EFFICIENCY_COMBUSTION": 0.5,
+          "ELECTRIC_DRIVE": 0.4
+        },
+        "fuel": {
+          "STANDARD_FUEL": 0.5,
+          "SUSTAINABLE_FUEL": 0.9,
+          "SYNTHETIC_FUEL": 0.6,
+          "BIOFUEL": 0.4,
+          "HYDROGEN_COMBUSTION": 0.3,
+          "NO_FUEL": 0.2
+        },
+        "electrification": {
+          "COMBUSTION": 0.4,
+          "HYBRID_15": 0.5,
+          "HYBRID_25": 0.6,
+          "HYBRID_30": 0.7,
+          "HYBRID_40": 0.8,
+          "HYBRID_50": 0.85,
+          "HYBRID_60": 0.75,
+          "HYBRID_75": 0.6,
+          "FULL_ELECTRIC": 0.3
+        }
       }
     }
   ]
