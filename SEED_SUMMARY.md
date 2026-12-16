@@ -9,7 +9,7 @@
   - Formula A: 22 seated
   - Formula B: 22 seated
   - Formula C: 30 seated
-  - Free agents: 2
+  - Free agents: 5
   - Retired / legacy Formula A pool: 263
 - Teams:
   - Formula A: 11
