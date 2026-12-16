@@ -10967,18 +10967,140 @@
       ],
       "careerStats": {
         "FA": {
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
+          "wins": 4,
+          "podiums": 29,
+          "poles": 6,
           "championships": 0,
-          "races": 0,
-          "fastestLaps": 0,
-          "points": 0,
+          "races": 229,
+          "fastestLaps": 4,
+          "points": 1336.5,
           "sprintWins": 0,
           "grandChelems": 0
         }
       },
-      "pastSeasons": [],
+      "pastSeasons": [
+        {
+          "year": 2015,
+          "races": 19,
+          "position": 15,
+          "points": 18,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 33
+        },
+        {
+          "year": 2016,
+          "races": 21,
+          "position": 12,
+          "points": 46,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 33
+        },
+        {
+          "year": 2017,
+          "races": 20,
+          "position": 9,
+          "points": 54,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 33
+        },
+        {
+          "year": 2018,
+          "races": 21,
+          "position": 10,
+          "points": 53,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 26
+        },
+        {
+          "year": 2019,
+          "races": 21,
+          "position": 6,
+          "points": 96,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 4
+        },
+        {
+          "year": 2020,
+          "races": 16,
+          "position": 6,
+          "points": 105,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 1,
+          "teamId": 4
+        },
+        {
+          "year": 2021,
+          "races": 22,
+          "position": 5,
+          "points": 164.5,
+          "wins": 0,
+          "podiums": 4,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 2
+        },
+        {
+          "year": 2022,
+          "races": 22,
+          "position": 5,
+          "points": 246,
+          "wins": 1,
+          "podiums": 9,
+          "poles": 3,
+          "fastestLaps": 2,
+          "teamId": 2
+        },
+        {
+          "year": 2023,
+          "races": 21,
+          "position": 7,
+          "points": 200,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 2,
+          "fastestLaps": 0,
+          "teamId": 2
+        },
+        {
+          "year": 2024,
+          "races": 23,
+          "position": 5,
+          "points": 290,
+          "wins": 2,
+          "podiums": 9,
+          "poles": 1,
+          "fastestLaps": 1,
+          "teamId": 2
+        },
+        {
+          "year": 2025,
+          "races": 23,
+          "position": 9,
+          "points": 64,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 8
+        }
+      ],
       "firstName": "Carlos",
       "lastName": "Sainz",
       "code": "SAI"
