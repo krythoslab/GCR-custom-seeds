@@ -4,7 +4,7 @@
 
 The seed starts in 2026. Current Formula A seats are matched to the official FIA Abu Dhabi 2026 entry list. Formula B and Formula C use the complete 2026 FIA Formula 2 and Formula 3 season-opening entry lists, not merely the title contenders. Driver identities are linked through the GCR catalogue's permanent IDs; game ratings are taken from the catalogue or retained seed values, not presented as real-world performance measurements.
 
-The retired pool contains **189** legacy drivers: the catalogue's historical Formula A / retired records across its 1990, 2005, 2012 and 2026 seed references, plus 27 additional known former F1 drivers whose catalogue history otherwise placed them in feeder categories. Their GCR catalogue display names are retained; this seed does not apply visual/name customizations.
+The retired pool contains **263** legacy drivers: the catalogue's historical Formula A / retired records across its 1990, 2005, 2012 and 2026 seed references, plus 101 additional known former F1 drivers whose catalogue history otherwise placed them in feeder categories. Their GCR catalogue display names are retained; this seed does not apply visual/name customizations.
 
 ## Formula A — 2026 FIA entry list
 
@@ -106,99 +106,173 @@ The table lists every retired catalogue identity instantiated in the seed. These
 | 27 | Alain Toast |
 | 28 | Alessandro Panini |
 | 29 | Alex Coffee |
+| 30 | Alex Yoong |
+| 31 | Alex Zanardi |
+| 33 | Alexander Wurz |
 | 34 | Allan McDish |
+| 35 | AndrÃ© Lotterer |
+| 36 | Andrea Chiesa |
 | 37 | Andrea de Crasharis |
 | 38 | Andrea Monterminator |
+| 39 | Anthony Davidson |
+| 40 | Antonio Giovinazzi |
+| 41 | AntÃ´nio Pizzonia |
 | 42 | Ayrton Sendya |
+| 44 | Bertrand Gachot |
+| 45 | Brendon Hartley |
 | 46 | Bruno Giacomelli |
 | 47 | Bruno Sienna |
 | 48 | Charles Pique |
 | 49 | Christian Fittipaldi |
 | 50 | Christian Clean |
 | 51 | Christijan All-Beers |
+| 53 | Cristiano Da Matta |
 | 54 | Damon Uphill |
 | 55 | Daniel Rizzardo |
+| 56 | Daniil Kvyat |
 | 57 | David Brab-Ham |
 | 58 | David Coolhard |
 | 59 | Derek Warlock |
+| 60 | Domenico Schiattarella |
 | 61 | Eddie Irvine |
+| 62 | Emanuele Naspetti |
 | 63 | Emanuele Piro |
+| 65 | Enrique Bernoldi |
 | 66 | Eric Bernhard |
 | 67 | Eric van de Pool |
 | 68 | Erik Comet |
 | 69 | Esteban Gutierras |
+| 70 | Esteban Tuero |
 | 71 | Fabrizio Bar Pizza |
 | 72 | Felipe Pasta |
 | 73 | Felipe Nasser |
+| 76 | Gabriele Tarquini |
+| 78 | GastÃ³n Mazzacane |
 | 79 | Gerhard Burger |
 | 80 | Giancarlo Fishichella |
+| 82 | Gianni Morbidelli |
 | 83 | Guido van de Gard |
+| 86 | Giovanni Lavaggi |
+| 87 | Gregor Foitek |
 | 89 | Heikki Kovalatte |
 | 90 | Heinz-Harald Frenzy |
+| 91 | Hideki Noda |
 | 92 | Ivan Cappelli |
+| 93 | Jack Aitken |
 | 95 | Jacques Villeneuve |
+| 96 | Jaime Alguersuari |
+| 97 | Jan Lammers |
+| 98 | Jan Magnussen |
 | 99 | Jarno Truly |
 | 100 | Jean Allez |
+| 102 | Jean-Denis DÃ©lÃ©traz |
 | 103 | Jean-Eric Verge |
+| 104 | Jean-Marc Gounoon |
 | 105 | Jenson Buttoned |
+| 106 | JÃ©rÃ´me D'Ambrosio |
 | 107 | Jyrki Lake |
 | 108 | Johnny Herbert |
 | 109 | Jolyan Parmer |
 | 110 | Jos Verstappen |
 | 111 | Juan Pablo Montoyota |
+| 112 | Jules Bianchi |
+| 113 | Julian Bailey |
+| 114 | Justin Wilson |
 | 115 | Kamui Kobayummy |
 | 116 | Karl Wendlinger |
+| 117 | Karun Chandhok |
 | 118 | Kazuki Nakajimma |
 | 119 | Kevin Magnussen |
 | 120 | Kimi Rye-cone |
+| 121 | Logan Sargeant |
 | 122 | Luca Bad-Oer |
 | 123 | Lucas di Grassy |
+| 124 | Luciano Burti |
+| 125 | Marc GenÃ© |
 | 126 | Marco Apicello |
 | 127 | Markus Eriksen |
+| 128 | Mark Blundell |
 | 129 | Mark Webbed |
+| 130 | Markus Winkelhock |
 | 131 | Martin Brundle |
 | 132 | Martin Donutly |
 | 133 | Mauricio Googlement |
 | 134 | Max Chiltern |
+| 136 | Michael Andretti |
 | 137 | Michael Bartels |
 | 138 | Michael Shoemaker |
 | 139 | Michele Al-Burrito |
+| 140 | Mick Schumacher |
 | 141 | Mika Hakkattack |
 | 142 | Mika Salon |
 | 144 | Narain Kartikeyboard |
 | 145 | Nelson Picket Jr |
 | 146 | Nelson Picket |
+| 147 | Nicholas Latifi |
 | 148 | Nick Heidfield |
 | 149 | Nico Roseberg |
+| 150 | Nicola Larini |
+| 151 | Nicolas Kiesa |
 | 152 | Nigel Mandrill |
+| 153 | Nikita Mazepin |
+| 154 | Norberto Fontana |
+| 155 | Nyck De Vries |
+| 157 | Olivier Grouillard |
 | 158 | Olivier Panache |
 | 159 | Paolo Vanilla |
+| 160 | Pascal Wehrlein |
 | 161 | Pastor Maldon'tado |
 | 162 | Patrick French-Fry |
+| 163 | Paul Belmondo |
 | 164 | Paul D'Rest |
 | 166 | Pedro de la RosÃ© |
+| 167 | Pedro Diniz |
 | 168 | Pedro Lamy |
+| 170 | Philippe Adams |
 | 171 | Philippe Alliot |
 | 172 | Pierluigi Martini |
+| 173 | Pietro Fittipaldi |
 | 174 | Ralf Shoemaker |
+| 175 | Ralph Firman |
+| 176 | Ricardo Rosset |
+| 177 | Ricardo Zonta |
 | 178 | Riccardo Pastry |
 | 179 | Ryo Haryanto |
+| 180 | Robert Doornbos |
 | 181 | Robert Kubrick |
+| 182 | Roberto Merhi |
 | 183 | Roberto More-or-less |
+| 184 | Roland Ratzenberger |
 | 185 | Romain Grossjeans |
 | 186 | Rubens Barri-Hello |
+| 187 | Sakon Yamamoto |
 | 188 | Satoru Nakajimma |
 | 189 | Scott Speeds |
 | 190 | Sebastian Fettle |
+| 191 | SÃ©bastien Bourdais |
 | 192 | Sebastien Bwoemi |
+| 193 | Sergey Sirotkin |
+| 194 | Shinji Nakano |
 | 195 | Stefan Johansson |
 | 196 | Stefano Moderna |
+| 197 | StÃ©phane Sarrazin |
+| 198 | Stoffel Vandoorne |
+| 199 | Taki Inoue |
 | 200 | Takuma Sat-Nav |
+| 201 | Tarso Marques |
 | 202 | Thierry Bouts-In |
 | 203 | Tiago Monte-Carlo |
 | 204 | Timo Clock |
+| 205 | TomÃ¡Å¡ Enge |
+| 206 | Toranosuke Takagi |
+| 207 | Toshio Suzuki |
 | 208 | Ukyo Katayummy |
 | 210 | Vitaly Petrol |
+| 211 | Vitantonio Liuzzi |
+| 212 | Will Stevens |
+| 213 | Yannick Dalmas |
+| 214 | Yuji Ide |
+| 216 | Zsolt Baumgartner |
 | 324 | Alan Joinks |
 | 325 | Alberto Ascarry |
 | 326 | Bill Vroomkovich |
@@ -291,6 +365,18 @@ The table lists every retired catalogue identity instantiated in the seed. These
 | 413 | Walt Forkner |
 | 414 | Wolfgang Von Drifts |
 
+## Free-agent pool
+
+The five free agents are available in the Formula A market at career start. Three are former 2025 F1 race drivers who do not appear on the 2026 grid; two are the existing feeder-series prospects.
+
+| Catalogue ID | GCR catalogue name |
+|---:|---|
+| 23 | Leandro Fornarolo |
+| 24 | Luke Brownie |
+| 88 | Guanyu Zhou |
+| 94 | Jack Doohan |
+| 215 | Yuki Tsunoda |
+
 ## Sources
 
 - FIA, 2026 Formula 1 Abu Dhabi Grand Prix media kit — final 2026 Formula A entry list: https://www.fia.com/sites/default/files/document.pdf
@@ -307,6 +393,6 @@ The table lists every retired catalogue identity instantiated in the seed. These
 - The 2026 Formula A roster reflects the FIA Abu Dhabi entry list. The F2/F3 lists are the official season-opening grids.
 - The 2026 calendar is represented with the 23 rounds in the final season schedule available at the time this seed was prepared; the Malaysia circuit entry is used for the relocated Bahrain round.
 - The 2025 history rows are supplied only for Norris, Verstappen and Piastri, where complete season-level statistics were cross-checked. Other drivers are not assigned invented historical totals.
-- The 189 retired identities are present as RETIRED records. This seed does not fabricate their full career totals or every historical season result.
-- Formula A car and engine ratings are explicit GCR balance choices informed by the previous competitive order; they are not published telemetry or real-world engine measurements.
+- The 263 retired identities are present as RETIRED records. This seed does not fabricate their full career totals or every historical season result.
+- Formula A car and engine ratings are GCR balance choices informed by the previous competitive order; they are not published telemetry or real-world engine measurements. The active engine mapping follows the 2026 manufacturer groups: Red Bull-Ford, Ferrari, Mercedes, Honda and Audi.
 - Structural validation is not the same as successful import into the game. A final in-game import remains the acceptance test.
