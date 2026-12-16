@@ -101,6 +101,65 @@ require(all(x in fa_pool for x in summary["bestDriverIds"]), "invalid summary be
 require(all(x in {t["id"] for t in groups["FA"]} for x in summary["bestTeamIds"]),
         "invalid summary bestTeamIds")
 
+# The 2026 Formula A grid must match the confirmed 2026 team allocation and numbers.
+f1_team_by_driver = {
+    1: 1, 22: 1, 3: 2, 5: 2, 6: 3, 21: 3, 7: 4, 8: 4,
+    9: 5, 10: 5, 12: 6, 16: 6, 13: 7, 14: 7, 15: 8, 4: 8,
+    11: 9, 17: 9, 18: 10, 20: 10, 2: 11, 19: 11,
+}
+f1_numbers = {
+    1: 3, 2: 11, 3: 16, 4: 55, 5: 44, 6: 63, 7: 1, 8: 81,
+    9: 14, 10: 18, 11: 31, 12: 10, 13: 30, 14: 41, 15: 23,
+    16: 43, 17: 87, 18: 27, 19: 77, 20: 5, 21: 12, 22: 6,
+}
+valid_f1_traits = {
+    "RACER", "RAINMASTER", "ICE_COLD", "TYRE_WHISPERER", "METRONOME",
+    "ONE_LAP_WONDER", "INTENSE", "CAR_CHAMELEON", "SETUP_SPECIALIST",
+    "QUALIFIER", "RESTART_GOD", "RECKLESS", "COLD_TYRES",
+    "COMEBACK_KING", "IMMOVABLE_OBJECT",
+}
+for driver_id, team_id in f1_team_by_driver.items():
+    driver = by_id[driver_id]
+    require(driver.get("seat", {}).get("series") == "FA",
+            f"2026 F1 driver {driver_id} is not seated in FA")
+    require(driver["seat"]["teamId"] == team_id,
+            f"incorrect 2026 team assignment for F1 driver {driver_id}")
+    require(driver.get("number") == f1_numbers[driver_id],
+            f"incorrect 2026 race number for F1 driver {driver_id}")
+    stats = driver.get("careerStats", {}).get("FA")
+    require(isinstance(stats, dict), f"missing FA career history for driver {driver_id}")
+    for field in ("wins", "podiums", "poles", "championships"):
+        require(isinstance(stats.get(field), int) and stats[field] >= 0,
+                f"invalid careerStats.{field} for driver {driver_id}")
+    require(stats["wins"] <= stats["podiums"],
+            f"career wins exceed podiums for driver {driver_id}")
+    for field in ("pace", "consistency", "wheelToWheel", "composure",
+                  "tyreManagement", "wetWeather", "adaptability", "feedback",
+                  "growthBase", "developmentSpeed", "cliffSpeed"):
+        require(isinstance(driver.get(field), int) and 0 <= driver[field] <= 100,
+                f"invalid {field} rating for F1 driver {driver_id}")
+    require(all(trait in valid_f1_traits for trait in driver.get("traits", [])),
+            f"unknown trait for F1 driver {driver_id}")
+
+expected_2025_f1_history = {
+    1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 21, 22
+}
+for driver_id in expected_2025_f1_history:
+    require(any(row["year"] == 2025 for row in by_id[driver_id].get("pastSeasons", [])),
+            f"missing 2025 F1 season history for driver {driver_id}")
+for driver_id in (2, 19):
+    require(any(row["year"] == 2024 for row in by_id[driver_id].get("pastSeasons", [])),
+            f"missing last F1 season history for driver {driver_id}")
+
+team_history = career.get("teamPastSeasons", {})
+require(set(team_history) == {str(x) for x in range(1, 11)},
+        "expected 2025 constructor history for the ten 2025 F1 teams")
+for team_id, rows in team_history.items():
+    row = next((x for x in rows if x["year"] == 2025), None)
+    require(row is not None, f"missing 2025 team history for team {team_id}")
+    require(row["wins"] <= row["podiums"] <= row["races"],
+            f"inconsistent 2025 team totals for team {team_id}")
+
 for award in career.get("historicalAwards", []):
     require(award["year"] < career["startYear"], "historical award is not pre-career")
     require(award["category"] in ("FA", "FB", "FC"), "invalid award category")
