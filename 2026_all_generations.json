@@ -269,7 +269,7 @@
         "type": "TEAM_CHAMPION",
         "winnerId": 4,
         "teamId": 4,
-        "value": 0,
+        "value": 833,
         "category": "FA"
       },
       {
@@ -277,10 +277,148 @@
         "type": "TEAM_RUNNER_UP",
         "winnerId": 3,
         "teamId": 3,
-        "value": 0,
+        "value": 469,
+        "category": "FA"
+      },
+      {
+        "year": 2025,
+        "type": "ROOKIE_OF_THE_YEAR",
+        "winnerId": 21,
+        "teamId": 3,
+        "value": 150,
+        "category": "FA"
+      },
+      {
+        "year": 2025,
+        "type": "POLE_POSITION",
+        "winnerId": 1,
+        "teamId": 1,
+        "value": 8,
         "category": "FA"
       }
-    ]
+    ],
+    "teamPastSeasons": {
+      "1": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 3,
+          "points": 451,
+          "wins": 8,
+          "podiums": 15,
+          "poles": 8,
+          "fastestLaps": 3
+        }
+      ],
+      "2": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 4,
+          "points": 398,
+          "wins": 0,
+          "podiums": 7,
+          "poles": 1,
+          "fastestLaps": 2
+        }
+      ],
+      "3": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 2,
+          "points": 469,
+          "wins": 2,
+          "podiums": 12,
+          "poles": 2,
+          "fastestLaps": 6
+        }
+      ],
+      "4": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 1,
+          "points": 833,
+          "wins": 14,
+          "podiums": 34,
+          "poles": 13,
+          "fastestLaps": 12
+        }
+      ],
+      "5": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 7,
+          "points": 89,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        }
+      ],
+      "6": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 10,
+          "points": 22,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        }
+      ],
+      "7": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 6,
+          "points": 92,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0
+        }
+      ],
+      "8": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 5,
+          "points": 137,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
+          "fastestLaps": 1
+        }
+      ],
+      "9": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 8,
+          "points": 79,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        }
+      ],
+      "10": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 9,
+          "points": 70,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0
+        }
+      ]
+    }
   },
   "FA": {
     "engineManufacturers": {
@@ -748,39 +886,48 @@
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 82,
-      "consistency": 72,
-      "wheelToWheel": 86,
-      "composure": 76,
-      "tyreManagement": 79,
-      "wetWeather": 88,
-      "adaptability": 85,
-      "feedback": 75,
-      "growthBase": 98,
-      "developmentSpeed": 97,
-      "cliffSpeed": 24,
+      "pace": 97,
+      "consistency": 96,
+      "wheelToWheel": 97,
+      "composure": 96,
+      "tyreManagement": 94,
+      "wetWeather": 97,
+      "adaptability": 95,
+      "feedback": 93,
+      "growthBase": 80,
+      "developmentSpeed": 70,
+      "cliffSpeed": 28,
       "preferredCarStyle": 48,
       "ambition": 99,
-      "reputation": 95,
+      "reputation": 100,
       "happiness": 88,
-      "number": 1,
+      "number": 3,
       "traits": [
         "RACER",
-        "RAINMASTER"
+        "RAINMASTER",
+        "ICE_COLD"
       ],
       "pastSeasons": [
         {
           "year": 2025,
-          "teamId": 1,
           "races": 24,
           "position": 2,
           "points": 421,
           "wins": 8,
           "podiums": 15,
           "poles": 8,
-          "fastestLaps": 3
+          "fastestLaps": 3,
+          "teamId": 1
         }
-      ]
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 71,
+          "podiums": 127,
+          "poles": 48,
+          "championships": 4
+        }
+      }
     },
     {
       "catalogueId": 2,
@@ -793,24 +940,46 @@
         "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 54,
-      "consistency": 56,
-      "wheelToWheel": 55,
-      "composure": 56,
-      "tyreManagement": 58,
-      "wetWeather": 57,
-      "adaptability": 60,
-      "feedback": 57,
-      "growthBase": 92,
-      "developmentSpeed": 96,
-      "cliffSpeed": 31,
+      "pace": 88,
+      "consistency": 90,
+      "wheelToWheel": 91,
+      "composure": 92,
+      "tyreManagement": 95,
+      "wetWeather": 89,
+      "adaptability": 91,
+      "feedback": 86,
+      "growthBase": 42,
+      "developmentSpeed": 35,
+      "cliffSpeed": 56,
       "preferredCarStyle": 12,
-      "ambition": 94,
-      "reputation": 78,
+      "ambition": 80,
+      "reputation": 90,
       "happiness": 72,
       "number": 11,
       "traits": [
-        "TYRE_WHISPERER"
+        "TYRE_WHISPERER",
+        "METRONOME"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 6,
+          "podiums": 39,
+          "poles": 3,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2024,
+          "teamId": 1,
+          "races": 24,
+          "position": 8,
+          "points": 152,
+          "wins": 0,
+          "podiums": 4,
+          "poles": 0,
+          "fastestLaps": 0
+        }
       ]
     },
     {
@@ -824,24 +993,46 @@
         "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 70,
-      "consistency": 68,
-      "wheelToWheel": 72,
-      "composure": 70,
-      "tyreManagement": 68,
-      "wetWeather": 72,
-      "adaptability": 74,
-      "feedback": 69,
-      "growthBase": 96,
-      "developmentSpeed": 94,
-      "cliffSpeed": 27,
+      "pace": 94,
+      "consistency": 91,
+      "wheelToWheel": 93,
+      "composure": 88,
+      "tyreManagement": 89,
+      "wetWeather": 90,
+      "adaptability": 92,
+      "feedback": 91,
+      "growthBase": 82,
+      "developmentSpeed": 72,
+      "cliffSpeed": 28,
       "preferredCarStyle": 35,
-      "ambition": 96,
-      "reputation": 88,
+      "ambition": 95,
+      "reputation": 95,
       "happiness": 82,
       "number": 16,
       "traits": [
-        "ONE_LAP_WONDER"
+        "ONE_LAP_WONDER",
+        "INTENSE"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 8,
+          "podiums": 50,
+          "poles": 27,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 5,
+          "points": 242,
+          "wins": 0,
+          "podiums": 7,
+          "poles": 1,
+          "fastestLaps": 1,
+          "teamId": 2
+        }
       ]
     },
     {
@@ -855,24 +1046,46 @@
         "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 77,
-      "consistency": 76,
-      "wheelToWheel": 78,
-      "composure": 75,
-      "tyreManagement": 77,
-      "wetWeather": 80,
-      "adaptability": 80,
-      "feedback": 78,
-      "growthBase": 91,
-      "developmentSpeed": 88,
-      "cliffSpeed": 36,
+      "pace": 91,
+      "consistency": 92,
+      "wheelToWheel": 91,
+      "composure": 92,
+      "tyreManagement": 91,
+      "wetWeather": 89,
+      "adaptability": 93,
+      "feedback": 93,
+      "growthBase": 70,
+      "developmentSpeed": 62,
+      "cliffSpeed": 34,
       "preferredCarStyle": 12,
-      "ambition": 91,
-      "reputation": 85,
+      "ambition": 90,
+      "reputation": 92,
       "happiness": 80,
       "number": 55,
       "traits": [
-        "CAR_CHAMELEON"
+        "CAR_CHAMELEON",
+        "SETUP_SPECIALIST"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 4,
+          "podiums": 29,
+          "poles": 6,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 23,
+          "position": 9,
+          "points": 64,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 8
+        }
       ]
     },
     {
@@ -886,25 +1099,47 @@
         "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 85,
-      "consistency": 83,
-      "wheelToWheel": 87,
-      "composure": 85,
-      "tyreManagement": 82,
-      "wetWeather": 89,
-      "adaptability": 88,
-      "feedback": 84,
-      "growthBase": 100,
-      "developmentSpeed": 100,
-      "cliffSpeed": 10,
+      "pace": 93,
+      "consistency": 94,
+      "wheelToWheel": 96,
+      "composure": 96,
+      "tyreManagement": 94,
+      "wetWeather": 97,
+      "adaptability": 94,
+      "feedback": 94,
+      "growthBase": 32,
+      "developmentSpeed": 25,
+      "cliffSpeed": 72,
       "preferredCarStyle": 44,
-      "ambition": 99,
-      "reputation": 98,
+      "ambition": 90,
+      "reputation": 100,
       "happiness": 85,
       "number": 44,
       "traits": [
+        "RACER",
         "RAINMASTER",
-        "RACER"
+        "ICE_COLD"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 105,
+          "podiums": 202,
+          "poles": 104,
+          "championships": 7
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 6,
+          "points": 156,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 1,
+          "teamId": 2
+        }
       ]
     },
     {
@@ -918,24 +1153,46 @@
         "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 72,
-      "consistency": 70,
-      "wheelToWheel": 71,
-      "composure": 72,
-      "tyreManagement": 69,
-      "wetWeather": 72,
-      "adaptability": 75,
-      "feedback": 72,
-      "growthBase": 94,
-      "developmentSpeed": 92,
-      "cliffSpeed": 29,
+      "pace": 92,
+      "consistency": 92,
+      "wheelToWheel": 90,
+      "composure": 91,
+      "tyreManagement": 90,
+      "wetWeather": 89,
+      "adaptability": 91,
+      "feedback": 91,
+      "growthBase": 86,
+      "developmentSpeed": 78,
+      "cliffSpeed": 24,
       "preferredCarStyle": 31,
-      "ambition": 96,
-      "reputation": 75,
+      "ambition": 95,
+      "reputation": 93,
       "happiness": 78,
       "number": 63,
       "traits": [
-        "SETUP_SPECIALIST"
+        "SETUP_SPECIALIST",
+        "METRONOME"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 5,
+          "podiums": 24,
+          "poles": 8,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 4,
+          "points": 319,
+          "wins": 2,
+          "podiums": 9,
+          "poles": 2,
+          "fastestLaps": 3,
+          "teamId": 3
+        }
       ]
     },
     {
@@ -949,38 +1206,47 @@
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 71,
-      "consistency": 69,
-      "wheelToWheel": 72,
-      "composure": 69,
-      "tyreManagement": 70,
-      "wetWeather": 73,
-      "adaptability": 75,
-      "feedback": 70,
-      "growthBase": 95,
-      "developmentSpeed": 94,
-      "cliffSpeed": 27,
+      "pace": 95,
+      "consistency": 94,
+      "wheelToWheel": 91,
+      "composure": 93,
+      "tyreManagement": 90,
+      "wetWeather": 89,
+      "adaptability": 92,
+      "feedback": 90,
+      "growthBase": 88,
+      "developmentSpeed": 82,
+      "cliffSpeed": 24,
       "preferredCarStyle": 28,
-      "ambition": 95,
-      "reputation": 80,
+      "ambition": 96,
+      "reputation": 98,
       "happiness": 76,
-      "number": 4,
+      "number": 1,
       "traits": [
-        "ONE_LAP_WONDER"
+        "ONE_LAP_WONDER",
+        "ICE_COLD"
       ],
       "pastSeasons": [
         {
           "year": 2025,
-          "teamId": 4,
           "races": 24,
           "position": 1,
           "points": 423,
           "wins": 7,
           "podiums": 18,
           "poles": 7,
-          "fastestLaps": 6
+          "fastestLaps": 6,
+          "teamId": 4
         }
-      ]
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 11,
+          "podiums": 44,
+          "poles": 16,
+          "championships": 1
+        }
+      }
     },
     {
       "catalogueId": 8,
@@ -993,38 +1259,47 @@
         "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 89,
-      "consistency": 84,
-      "wheelToWheel": 84,
-      "composure": 84,
-      "tyreManagement": 85,
+      "pace": 94,
+      "consistency": 95,
+      "wheelToWheel": 92,
+      "composure": 94,
+      "tyreManagement": 92,
       "wetWeather": 89,
-      "adaptability": 77,
-      "feedback": 92,
-      "growthBase": 80,
-      "developmentSpeed": 40,
-      "cliffSpeed": 0,
+      "adaptability": 91,
+      "feedback": 89,
+      "growthBase": 93,
+      "developmentSpeed": 88,
+      "cliffSpeed": 20,
       "preferredCarStyle": 85,
-      "ambition": 85,
-      "reputation": 82,
+      "ambition": 94,
+      "reputation": 96,
       "happiness": 84,
       "number": 81,
       "traits": [
-        "ICE_COLD"
+        "ICE_COLD",
+        "METRONOME"
       ],
       "pastSeasons": [
         {
           "year": 2025,
-          "teamId": 4,
           "races": 24,
           "position": 3,
           "points": 410,
           "wins": 7,
           "podiums": 16,
           "poles": 6,
-          "fastestLaps": 6
+          "fastestLaps": 6,
+          "teamId": 4
         }
-      ]
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 9,
+          "podiums": 26,
+          "poles": 6,
+          "championships": 0
+        }
+      }
     },
     {
       "catalogueId": 9,
@@ -1037,26 +1312,47 @@
         "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 96,
+      "pace": 93,
       "consistency": 95,
-      "wheelToWheel": 96,
+      "wheelToWheel": 97,
       "composure": 97,
-      "tyreManagement": 97,
+      "tyreManagement": 96,
       "wetWeather": 98,
-      "adaptability": 99,
+      "adaptability": 98,
       "feedback": 97,
-      "growthBase": 100,
-      "developmentSpeed": 100,
-      "cliffSpeed": 1,
+      "growthBase": 18,
+      "developmentSpeed": 16,
+      "cliffSpeed": 80,
       "preferredCarStyle": 20,
-      "ambition": 75,
-      "reputation": 99,
+      "ambition": 82,
+      "reputation": 100,
       "happiness": 90,
       "number": 14,
       "traits": [
         "RAINMASTER",
         "CAR_CHAMELEON",
         "ICE_COLD"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 32,
+          "podiums": 106,
+          "poles": 22,
+          "championships": 2
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 10,
+          "points": 56,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 5
+        }
       ]
     },
     {
@@ -1070,25 +1366,45 @@
         "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 80,
-      "consistency": 79,
-      "wheelToWheel": 78,
-      "composure": 58,
-      "tyreManagement": 79,
-      "wetWeather": 87,
-      "adaptability": 54,
-      "feedback": 65,
-      "growthBase": 83,
-      "developmentSpeed": 54,
-      "cliffSpeed": 74,
+      "pace": 82,
+      "consistency": 80,
+      "wheelToWheel": 82,
+      "composure": 79,
+      "tyreManagement": 83,
+      "wetWeather": 84,
+      "adaptability": 80,
+      "feedback": 77,
+      "growthBase": 65,
+      "developmentSpeed": 55,
+      "cliffSpeed": 45,
       "preferredCarStyle": 1,
-      "ambition": 75,
-      "reputation": 68,
+      "ambition": 70,
+      "reputation": 78,
       "happiness": 70,
       "number": 18,
       "traits": [
-        "PAY_DRIVER",
-        "WALL_MAGNET"
+        "RAINMASTER"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 3,
+          "poles": 1,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 23,
+          "position": 16,
+          "points": 33,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 5
+        }
       ]
     },
     {
@@ -1096,30 +1412,51 @@
       "age": 30,
       "seat": {
         "series": "FA",
-        "teamId": 6,
+        "teamId": 9,
         "seatIndex": 0,
         "salaryMEur": 15,
         "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 82,
-      "consistency": 79,
-      "wheelToWheel": 75,
-      "composure": 69,
-      "tyreManagement": 75,
+      "pace": 86,
+      "consistency": 86,
+      "wheelToWheel": 89,
+      "composure": 88,
+      "tyreManagement": 86,
       "wetWeather": 85,
-      "adaptability": 59,
-      "feedback": 71,
-      "growthBase": 86,
-      "developmentSpeed": 56,
-      "cliffSpeed": 62,
+      "adaptability": 86,
+      "feedback": 83,
+      "growthBase": 70,
+      "developmentSpeed": 62,
+      "cliffSpeed": 35,
       "preferredCarStyle": 38,
-      "ambition": 75,
-      "reputation": 72,
+      "ambition": 84,
+      "reputation": 84,
       "happiness": 68,
       "number": 31,
       "traits": [
         "IMMOVABLE_OBJECT"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 1,
+          "podiums": 4,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 15,
+          "points": 38,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 9
+        }
       ]
     },
     {
@@ -1127,30 +1464,51 @@
       "age": 30,
       "seat": {
         "series": "FA",
-        "teamId": 10,
+        "teamId": 6,
         "seatIndex": 0,
         "salaryMEur": 14,
         "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 82,
-      "consistency": 79,
-      "wheelToWheel": 80,
-      "composure": 73,
-      "tyreManagement": 74,
-      "wetWeather": 84,
-      "adaptability": 63,
-      "feedback": 75,
-      "growthBase": 87,
+      "pace": 87,
+      "consistency": 87,
+      "wheelToWheel": 88,
+      "composure": 86,
+      "tyreManagement": 85,
+      "wetWeather": 89,
+      "adaptability": 88,
+      "feedback": 85,
+      "growthBase": 78,
       "developmentSpeed": 70,
-      "cliffSpeed": 78,
+      "cliffSpeed": 30,
       "preferredCarStyle": -12,
-      "ambition": 75,
-      "reputation": 74,
+      "ambition": 86,
+      "reputation": 87,
       "happiness": 70,
       "number": 10,
       "traits": [
         "ONE_LAP_WONDER"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 1,
+          "podiums": 5,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 18,
+          "points": 22,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 6
+        }
       ]
     },
     {
@@ -1164,24 +1522,45 @@
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 82,
-      "consistency": 80,
-      "wheelToWheel": 85,
-      "composure": 67,
+      "pace": 83,
+      "consistency": 81,
+      "wheelToWheel": 86,
+      "composure": 79,
       "tyreManagement": 82,
-      "wetWeather": 79,
-      "adaptability": 62,
-      "feedback": 72,
+      "wetWeather": 80,
+      "adaptability": 83,
+      "feedback": 78,
       "growthBase": 88,
-      "developmentSpeed": 70,
-      "cliffSpeed": 80,
+      "developmentSpeed": 82,
+      "cliffSpeed": 22,
       "preferredCarStyle": -11,
-      "ambition": 75,
-      "reputation": 70,
+      "ambition": 90,
+      "reputation": 78,
       "happiness": 72,
-      "number": 22,
+      "number": 30,
       "traits": [
         "RECKLESS"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 14,
+          "points": 38,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 7
+        }
       ]
     },
     {
@@ -1195,25 +1574,34 @@
         "yearsRemaining": 4,
         "startSeason": 1
       },
-      "pace": 80,
-      "consistency": 74,
-      "wheelToWheel": 79,
-      "composure": 66,
-      "tyreManagement": 76,
-      "wetWeather": 68,
-      "adaptability": 69,
-      "feedback": 65,
-      "growthBase": 90,
-      "developmentSpeed": 89,
-      "cliffSpeed": 58,
+      "pace": 81,
+      "consistency": 78,
+      "wheelToWheel": 81,
+      "composure": 78,
+      "tyreManagement": 79,
+      "wetWeather": 80,
+      "adaptability": 82,
+      "feedback": 78,
+      "growthBase": 99,
+      "developmentSpeed": 96,
+      "cliffSpeed": 14,
       "preferredCarStyle": 18,
-      "ambition": 75,
-      "reputation": 65,
+      "ambition": 95,
+      "reputation": 68,
       "happiness": 74,
-      "number": 19,
+      "number": 41,
       "traits": [
         "COLD_TYRES"
-      ]
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": []
     },
     {
       "catalogueId": 15,
@@ -1226,24 +1614,46 @@
         "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 67,
-      "consistency": 66,
-      "wheelToWheel": 70,
-      "composure": 67,
-      "tyreManagement": 68,
-      "wetWeather": 70,
-      "adaptability": 72,
-      "feedback": 67,
-      "growthBase": 90,
-      "developmentSpeed": 88,
-      "cliffSpeed": 34,
+      "pace": 87,
+      "consistency": 89,
+      "wheelToWheel": 90,
+      "composure": 88,
+      "tyreManagement": 91,
+      "wetWeather": 88,
+      "adaptability": 91,
+      "feedback": 87,
+      "growthBase": 82,
+      "developmentSpeed": 75,
+      "cliffSpeed": 28,
       "preferredCarStyle": 18,
-      "ambition": 91,
-      "reputation": 60,
+      "ambition": 90,
+      "reputation": 86,
       "happiness": 68,
-      "number": 24,
+      "number": 23,
       "traits": [
-        "COMEBACK_KING"
+        "COMEBACK_KING",
+        "TYRE_WHISPERER"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 8,
+          "points": 73,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 1,
+          "teamId": 8
+        }
       ]
     },
     {
@@ -1251,30 +1661,49 @@
       "age": 23,
       "seat": {
         "series": "FA",
-        "teamId": 10,
+        "teamId": 6,
         "seatIndex": 1,
         "salaryMEur": 7,
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 76,
-      "consistency": 80,
-      "wheelToWheel": 73,
-      "composure": 58,
-      "tyreManagement": 73,
-      "wetWeather": 73,
-      "adaptability": 62,
-      "feedback": 60,
-      "growthBase": 85,
-      "developmentSpeed": 78,
-      "cliffSpeed": 50,
+      "pace": 81,
+      "consistency": 79,
+      "wheelToWheel": 82,
+      "composure": 78,
+      "tyreManagement": 79,
+      "wetWeather": 80,
+      "adaptability": 81,
+      "feedback": 77,
+      "growthBase": 90,
+      "developmentSpeed": 84,
+      "cliffSpeed": 22,
       "preferredCarStyle": -16,
-      "ambition": 75,
-      "reputation": 58,
+      "ambition": 88,
+      "reputation": 75,
       "happiness": 66,
-      "number": 12,
-      "traits": [
-        "ERRATIC"
+      "number": 43,
+      "traits": [],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 17,
+          "position": 20,
+          "points": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 6
+        }
       ]
     },
     {
@@ -1282,59 +1711,104 @@
       "age": 21,
       "seat": {
         "series": "FA",
-        "teamId": 6,
+        "teamId": 9,
         "seatIndex": 1,
         "salaryMEur": 16,
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 85,
-      "consistency": 88,
-      "wheelToWheel": 86,
-      "composure": 68,
-      "tyreManagement": 79,
-      "wetWeather": 84,
-      "adaptability": 71,
-      "feedback": 74,
-      "growthBase": 93,
-      "developmentSpeed": 96,
-      "cliffSpeed": 44,
+      "pace": 84,
+      "consistency": 82,
+      "wheelToWheel": 85,
+      "composure": 83,
+      "tyreManagement": 82,
+      "wetWeather": 81,
+      "adaptability": 84,
+      "feedback": 80,
+      "growthBase": 95,
+      "developmentSpeed": 90,
+      "cliffSpeed": 18,
       "preferredCarStyle": -15,
-      "ambition": 75,
+      "ambition": 90,
       "reputation": 78,
       "happiness": 80,
-      "number": 77,
-      "traits": []
+      "number": 87,
+      "traits": [
+        "RACER"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 13,
+          "points": 41,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 9
+        }
+      ]
     },
     {
       "catalogueId": 18,
       "age": 39,
       "seat": {
         "series": "FA",
-        "teamId": 9,
+        "teamId": 10,
         "seatIndex": 0,
         "salaryMEur": 9,
         "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 55,
-      "consistency": 56,
-      "wheelToWheel": 55,
-      "composure": 57,
-      "tyreManagement": 56,
-      "wetWeather": 58,
-      "adaptability": 61,
-      "feedback": 59,
-      "growthBase": 93,
-      "developmentSpeed": 95,
-      "cliffSpeed": 30,
+      "pace": 89,
+      "consistency": 90,
+      "wheelToWheel": 89,
+      "composure": 90,
+      "tyreManagement": 88,
+      "wetWeather": 90,
+      "adaptability": 90,
+      "feedback": 90,
+      "growthBase": 38,
+      "developmentSpeed": 30,
+      "cliffSpeed": 62,
       "preferredCarStyle": 28,
-      "ambition": 95,
-      "reputation": 85,
+      "ambition": 78,
+      "reputation": 86,
       "happiness": 72,
       "number": 27,
       "traits": [
-        "QUALIFIER"
+        "QUALIFIER",
+        "METRONOME"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 1,
+          "poles": 1,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 23,
+          "position": 11,
+          "points": 51,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamName": "Kick Sauber"
+        }
       ]
     },
     {
@@ -1348,24 +1822,46 @@
         "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 53,
-      "consistency": 57,
-      "wheelToWheel": 53,
-      "composure": 57,
-      "tyreManagement": 56,
-      "wetWeather": 58,
-      "adaptability": 59,
-      "feedback": 60,
-      "growthBase": 93,
-      "developmentSpeed": 97,
-      "cliffSpeed": 30,
+      "pace": 89,
+      "consistency": 92,
+      "wheelToWheel": 89,
+      "composure": 91,
+      "tyreManagement": 90,
+      "wetWeather": 91,
+      "adaptability": 90,
+      "feedback": 92,
+      "growthBase": 40,
+      "developmentSpeed": 32,
+      "cliffSpeed": 58,
       "preferredCarStyle": 16,
-      "ambition": 95,
-      "reputation": 88,
+      "ambition": 78,
+      "reputation": 90,
       "happiness": 70,
       "number": 77,
       "traits": [
+        "QUALIFIER",
         "METRONOME"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 10,
+          "podiums": 67,
+          "poles": 20,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2024,
+          "teamName": "Stake F1 Team Kick Sauber",
+          "races": 24,
+          "position": 22,
+          "points": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0
+        }
       ]
     },
     {
@@ -1373,29 +1869,52 @@
       "age": 22,
       "seat": {
         "series": "FA",
-        "teamId": 9,
+        "teamId": 10,
         "seatIndex": 1,
         "salaryMEur": 6,
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 79,
-      "consistency": 81,
-      "wheelToWheel": 81,
-      "composure": 86,
+      "pace": 83,
+      "consistency": 82,
+      "wheelToWheel": 84,
+      "composure": 83,
       "tyreManagement": 81,
-      "wetWeather": 78,
-      "adaptability": 73,
-      "feedback": 67,
-      "growthBase": 93,
-      "developmentSpeed": 98,
-      "cliffSpeed": 46,
+      "wetWeather": 81,
+      "adaptability": 84,
+      "feedback": 80,
+      "growthBase": 96,
+      "developmentSpeed": 91,
+      "cliffSpeed": 18,
       "preferredCarStyle": -23,
-      "ambition": 75,
-      "reputation": 70,
+      "ambition": 90,
+      "reputation": 75,
       "happiness": 72,
-      "number": 23,
-      "traits": []
+      "number": 5,
+      "traits": [
+        "ICE_COLD"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 19,
+          "points": 19,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamName": "Kick Sauber"
+        }
+      ]
     },
     {
       "catalogueId": 21,
@@ -1408,24 +1927,46 @@
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 87,
+      "pace": 89,
       "consistency": 88,
-      "wheelToWheel": 86,
-      "composure": 75,
-      "tyreManagement": 84,
-      "wetWeather": 83,
-      "adaptability": 86,
-      "feedback": 78,
+      "wheelToWheel": 88,
+      "composure": 83,
+      "tyreManagement": 85,
+      "wetWeather": 84,
+      "adaptability": 88,
+      "feedback": 83,
       "growthBase": 98,
-      "developmentSpeed": 100,
-      "cliffSpeed": 40,
+      "developmentSpeed": 95,
+      "cliffSpeed": 16,
       "preferredCarStyle": 13,
-      "ambition": 75,
-      "reputation": 80,
+      "ambition": 96,
+      "reputation": 88,
       "happiness": 78,
-      "number": 17,
+      "number": 12,
       "traits": [
-        "RESTART_GOD"
+        "RESTART_GOD",
+        "ONE_LAP_WONDER"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 3,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 7,
+          "points": 150,
+          "wins": 0,
+          "podiums": 3,
+          "poles": 0,
+          "fastestLaps": 3,
+          "teamId": 3
+        }
       ]
     },
     {
@@ -1439,24 +1980,46 @@
         "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 83,
-      "consistency": 84,
-      "wheelToWheel": 78,
-      "composure": 67,
-      "tyreManagement": 82,
-      "wetWeather": 80,
-      "adaptability": 74,
-      "feedback": 70,
-      "growthBase": 93,
-      "developmentSpeed": 86,
-      "cliffSpeed": 46,
+      "pace": 85,
+      "consistency": 83,
+      "wheelToWheel": 85,
+      "composure": 82,
+      "tyreManagement": 81,
+      "wetWeather": 83,
+      "adaptability": 85,
+      "feedback": 80,
+      "growthBase": 96,
+      "developmentSpeed": 92,
+      "cliffSpeed": 18,
       "preferredCarStyle": -21,
-      "ambition": 75,
-      "reputation": 75,
+      "ambition": 92,
+      "reputation": 82,
       "happiness": 74,
-      "number": 4,
+      "number": 6,
       "traits": [
-        "INTENSE"
+        "INTENSE",
+        "RACER"
+      ],
+      "careerStats": {
+        "FA": {
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "championships": 0
+        }
+      },
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "races": 24,
+          "position": 12,
+          "points": 51,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "fastestLaps": 0,
+          "teamId": 7
+        }
       ]
     },
     {
