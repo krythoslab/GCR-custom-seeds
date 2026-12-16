@@ -91,7 +91,7 @@ for d in drivers:
     for row in d.get("pastSeasons", []):
         require(row["year"] < career["startYear"], "past season is not before career start")
         require(row["wins"] <= row["podiums"] <= row["races"], "inconsistent driver season totals")
-        require(row["category"] in ("FA", "FB", "FC"), "invalid past-season category")
+        require("category" not in row, "omit category: the importer rejects pastSeasons[].category")
 
 summary = career["summary"]
 fa_pool = {d["catalogueId"] for d in drivers
