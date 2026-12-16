@@ -1,104 +1,161 @@
-# GCR Reference Seed — Research & Implementation Summary
+# GCR Reference Seed — Research and Implementation Record
 
-## Source Files Examined
+## Deliverable
 
-**Official catalogue files (7):**
-- Circuits — Grand Chelem Racing.mhtml (37 circuits, ids 1–37)
-- Countries — Grand Chelem Racing.mhtml (131 two-letter country codes)
-- Drivers — Grand Chelem Racing.mhtml (417 drivers, ids 1–417)
-- Engines — Grand Chelem Racing.mhtml (18 engine suppliers)
-- Junior teams — Grand Chelem Racing.mhtml (60 junior teams, FB ids 101–132, FC ids 201–213+)
-- Teams — Grand Chelem Racing.mhtml (48 Formula A teams, active ids 1–11, dormant ids 20–56)
-- Traits — Grand Chelem Racing.mhtml (72 traits + 3 parameterized traits)
+- `reference_seed.json`
+- Schema version: 5
+- Career start: 2026
+- File size: 43,755 bytes
+- Driver records: 43
+- Formula A: 11 teams / 22 seated drivers
+- Formula B: 4 teams / 9 seated drivers
+- Formula C: 3 teams / 6 seated drivers
+- Additional Formula A pool: 2 free agents, 4 retired drivers
 
-**Official PDF documentation (3):**
-- Modding guide — Grand Chelem Racing.PDF (seed schema, validation rules, works-team restrictions)
-- Customization file — Grand Chelem Racing.PDF (override file format, not used in seed)
-- Logo packs — Grand Chelem Racing.PDF (logo pack format, not used in seed)
+## Source material reviewed
 
-**Supporting repository files:**
-- GCR_CUSTOM_SEED_REPORT.md (supplementary extraction of the modding guide)
-- README.md (repository overview)
+The seven repository catalogue captures were read and parsed:
 
-## Driver Identity & Statistics Research
+1. Circuits — 37 circuit IDs
+2. Countries — 131 country codes
+3. Drivers — 417 driver IDs and their names, nationalities, birth years, availability, attributes, traits and seed appearances
+4. Engines — 18 engine supplier IDs and works-team restrictions
+5. Junior teams — 60 junior team records
+6. Teams — 48 Formula A brands, including active and dormant brands
+7. Traits — 72 traits plus parameterized traits
 
-The GCR Drivers catalogue contains 417 fictionalised drivers (e.g., "Max Vroomstappen" = catalogue id 1). Driver identities and statistics were taken directly from the official catalogue entries, which include:
+The repository's `REFERENCE_SEED_GUIDE.md` and `GCR_CUSTOM_SEED_REPORT.md` were also reviewed for the schema and documented importer rules.
 
-- Catalogue id, name, code, country, birth year, availability year
-- 12 attribute ratings (PAC, CON, W2W, CMP, TYR, WET, ADP, FBK, GRW, DEV, CLF, STY, AMB) at reference age
-- Traits and official seed appearances
+**PDF access note:** the three original PDF files are present in the repository, but the available GitHub file-reading interface did not expose their binary PDF text for direct inspection in this session. The schema decisions below therefore use the repository's extracted guide/report, which identify themselves as based on the official Modding Guide. This record does not claim a fresh, direct binary-level reading of those PDFs.
 
-All driver catalogue IDs used in the seed were verified against the Drivers catalogue (ids 1–44 read and confirmed). No IDs were invented. Driver ages in the seed are calculated as `2026 − birthYear`. Retired drivers use catalogue entries marked as "2026 retired" in the official seeds column where available.
+## Driver identity research
 
-Catalogue attribute values were used as the seed's attribute values where the driver appears in a seat. For drivers not in the catalogue's 2026 FA listing but placed in junior seats, catalogue attributes were carried over with age adjusted to 2026.
+The GCR catalogue uses fictionalised names. The following mappings were checked against the catalogue's name, nationality, birth year and 2026 availability, then cross-referenced against official championship entry/driver information where applicable.
 
-## Major Seed Structures Populated
+### Formula A
 
-**Career:**
-- startYear: 2026
-- Calendar: 14 rounds using verified circuit IDs 1–14
-- Full regulations: modern-era engine (V6/TURBO/SUSTAINABLE_FUEL/HYBRID_50), ADUO development, TOP10_STANDARD points, DRS, refuelling OFF, etc.
-- Historical: 2 events (Audas team entry 2027, engine development vote), 2 awards (2025 World Champion + Team Champion), career stats/past seasons for catalogue id 1 and team id 1
+| Catalogue ID | GCR catalogue name | Real-world counterpart |
+|---:|---|---|
+| 1 | Max Vroomstappen | Max Verstappen |
+| 2 | Sergio Purr-ess | Sergio Pérez |
+| 3 | Charles LeCharles | Charles Leclerc |
+| 4 | Carlos Spains | Carlos Sainz |
+| 5 | Lewis Hamcheese | Lewis Hamilton |
+| 6 | George Bustle | George Russell |
+| 7 | Lando Norisn't | Lando Norris |
+| 8 | Oscar Pias-tri | Oscar Piastri |
+| 9 | Fernando Alonshow | Fernando Alonso |
+| 10 | Lance Strolled | Lance Stroll |
+| 11 | Esteban Conscript | Esteban Ocon |
+| 12 | Pierre Gas-lee | Pierre Gasly |
+| 13 | Liam Lawsuit | Liam Lawson |
+| 14 | Arvid Windblad | Arvid Lindblad |
+| 15 | Alex Alburst | Alexander Albon |
+| 16 | Franco Colchapinto | Franco Colapinto |
+| 17 | Oliver Bearmint | Oliver Bearman |
+| 18 | Nico HulaKebab | Nico Hülkenberg |
+| 19 | Valtteri Bottles | Valtteri Bottas |
+| 20 | Gabriel Bordolito | Gabriel Bortoleto |
+| 21 | Kimi Antenelli | Andrea Kimi Antonelli |
+| 22 | Isack Hadrush | Isack Hadjar |
 
-**Formula A:**
-- 6 engine manufacturers (mercury-dynamics, burrari-engines, rage-powertrains, mclovin-power, hondo-power, audas-power) with power/deployment/reliability ratings 0–100
-- 11 teams (ids 1–11), each with engineId, colours, car stats (0–100), balance, weightKg, reliabilityRating
-- Works-team rules respected: team 1 (Rage Bull) uses rage-powertrains (works-only), team 4 (McLovin) uses mclovin-power (works-only)
-- Team 10 (Audas GP) uses audas-power (works-conditional: if team 10 is on grid, it must use audas-power — satisfied)
+Free agents:
+- ID 23, Leandro Fornarolo — Leonardo Fornaroli.
+- ID 24, Luke Brownie — Luke Browning.
 
-**Formula B & C:**
-- 4 FB teams (ids 101–104), 3 FC teams (ids 201–203) with verified catalogue IDs, country codes, colours, driverCount
-- juniorEngineManufacturer: power/deployment/reliability 0–100
+Retired catalogue entries:
+- ID 25, Adrian Sootil — Adrian Sutil.
+- ID 27, Alain Toast — Alain Prost.
+- ID 28, Alessandro Panini — Alessandro Nannini.
+- ID 37, Andrea de Crasharis — Andrea de Cesaris.
 
-**Drivers:**
-- 22 FA drivers (ids 1–22), each in seats 0 and 1 of teams 1–11
-- 2 free agents (ids 23–24, marked "2026 FA free" in catalogue)
-- 3 retired drivers (ids 27, 28, 37, marked "2026 retired" in catalogue)
-- 9 FB drivers (ids 29–36, 38) across 4 teams
-- 6 FC drivers (ids 39–44) across 3 teams
-- All driver attributes 0–100, traits from the valid Traits catalogue only
-- superLicencePoints and rookie set only for FB/FC seats
+### Formula B — selected 2026 F2 field
 
-**Custom Extensions:**
-- extraCatalogue: 1 driver (id 900001, within 900000–999999 range)
-- extraEngineManufacturers: 1 supplier (id mod-apex-power, matches `mod-` + lowercase letters/digits/dashes pattern, independent supplier with no ownerTeamId)
+The nine selected drivers are the leading group from the 2026 FIA Formula 2 final classification, matched to their GCR catalogue IDs:
 
-## Validation Performed (Manual, Structural Only)
+| Catalogue ID | GCR catalogue name | Real-world counterpart |
+|---:|---|---|
+| 285 | Alex Dunnell | Alexander Dunne |
+| 277 | Nikola Tsolari | Nikola Tsolov |
+| 272 | Rafael Camber | Rafael Câmara |
+| 280 | Gabriele Minardi | Gabriele Minì |
+| 276 | Noel Leonard | Noel León |
+| 278 | Dino Beganov | Dino Beganovic |
+| 284 | Martinius Stenshorn | Martinius Stenshorne |
+| 292 | Laurens Van Hoppen | Laurens van Hoepen |
+| 273 | Joshua Durkson | Joshua Dürksen |
 
-The following checks were performed programmatically against the documented rules:
+Grid distribution: team 101 (2), team 102 (2), team 103 (3), team 104 (2). Team 103's declared `driverCount` is therefore 3.
 
-1. JSON syntax — valid UTF-8 JSON, no comments or trailing commas
-2. schemaVersion — exactly 5
-3. Required top-level keys — all present
-4. startYear — 1950–2200
-5. Calendar — 1–40 rounds, unique trackIds, contractEndYear in range
-6. Regulations — all enum values from documented lists, numerical ranges respected
-7. FA teams — 2–20 teams, unique brand IDs, valid engineId, car stats 0–100, weightKg 300–1500
-8. Works-team rules — rage-powertrains/team 1 and mclovin-power/team 4 satisfied
-9. Feeder teams — 2–20 per series, unique IDs not conflicting with FA, driverCount 1–3
-10. Drivers — unique catalogueIds, exactly one seat or status per driver, age 14–100 (retired to 300), attributes 0–100, unique seats per team
-11. FA teams have exactly seats 0 and 1 filled
-12. extraCatalogue — id 900000–999999, valid code/birthYear/referenceAge
-13. extraEngineManufacturers — id matches `mod-` pattern, valid color, affinities 0–1
-14. Historical events — unique IDs, effectiveYear > startYear and ≤ 2300
+### Formula C — selected 2026 F3 field
 
-**Result: 0 errors, all structural checks passed.**
+The six selected drivers are the top six of the 2026 FIA Formula 3 final classification, including the tie on points resolved by the official classification:
 
-## Unresolved Limitations
+| Catalogue ID | GCR catalogue name | Real-world counterpart |
+|---:|---|---|
+| 295 | Ugo Ugochill | Ugo Ugochukwu |
+| 298 | Freddie Slaterly | Freddie Slater |
+| 301 | Tuukka Taponir | Tuukka Taponen |
+| 303 | Taito Katano | Taito Kato |
+| 294 | Theo Naelon | Théophile Naël |
+| 309 | Pedro Cleront | Pedro Clerot |
 
-1. **No in-game import verification:** The GCR game client and import validator are not available in this environment. The seed has undergone structural validation only; it has not been tested by importing into the game. Do not claim in-game compatibility.
+The catalogue's driving attributes, development values, preferred-car-style values and traits were used as the game-specific ratings. They are not presented as real-world statistical measurements. Ages are calculated from the catalogue birth year at the 2026 career start.
 
-2. **Driver statistics are catalogue-based, not real-world:** The GCR Drivers catalogue contains fictionalised drivers (e.g., "Max Vroomstappen" instead of real F1 drivers). No external web research was performed to map these to real-world counterparts; catalogue attribute values were used directly as documented.
+## External championship research
 
-3. **Junior driver ages:** Several FB/FC drivers use catalogue IDs of drivers born in the 1950s–1970s, making them 50–70+ years old in 2026. This is within the documented 14–100 age range for active drivers but may be unusual for junior series. No younger FB/FC-specific drivers were identified in the available catalogue data.
+- The 2025 Formula 1 championship concluded with Lando Norris as Drivers' Champion and McLaren as Constructors' Champion.
+- 2025 F1 top-three season records used in driver history:
+  - Max Verstappen: 24 starts, P2, 421 points, 8 wins, 15 podiums, 8 poles, 3 fastest laps.
+  - Lando Norris: 24 starts, P1, 423 points, 7 wins, 18 podiums, 7 poles, 6 fastest laps.
+  - Oscar Piastri: 24 starts, P3, 410 points, 7 wins, 16 podiums, 6 poles, 6 fastest laps.
+- The 2026 FIA Formula 2 and Formula 3 final classifications were used to select the feeder drivers listed above.
 
-4. **Historical event sub-schemas:** The modding guide references `manufacturerStats`, `teamSuppliers`, `contractYears`, `requiresEventIds`, `options`, and `engineRegulationSpec` for certain event types but does not provide complete field-level sub-schemas. The seed uses only TEAM_ENTRY and REGULATION_VOTE (STANDARD mode), which are fully documented.
+## Seed corrections
 
-5. **Talent trait parameterized values:** LOYAL_TO_TEAM:<teamId>, CIRCUIT_EXPERT:<trackId>, and CIRCUIT_HATER:<trackId> are documented as parameterized traits but the exact application semantics (which sessions, stacking rules) are described qualitatively, not numerically.
+1. Corrected the 2025 Drivers' Champion to catalogue ID 7 (Lando Norris), not ID 1.
+2. Corrected the 2025 Team Champion to Formula A brand ID 4 (McLovin / McLaren).
+3. Updated the starting summary's leading drivers and teams to reflect the 2025 championship results.
+4. Replaced the previous junior driver selection with the researched 2026 F2/F3 cohort and catalogue IDs.
+5. Corrected Formula B seat capacity to 2 / 2 / 3 / 2, matching its nine assigned seats.
+6. Removed `career.catalogueCareerStats` and `career.cataloguePastSeasons`. Those career-level structures were rejected by prior real importer attempts. Historical rows for the three researched F1 leaders now use the documented driver-level `pastSeasons` field.
+7. Removed stale `teamPastSeasons` data rather than preserving inaccurate constructor totals.
+8. Corrected the future team-entry event to dormant brand 20 (Voltic Racing), and added its catalogue supplier `voltic-systems` to the engine-manufacturer map.
+9. Corrected the regulation vote to propose `FROZEN` against the current `ADUO` setting, with `winningChoice: AGAINST`. The proposal now differs from the rule in force.
+10. Removed the unused custom catalogue driver. All six Formula C seats now use official catalogue drivers.
 
-## Files
+## Manual structural review
 
-| File | Purpose |
-|------|---------|
-| `reference_seed.json` | Complete schema-version-5 custom career seed |
-| `SEED_SUMMARY.md` | This document — research sources, implementation notes, limitations |
+- JSON parses as a single object; schemaVersion is 5.
+- File size is far below the 10 MB limit.
+- All 43 driver catalogue IDs are unique.
+- Driver distribution is 22 FA seated, 2 free agents, 4 retired, 9 FB seated and 6 FC seated.
+- All 22 Formula A seats are filled exactly once.
+- All 9 Formula B seats are filled exactly once.
+- All 6 Formula C seats are filled exactly once.
+- All junior driver IDs exist in the Drivers catalogue.
+- Every driver has exactly one of `seat` or `status`.
+- Historical 2025 driver records use the documented driver-level `pastSeasons` row structure.
+- The Voltic entry references dormant team ID 20 and its engine supplier is defined.
+- The regulation vote proposes FROZEN while ADUO is the current rule and records an AGAINST outcome.
+
+This is a manual structural review, not an execution of the game's private importer.
+
+## Known limitations
+
+- No in-game import has been performed. Actual game acceptance remains unconfirmed.
+- The official PDF binaries could not be directly text-extracted in this session; schema interpretation relies on the repository's extracted guide and report.
+- Only the three researched F1 leaders have explicit 2025 driver-level past-season rows. Other drivers retain their catalogue-based attributes and do not receive invented historical totals.
+- Junior team assignments are custom seed assignments; the selected drivers' real-world 2026 championship teams are not being represented as the custom junior teams' identities.
+
+## Research references
+
+- [Formula 1 — 2025 Drivers' Standings](https://www.formula1.com/en/results/2025/drivers)
+- [2025 F1 season statistics](https://f1pitwall.com/2025/drivers)
+- [Max Verstappen — 2025 season record](https://www.planetf1.com/driver/max-verstappen/standings/2025)
+- [Max Verstappen — career statistics through 2025](https://gpracingstats.com/drivers/max-verstappen/)
+- [FIA — 2026 Formula 2 final standings](https://www.fia.com/events/formula-2-championship/season-2026/standings)
+- [FIA Formula 2 — 2026 final season summary](https://www.fiaformula2.com/en/latest/article/feature-race-ugochukwu-earns-maiden-f2-win-as-dunne-becomes-2026-champion.3X5cfhK7Y6fkQEV2WOEeu8)
+- [FIA Formula 3 — 2026 final championship standings](https://www.fiaformula3.com/en/latest/article/feature-race-2-taponen-wins-as-ugochukwu-seals-2026-drivers-title.jm4Hry2loJFe2zvcLFPWK)
+- [FIA Formula 3 — 2026 driver line-up](https://www.fiaformula3.com/en/drivers)
+- [FIA Formula 2 — 2026 driver line-up](https://www.fiaformula2.com/en/drivers)
