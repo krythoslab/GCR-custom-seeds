@@ -51,7 +51,7 @@ for e in events:
     if e["type"] == "TEAM_ENTRY":
         require(e["teamId"] not in fa_ids, "TEAM_ENTRY references an active initial team")
     if e["type"] == "REGULATION_VOTE":
-        rule = e["kind"]
+        rule = {"ENGINE_DEVELOPMENT_MODE": "engineDevelopmentMode"}.get(e["kind"], e["kind"])
         proposal = e.get("regulationChanges", {}).get(rule)
         require(proposal is not None, "vote proposal missing")
         require(proposal != career["regulations"].get(rule), "vote proposes current rule")
