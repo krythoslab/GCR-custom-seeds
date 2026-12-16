@@ -597,20 +597,6 @@
       "traits": [
         "RACER",
         "RAINMASTER"
-      ],
-      "pastSeasons": [
-        {
-          "year": 2025,
-          "category": "FA",
-          "teamId": 1,
-          "races": 24,
-          "position": 2,
-          "points": 421,
-          "wins": 8,
-          "podiums": 15,
-          "poles": 8,
-          "fastestLaps": 3
-        }
       ]
     },
     {
@@ -798,20 +784,6 @@
       "number": 4,
       "traits": [
         "ONE_LAP_WONDER"
-      ],
-      "pastSeasons": [
-        {
-          "year": 2025,
-          "category": "FA",
-          "teamId": 4,
-          "races": 24,
-          "position": 1,
-          "points": 423,
-          "wins": 7,
-          "podiums": 18,
-          "poles": 7,
-          "fastestLaps": 6
-        }
       ]
     },
     {
@@ -843,20 +815,6 @@
       "number": 81,
       "traits": [
         "ICE_COLD"
-      ],
-      "pastSeasons": [
-        {
-          "year": 2025,
-          "category": "FA",
-          "teamId": 4,
-          "races": 24,
-          "position": 3,
-          "points": 410,
-          "wins": 7,
-          "podiums": 16,
-          "poles": 6,
-          "fastestLaps": 6
-        }
       ]
     },
     {
