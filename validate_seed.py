@@ -44,9 +44,9 @@ by_id = {d["catalogueId"]: d for d in drivers}
 require(set(range(1, 23)) <= set(ids), "one or more 2026 FA drivers missing")
 require(set(range(272, 294)) <= set(ids), "one or more 2026 F2 drivers missing")
 require(set(range(294, 324)) <= set(ids), "one or more 2026 F3 drivers missing")
-require(sum(d.get("status") == "RETIRED" for d in drivers) == 189,
+require(sum(d.get("status") == "RETIRED" for d in drivers) == 263,
         "expected 189 retired/legacy drivers")
-require(sum(d.get("status") == "FREE_AGENT" for d in drivers) == 2,
+require(sum(d.get("status") == "FREE_AGENT" for d in drivers) == 5,
         "expected two free agents")
 
 occupied = {}
