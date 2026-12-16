@@ -1,6 +1,6 @@
 # GCR Reference Seed Guide
 
-This document explains the structure and supported features of `reference_seed.json`, a comprehensive schema-version-5 Grand Chelem Racing custom career seed.
+This document explains the structure and supported features of `2026_all_generations.json`, a comprehensive schema-version-5 Grand Chelem Racing custom career seed.
 
 ## 1. Top-Level Objects
 
@@ -248,7 +248,7 @@ Everything except `catalogueId` and `seat`/`status` is optional; omitted fields 
 
 ### 6.5 Reference-seed junior grid
 
-The reference seed fills every Formula B and Formula C seat on day one. Formula B has nine seats across teams 101–104 (capacities 2, 2, 3, 2); Formula C has six seats across teams 201–203 (capacity 2 each). The current seed uses official catalogue drivers selected from the 2026 FIA Formula 2 and Formula 3 fields. All six FC seats are occupied by official catalogue drivers; no custom catalogue driver is instantiated.
+The all-generations seed fills every Formula A, Formula B and Formula C seat on day one: 22 FA seats across 11 teams, 22 FB seats across 11 teams, and 30 FC seats across 10 teams. The FB and FC grids use the full 2026 FIA Formula 2 and Formula 3 season-opening lineups. The seed also instantiates 189 retired/legacy catalogue drivers and two free agents.
 
 The standalone validate_seed.py checks seat coverage, unique driver identities, custom-driver instantiation, and selected historical-event invariants. It is a project-side validator, not a substitute for GCR's importer.
 
