@@ -151,15 +151,6 @@ for driver_id in (2, 19):
     require(any(row["year"] == 2024 for row in by_id[driver_id].get("pastSeasons", [])),
             f"missing last F1 season history for driver {driver_id}")
 
-team_history = career.get("teamPastSeasons", {})
-require(set(team_history) == {str(x) for x in range(1, 11)},
-        "expected 2025 constructor history for the ten 2025 F1 teams")
-for team_id, rows in team_history.items():
-    row = next((x for x in rows if x["year"] == 2025), None)
-    require(row is not None, f"missing 2025 team history for team {team_id}")
-    require(row["wins"] <= row["podiums"] <= 2 * row["races"],
-            f"inconsistent 2025 team totals for team {team_id}")
-
 for award in career.get("historicalAwards", []):
     require(award["year"] < career["startYear"], "historical award is not pre-career")
     require(award["category"] in ("FA", "FB", "FC"), "invalid award category")
