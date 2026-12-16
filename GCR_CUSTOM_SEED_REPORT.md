@@ -66,3 +66,24 @@ nesting is inferred from the accepted driver-level `careerStats` structure
 already present in this seed. It still requires confirmation by a fresh GCR
 import. The validator now checks this inferred nesting and non-negative
 numeric values; it is not a substitute for the GCR importer.
+
+
+## Follow-up importer result — catalogueCareerStats schema unresolved
+
+A second real GCR import rejected the inferred per-series structure at
+`career.catalogueCareerStats.1.FA`. This demonstrates that nesting the
+catalogue-ID entry under `FA` is also invalid. The earlier flat structure was
+rejected at `.1.races`.
+
+The previous implementation's per-series schema was an inference from
+`drivers[].careerStats`, not a documented fact. It has been withdrawn rather
+than repeatedly guessing field names. `career.catalogueCareerStats` is
+optional according to the extracted modding-guide summary, so the entire
+optional field has now been omitted from the reference seed. The existing
+`career.cataloguePastSeasons` record for catalogue ID 1 (2025 FA season)
+is retained.
+
+The researched lifetime figures are preserved in this report only, not
+misrepresented as accepted seed fields. Reintroduce catalogue career totals
+only after the exact field schema is confirmed from the official guide or a
+known-good seed/export.
