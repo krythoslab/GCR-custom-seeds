@@ -22,7 +22,7 @@
 ### Formula A
 
 - 1,329 season-history rows on active driver records, covering mapped F1 drivers from 1950 through 2025.
-- Career statistics through the end of 2025, including starts, wins, podiums, poles, fastest laps, points, sprint wins, Grand Chelems and titles where available.
+- Career statistics through the end of 2025 for drivers instantiated in the seed, including starts, wins, podiums, poles, fastest laps, points, sprint wins, Grand Chelems and titles where available.
 - 553 team-season history rows across 48 known GCR team/brand IDs. Constructor history begins in 1958, when the Constructors' Championship began.
 - Historical awards:
   - 76 World Champion awards and 76 Runner-up awards (1950–2025).
@@ -60,3 +60,7 @@ The Python validator was updated so historical awards can reference known histor
 Formula A historical season statistics and driver/constructor records were compiled from the F1DB CSV dataset and season standings. Junior championship history was cross-checked against available championship records and the GCR driver/team catalogues.
 
 No claim is made that Grand Chelem Racing's private importer has accepted the file. Only importing the JSON in the game can confirm importer compatibility.
+
+## Importer compatibility correction
+
+The first in-game import rejected `career.catalogueCareerStats.32.FA`. The project-side structural audit had accepted that node, but it did not accurately predict the game's importer. The optional catalogue-level career-statistics and past-season maps have therefore been removed. Season histories and career totals attached directly to drivers instantiated in `drivers` remain in place. This correction removes history for catalogue-only drivers who are not instantiated in the seed; it does not alter the 2026 grids or the 1,329 active-driver history rows. A successful re-import is still required to confirm compatibility.
