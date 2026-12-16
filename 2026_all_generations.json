@@ -1536,8 +1536,33 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 30,
+      "age": 50,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 31,
+      "age": 60,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 33,
+      "age": 52,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 34,
       "age": 57,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 35,
+      "age": 45,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 36,
+      "age": 62,
       "status": "RETIRED"
     },
     {
@@ -1551,8 +1576,33 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 39,
+      "age": 47,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 40,
+      "age": 33,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 41,
+      "age": 46,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 42,
       "age": 66,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 44,
+      "age": 64,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 45,
+      "age": 37,
       "status": "RETIRED"
     },
     {
@@ -1586,6 +1636,11 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 53,
+      "age": 53,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 54,
       "age": 66,
       "status": "RETIRED"
@@ -1593,6 +1648,11 @@
     {
       "catalogueId": 55,
       "age": 37,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 56,
+      "age": 32,
       "status": "RETIRED"
     },
     {
@@ -1611,13 +1671,28 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 60,
+      "age": 59,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 61,
       "age": 61,
       "status": "RETIRED"
     },
     {
+      "catalogueId": 62,
+      "age": 58,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 63,
       "age": 64,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 65,
+      "age": 48,
       "status": "RETIRED"
     },
     {
@@ -1641,6 +1716,11 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 70,
+      "age": 48,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 71,
       "age": 63,
       "status": "RETIRED"
@@ -1656,6 +1736,16 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 76,
+      "age": 64,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 78,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 79,
       "age": 67,
       "status": "RETIRED"
@@ -1666,9 +1756,29 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 82,
+      "age": 58,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 83,
       "age": 41,
       "status": "RETIRED"
+    },
+    {
+      "catalogueId": 86,
+      "age": 68,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 87,
+      "age": 61,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 88,
+      "age": 27,
+      "status": "FREE_AGENT"
     },
     {
       "catalogueId": 89,
@@ -1681,13 +1791,43 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 91,
+      "age": 57,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 92,
       "age": 63,
       "status": "RETIRED"
     },
     {
+      "catalogueId": 93,
+      "age": 31,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 94,
+      "age": 23,
+      "status": "FREE_AGENT"
+    },
+    {
       "catalogueId": 95,
       "age": 55,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 96,
+      "age": 36,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 97,
+      "age": 70,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 98,
+      "age": 53,
       "status": "RETIRED"
     },
     {
@@ -1701,13 +1841,28 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 102,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 103,
       "age": 36,
       "status": "RETIRED"
     },
     {
+      "catalogueId": 104,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 105,
       "age": 46,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 106,
+      "age": 41,
       "status": "RETIRED"
     },
     {
@@ -1736,6 +1891,21 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 112,
+      "age": 37,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 113,
+      "age": 65,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 114,
+      "age": 48,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 115,
       "age": 40,
       "status": "RETIRED"
@@ -1743,6 +1913,11 @@
     {
       "catalogueId": 116,
       "age": 58,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 117,
+      "age": 42,
       "status": "RETIRED"
     },
     {
@@ -1761,6 +1936,11 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 121,
+      "age": 26,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 122,
       "age": 55,
       "status": "RETIRED"
@@ -1768,6 +1948,16 @@
     {
       "catalogueId": 123,
       "age": 42,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 124,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 125,
+      "age": 52,
       "status": "RETIRED"
     },
     {
@@ -1781,8 +1971,18 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 128,
+      "age": 60,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 129,
       "age": 50,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 130,
+      "age": 46,
       "status": "RETIRED"
     },
     {
@@ -1806,6 +2006,11 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 136,
+      "age": 64,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 137,
       "age": 58,
       "status": "RETIRED"
@@ -1818,6 +2023,11 @@
     {
       "catalogueId": 139,
       "age": 70,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 140,
+      "age": 27,
       "status": "RETIRED"
     },
     {
@@ -1846,6 +2056,11 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 147,
+      "age": 31,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 148,
       "age": 49,
       "status": "RETIRED"
@@ -1856,8 +2071,38 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 150,
+      "age": 62,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 151,
+      "age": 48,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 152,
       "age": 73,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 153,
+      "age": 27,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 154,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 155,
+      "age": 31,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 157,
+      "age": 68,
       "status": "RETIRED"
     },
     {
@@ -1871,6 +2116,11 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 160,
+      "age": 32,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 161,
       "age": 41,
       "status": "RETIRED"
@@ -1878,6 +2128,11 @@
     {
       "catalogueId": 162,
       "age": 46,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 163,
+      "age": 63,
       "status": "RETIRED"
     },
     {
@@ -1891,8 +2146,18 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 167,
+      "age": 56,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 168,
       "age": 54,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 170,
+      "age": 57,
       "status": "RETIRED"
     },
     {
@@ -1906,8 +2171,28 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 173,
+      "age": 30,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 174,
       "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 175,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 176,
+      "age": 58,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 177,
+      "age": 50,
       "status": "RETIRED"
     },
     {
@@ -1921,13 +2206,28 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 180,
+      "age": 45,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 181,
       "age": 42,
       "status": "RETIRED"
     },
     {
+      "catalogueId": 182,
+      "age": 35,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 183,
       "age": 67,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 184,
+      "age": 66,
       "status": "RETIRED"
     },
     {
@@ -1938,6 +2238,11 @@
     {
       "catalogueId": 186,
       "age": 54,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 187,
+      "age": 44,
       "status": "RETIRED"
     },
     {
@@ -1956,8 +2261,23 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 191,
+      "age": 47,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 192,
       "age": 38,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 193,
+      "age": 31,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 194,
+      "age": 55,
       "status": "RETIRED"
     },
     {
@@ -1971,8 +2291,28 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 197,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 198,
+      "age": 34,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 199,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 200,
       "age": 49,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 201,
+      "age": 50,
       "status": "RETIRED"
     },
     {
@@ -1991,6 +2331,21 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 205,
+      "age": 50,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 206,
+      "age": 52,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 207,
+      "age": 71,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 208,
       "age": 63,
       "status": "RETIRED"
@@ -1998,6 +2353,36 @@
     {
       "catalogueId": 210,
       "age": 42,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 211,
+      "age": 46,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 212,
+      "age": 35,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 213,
+      "age": 65,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 214,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 215,
+      "age": 26,
+      "status": "FREE_AGENT"
+    },
+    {
+      "catalogueId": 216,
+      "age": 45,
       "status": "RETIRED"
     },
     {
