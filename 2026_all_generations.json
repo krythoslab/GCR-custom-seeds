@@ -771,7 +771,6 @@
       "pastSeasons": [
         {
           "year": 2025,
-          "category": "FA",
           "teamId": 1,
           "races": 24,
           "position": 2,
@@ -972,7 +971,6 @@
       "pastSeasons": [
         {
           "year": 2025,
-          "category": "FA",
           "teamId": 4,
           "races": 24,
           "position": 1,
@@ -1017,7 +1015,6 @@
       "pastSeasons": [
         {
           "year": 2025,
-          "category": "FA",
           "teamId": 4,
           "races": 24,
           "position": 3,
