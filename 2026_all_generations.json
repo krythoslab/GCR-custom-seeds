@@ -789,34 +789,34 @@
       ]
     },
     {
-      "catalogueId": 22,
-      "age": 22,
+      "catalogueId": 2,
+      "age": 36,
       "seat": {
         "series": "FA",
-        "teamId": 1,
-        "seatIndex": 1,
-        "salaryMEur": 12,
-        "yearsRemaining": 2,
+        "teamId": 11,
+        "seatIndex": 0,
+        "salaryMEur": 28,
+        "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 83,
-      "consistency": 84,
-      "wheelToWheel": 78,
-      "composure": 67,
-      "tyreManagement": 82,
-      "wetWeather": 80,
-      "adaptability": 74,
-      "feedback": 70,
-      "growthBase": 93,
-      "developmentSpeed": 86,
-      "cliffSpeed": 46,
-      "preferredCarStyle": -21,
-      "ambition": 75,
-      "reputation": 75,
-      "happiness": 74,
-      "number": 4,
+      "pace": 54,
+      "consistency": 56,
+      "wheelToWheel": 55,
+      "composure": 56,
+      "tyreManagement": 58,
+      "wetWeather": 57,
+      "adaptability": 60,
+      "feedback": 57,
+      "growthBase": 92,
+      "developmentSpeed": 96,
+      "cliffSpeed": 31,
+      "preferredCarStyle": 12,
+      "ambition": 94,
+      "reputation": 78,
+      "happiness": 72,
+      "number": 11,
       "traits": [
-        "INTENSE"
+        "TYRE_WHISPERER"
       ]
     },
     {
@@ -848,6 +848,37 @@
       "number": 16,
       "traits": [
         "ONE_LAP_WONDER"
+      ]
+    },
+    {
+      "catalogueId": 4,
+      "age": 32,
+      "seat": {
+        "series": "FA",
+        "teamId": 8,
+        "seatIndex": 1,
+        "salaryMEur": 32,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 77,
+      "consistency": 76,
+      "wheelToWheel": 78,
+      "composure": 75,
+      "tyreManagement": 77,
+      "wetWeather": 80,
+      "adaptability": 80,
+      "feedback": 78,
+      "growthBase": 91,
+      "developmentSpeed": 88,
+      "cliffSpeed": 36,
+      "preferredCarStyle": 12,
+      "ambition": 91,
+      "reputation": 85,
+      "happiness": 80,
+      "number": 55,
+      "traits": [
+        "CAR_CHAMELEON"
       ]
     },
     {
@@ -911,37 +942,6 @@
       "number": 63,
       "traits": [
         "SETUP_SPECIALIST"
-      ]
-    },
-    {
-      "catalogueId": 21,
-      "age": 20,
-      "seat": {
-        "series": "FA",
-        "teamId": 3,
-        "seatIndex": 1,
-        "salaryMEur": 14,
-        "yearsRemaining": 3,
-        "startSeason": 1
-      },
-      "pace": 87,
-      "consistency": 88,
-      "wheelToWheel": 86,
-      "composure": 75,
-      "tyreManagement": 84,
-      "wetWeather": 83,
-      "adaptability": 86,
-      "feedback": 78,
-      "growthBase": 98,
-      "developmentSpeed": 100,
-      "cliffSpeed": 40,
-      "preferredCarStyle": 13,
-      "ambition": 75,
-      "reputation": 80,
-      "happiness": 78,
-      "number": 17,
-      "traits": [
-        "RESTART_GOD"
       ]
     },
     {
@@ -1131,33 +1131,35 @@
       ]
     },
     {
-      "catalogueId": 17,
-      "age": 21,
+      "catalogueId": 12,
+      "age": 30,
       "seat": {
         "series": "FA",
-        "teamId": 6,
-        "seatIndex": 1,
-        "salaryMEur": 16,
-        "yearsRemaining": 3,
+        "teamId": 10,
+        "seatIndex": 0,
+        "salaryMEur": 14,
+        "yearsRemaining": 1,
         "startSeason": 1
       },
-      "pace": 85,
-      "consistency": 88,
-      "wheelToWheel": 86,
-      "composure": 68,
-      "tyreManagement": 79,
+      "pace": 82,
+      "consistency": 79,
+      "wheelToWheel": 80,
+      "composure": 73,
+      "tyreManagement": 74,
       "wetWeather": 84,
-      "adaptability": 71,
-      "feedback": 74,
-      "growthBase": 93,
-      "developmentSpeed": 96,
-      "cliffSpeed": 44,
-      "preferredCarStyle": -15,
+      "adaptability": 63,
+      "feedback": 75,
+      "growthBase": 87,
+      "developmentSpeed": 70,
+      "cliffSpeed": 78,
+      "preferredCarStyle": -12,
       "ambition": 75,
-      "reputation": 78,
-      "happiness": 80,
-      "number": 77,
-      "traits": []
+      "reputation": 74,
+      "happiness": 70,
+      "number": 10,
+      "traits": [
+        "ONE_LAP_WONDER"
+      ]
     },
     {
       "catalogueId": 13,
@@ -1253,35 +1255,64 @@
       ]
     },
     {
-      "catalogueId": 4,
-      "age": 32,
+      "catalogueId": 16,
+      "age": 23,
       "seat": {
         "series": "FA",
-        "teamId": 8,
+        "teamId": 10,
         "seatIndex": 1,
-        "salaryMEur": 32,
-        "yearsRemaining": 2,
+        "salaryMEur": 7,
+        "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 77,
-      "consistency": 76,
-      "wheelToWheel": 78,
-      "composure": 75,
-      "tyreManagement": 77,
-      "wetWeather": 80,
-      "adaptability": 80,
-      "feedback": 78,
-      "growthBase": 91,
-      "developmentSpeed": 88,
-      "cliffSpeed": 36,
-      "preferredCarStyle": 12,
-      "ambition": 91,
-      "reputation": 85,
-      "happiness": 80,
-      "number": 55,
+      "pace": 76,
+      "consistency": 80,
+      "wheelToWheel": 73,
+      "composure": 58,
+      "tyreManagement": 73,
+      "wetWeather": 73,
+      "adaptability": 62,
+      "feedback": 60,
+      "growthBase": 85,
+      "developmentSpeed": 78,
+      "cliffSpeed": 50,
+      "preferredCarStyle": -16,
+      "ambition": 75,
+      "reputation": 58,
+      "happiness": 66,
+      "number": 12,
       "traits": [
-        "CAR_CHAMELEON"
+        "ERRATIC"
       ]
+    },
+    {
+      "catalogueId": 17,
+      "age": 21,
+      "seat": {
+        "series": "FA",
+        "teamId": 6,
+        "seatIndex": 1,
+        "salaryMEur": 16,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 85,
+      "consistency": 88,
+      "wheelToWheel": 86,
+      "composure": 68,
+      "tyreManagement": 79,
+      "wetWeather": 84,
+      "adaptability": 71,
+      "feedback": 74,
+      "growthBase": 93,
+      "developmentSpeed": 96,
+      "cliffSpeed": 44,
+      "preferredCarStyle": -15,
+      "ambition": 75,
+      "reputation": 78,
+      "happiness": 80,
+      "number": 77,
+      "traits": []
     },
     {
       "catalogueId": 18,
@@ -1315,6 +1346,37 @@
       ]
     },
     {
+      "catalogueId": 19,
+      "age": 37,
+      "seat": {
+        "series": "FA",
+        "teamId": 11,
+        "seatIndex": 1,
+        "salaryMEur": 11,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 53,
+      "consistency": 57,
+      "wheelToWheel": 53,
+      "composure": 57,
+      "tyreManagement": 56,
+      "wetWeather": 58,
+      "adaptability": 59,
+      "feedback": 60,
+      "growthBase": 93,
+      "developmentSpeed": 97,
+      "cliffSpeed": 30,
+      "preferredCarStyle": 16,
+      "ambition": 95,
+      "reputation": 88,
+      "happiness": 70,
+      "number": 77,
+      "traits": [
+        "METRONOME"
+      ]
+    },
+    {
       "catalogueId": 20,
       "age": 22,
       "seat": {
@@ -1344,127 +1406,65 @@
       "traits": []
     },
     {
-      "catalogueId": 12,
-      "age": 30,
+      "catalogueId": 21,
+      "age": 20,
       "seat": {
         "series": "FA",
-        "teamId": 10,
-        "seatIndex": 0,
-        "salaryMEur": 14,
-        "yearsRemaining": 1,
-        "startSeason": 1
-      },
-      "pace": 82,
-      "consistency": 79,
-      "wheelToWheel": 80,
-      "composure": 73,
-      "tyreManagement": 74,
-      "wetWeather": 84,
-      "adaptability": 63,
-      "feedback": 75,
-      "growthBase": 87,
-      "developmentSpeed": 70,
-      "cliffSpeed": 78,
-      "preferredCarStyle": -12,
-      "ambition": 75,
-      "reputation": 74,
-      "happiness": 70,
-      "number": 10,
-      "traits": [
-        "ONE_LAP_WONDER"
-      ]
-    },
-    {
-      "catalogueId": 16,
-      "age": 23,
-      "seat": {
-        "series": "FA",
-        "teamId": 10,
+        "teamId": 3,
         "seatIndex": 1,
-        "salaryMEur": 7,
+        "salaryMEur": 14,
         "yearsRemaining": 3,
         "startSeason": 1
       },
-      "pace": 76,
-      "consistency": 80,
-      "wheelToWheel": 73,
-      "composure": 58,
-      "tyreManagement": 73,
-      "wetWeather": 73,
-      "adaptability": 62,
-      "feedback": 60,
-      "growthBase": 85,
-      "developmentSpeed": 78,
-      "cliffSpeed": 50,
-      "preferredCarStyle": -16,
+      "pace": 87,
+      "consistency": 88,
+      "wheelToWheel": 86,
+      "composure": 75,
+      "tyreManagement": 84,
+      "wetWeather": 83,
+      "adaptability": 86,
+      "feedback": 78,
+      "growthBase": 98,
+      "developmentSpeed": 100,
+      "cliffSpeed": 40,
+      "preferredCarStyle": 13,
       "ambition": 75,
-      "reputation": 58,
-      "happiness": 66,
-      "number": 12,
+      "reputation": 80,
+      "happiness": 78,
+      "number": 17,
       "traits": [
-        "ERRATIC"
+        "RESTART_GOD"
       ]
     },
     {
-      "catalogueId": 2,
-      "age": 36,
+      "catalogueId": 22,
+      "age": 22,
       "seat": {
         "series": "FA",
-        "teamId": 11,
-        "seatIndex": 0,
-        "salaryMEur": 28,
-        "yearsRemaining": 1,
-        "startSeason": 1
-      },
-      "pace": 54,
-      "consistency": 56,
-      "wheelToWheel": 55,
-      "composure": 56,
-      "tyreManagement": 58,
-      "wetWeather": 57,
-      "adaptability": 60,
-      "feedback": 57,
-      "growthBase": 92,
-      "developmentSpeed": 96,
-      "cliffSpeed": 31,
-      "preferredCarStyle": 12,
-      "ambition": 94,
-      "reputation": 78,
-      "happiness": 72,
-      "number": 11,
-      "traits": [
-        "TYRE_WHISPERER"
-      ]
-    },
-    {
-      "catalogueId": 19,
-      "age": 37,
-      "seat": {
-        "series": "FA",
-        "teamId": 11,
+        "teamId": 1,
         "seatIndex": 1,
-        "salaryMEur": 11,
-        "yearsRemaining": 1,
+        "salaryMEur": 12,
+        "yearsRemaining": 2,
         "startSeason": 1
       },
-      "pace": 53,
-      "consistency": 57,
-      "wheelToWheel": 53,
-      "composure": 57,
-      "tyreManagement": 56,
-      "wetWeather": 58,
-      "adaptability": 59,
-      "feedback": 60,
+      "pace": 83,
+      "consistency": 84,
+      "wheelToWheel": 78,
+      "composure": 67,
+      "tyreManagement": 82,
+      "wetWeather": 80,
+      "adaptability": 74,
+      "feedback": 70,
       "growthBase": 93,
-      "developmentSpeed": 97,
-      "cliffSpeed": 30,
-      "preferredCarStyle": 16,
-      "ambition": 95,
-      "reputation": 88,
-      "happiness": 70,
-      "number": 77,
+      "developmentSpeed": 86,
+      "cliffSpeed": 46,
+      "preferredCarStyle": -21,
+      "ambition": 75,
+      "reputation": 75,
+      "happiness": 74,
+      "number": 4,
       "traits": [
-        "METRONOME"
+        "INTENSE"
       ]
     },
     {
@@ -1516,6 +1516,11 @@
       ]
     },
     {
+      "catalogueId": 25,
+      "age": 43,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 26,
       "age": 66,
       "status": "RETIRED"
@@ -1536,8 +1541,18 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 34,
+      "age": 57,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 37,
       "age": 67,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 38,
+      "age": 62,
       "status": "RETIRED"
     },
     {
@@ -1558,6 +1573,11 @@
     {
       "catalogueId": 48,
       "age": 36,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 49,
+      "age": 55,
       "status": "RETIRED"
     },
     {
@@ -1611,8 +1631,33 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 67,
+      "age": 65,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 68,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 69,
+      "age": 35,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 71,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 72,
       "age": 45,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 73,
+      "age": 34,
       "status": "RETIRED"
     },
     {
@@ -1623,6 +1668,11 @@
     {
       "catalogueId": 80,
       "age": 53,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 83,
+      "age": 41,
       "status": "RETIRED"
     },
     {
@@ -1666,8 +1716,18 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 107,
+      "age": 60,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 108,
       "age": 62,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 109,
+      "age": 35,
       "status": "RETIRED"
     },
     {
@@ -1686,6 +1746,16 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 116,
+      "age": 58,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 118,
+      "age": 41,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 119,
       "age": 34,
       "status": "RETIRED"
@@ -1693,6 +1763,26 @@
     {
       "catalogueId": 120,
       "age": 47,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 122,
+      "age": 55,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 123,
+      "age": 42,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 126,
+      "age": 61,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 127,
+      "age": 36,
       "status": "RETIRED"
     },
     {
@@ -1713,6 +1803,16 @@
     {
       "catalogueId": 133,
       "age": 63,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 134,
+      "age": 35,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 137,
+      "age": 58,
       "status": "RETIRED"
     },
     {
@@ -1738,6 +1838,11 @@
     {
       "catalogueId": 144,
       "age": 49,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 145,
+      "age": 41,
       "status": "RETIRED"
     },
     {
@@ -1791,6 +1896,11 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 168,
+      "age": 54,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 171,
       "age": 72,
       "status": "RETIRED"
@@ -1811,8 +1921,18 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 179,
+      "age": 33,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 181,
       "age": 42,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 183,
+      "age": 67,
       "status": "RETIRED"
     },
     {
@@ -1831,8 +1951,18 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 189,
+      "age": 43,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 190,
       "age": 39,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 192,
+      "age": 38,
       "status": "RETIRED"
     },
     {
@@ -1866,463 +1996,13 @@
       "status": "RETIRED"
     },
     {
+      "catalogueId": 208,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
       "catalogueId": 210,
       "age": 42,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 324,
-      "age": 80,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 325,
-      "age": 108,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 326,
-      "age": 108,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 327,
-      "age": 100,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 328,
-      "age": 89,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 329,
-      "age": 82,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 330,
-      "age": 84,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 331,
-      "age": 83,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 332,
-      "age": 87,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 333,
-      "age": 95,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 334,
-      "age": 90,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 335,
-      "age": 100,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 336,
-      "age": 74,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 337,
-      "age": 113,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 338,
-      "age": 68,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 339,
-      "age": 99,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 340,
-      "age": 68,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 341,
-      "age": 80,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 342,
-      "age": 96,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 343,
-      "age": 82,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 344,
-      "age": 113,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 345,
-      "age": 92,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 346,
-      "age": 76,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 347,
-      "age": 97,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 348,
-      "age": 78,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 349,
-      "age": 75,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 350,
-      "age": 96,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 351,
-      "age": 100,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 352,
-      "age": 107,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 353,
-      "age": 87,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 354,
-      "age": 81,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 355,
-      "age": 83,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 356,
-      "age": 79,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 357,
-      "age": 105,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 358,
-      "age": 89,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 359,
-      "age": 84,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 360,
-      "age": 80,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 361,
-      "age": 97,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 362,
-      "age": 90,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 363,
-      "age": 98,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 364,
-      "age": 100,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 365,
-      "age": 96,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 366,
-      "age": 90,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 367,
-      "age": 80,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 368,
-      "age": 84,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 369,
-      "age": 76,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 370,
-      "age": 92,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 371,
-      "age": 80,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 372,
-      "age": 108,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 373,
-      "age": 104,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 374,
-      "age": 70,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 375,
-      "age": 104,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 376,
-      "age": 115,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 377,
-      "age": 78,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 378,
-      "age": 116,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 379,
-      "age": 91,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 380,
-      "age": 93,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 381,
-      "age": 128,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 382,
-      "age": 102,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 383,
-      "age": 75,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 384,
-      "age": 86,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 385,
-      "age": 109,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 386,
-      "age": 97,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 387,
-      "age": 95,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 388,
-      "age": 77,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 389,
-      "age": 120,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 390,
-      "age": 100,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 391,
-      "age": 98,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 392,
-      "age": 82,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 393,
-      "age": 77,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 394,
-      "age": 86,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 395,
-      "age": 95,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 396,
-      "age": 86,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 397,
-      "age": 87,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 398,
-      "age": 99,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 399,
-      "age": 74,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 400,
-      "age": 120,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 401,
-      "age": 78,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 402,
-      "age": 96,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 403,
-      "age": 105,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 404,
-      "age": 82,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 405,
-      "age": 112,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 406,
-      "age": 97,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 407,
-      "age": 96,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 408,
-      "age": 71,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 409,
-      "age": 77,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 410,
-      "age": 94,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 411,
-      "age": 96,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 412,
-      "age": 89,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 413,
-      "age": 108,
-      "status": "RETIRED"
-    },
-    {
-      "catalogueId": 414,
-      "age": 98,
       "status": "RETIRED"
     },
     {
@@ -2948,6 +2628,461 @@
         "yearsRemaining": 1,
         "startSeason": 1
       }
+    },
+    {
+      "catalogueId": 324,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 325,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 326,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 327,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 328,
+      "age": 89,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 329,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 330,
+      "age": 84,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 331,
+      "age": 83,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 332,
+      "age": 87,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 333,
+      "age": 95,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 334,
+      "age": 90,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 335,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 336,
+      "age": 74,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 337,
+      "age": 113,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 338,
+      "age": 68,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 339,
+      "age": 99,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 340,
+      "age": 68,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 341,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 342,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 343,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 344,
+      "age": 113,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 345,
+      "age": 92,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 346,
+      "age": 76,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 347,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 348,
+      "age": 78,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 349,
+      "age": 75,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 350,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 351,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 352,
+      "age": 107,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 353,
+      "age": 87,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 354,
+      "age": 81,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 355,
+      "age": 83,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 356,
+      "age": 79,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 357,
+      "age": 105,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 358,
+      "age": 89,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 359,
+      "age": 84,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 360,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 361,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 362,
+      "age": 90,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 363,
+      "age": 98,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 364,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 365,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 366,
+      "age": 90,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 367,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 368,
+      "age": 84,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 369,
+      "age": 76,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 370,
+      "age": 92,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 371,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 372,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 373,
+      "age": 104,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 374,
+      "age": 70,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 375,
+      "age": 104,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 376,
+      "age": 115,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 377,
+      "age": 78,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 378,
+      "age": 116,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 379,
+      "age": 91,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 380,
+      "age": 93,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 381,
+      "age": 128,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 382,
+      "age": 102,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 383,
+      "age": 75,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 384,
+      "age": 86,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 385,
+      "age": 109,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 386,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 387,
+      "age": 95,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 388,
+      "age": 77,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 389,
+      "age": 120,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 390,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 391,
+      "age": 98,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 392,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 393,
+      "age": 77,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 394,
+      "age": 86,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 395,
+      "age": 95,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 396,
+      "age": 86,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 397,
+      "age": 87,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 398,
+      "age": 99,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 399,
+      "age": 74,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 400,
+      "age": 120,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 401,
+      "age": 78,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 402,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 403,
+      "age": 105,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 404,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 405,
+      "age": 112,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 406,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 407,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 408,
+      "age": 71,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 409,
+      "age": 77,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 410,
+      "age": 94,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 411,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 412,
+      "age": 89,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 413,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 414,
+      "age": 98,
+      "status": "RETIRED"
     }
   ]
 }
