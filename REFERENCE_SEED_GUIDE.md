@@ -248,7 +248,7 @@ Everything except `catalogueId` and `seat`/`status` is optional; omitted fields 
 
 ### 6.5 Reference-seed junior grid
 
-The reference seed fills every Formula B and Formula C seat on day one. Formula B has nine seats across teams 101–104 (capacities 2, 2, 3, 2); Formula C has six seats across teams 201–203 (capacity 2 each). Official junior drivers are drawn from the 2026 entries in the Drivers catalogue. Custom catalogue driver 900001 is instantiated in an FC seat; defining a driver in extraCatalogue alone does not place that driver in the career roster.
+The reference seed fills every Formula B and Formula C seat on day one. Formula B has nine seats across teams 101–104 (capacities 2, 2, 3, 2); Formula C has six seats across teams 201–203 (capacity 2 each). The current seed uses official catalogue drivers selected from the 2026 FIA Formula 2 and Formula 3 fields. All six FC seats are occupied by official catalogue drivers; no custom catalogue driver is instantiated.
 
 The standalone validate_seed.py checks seat coverage, unique driver identities, custom-driver instantiation, and selected historical-event invariants. It is a project-side validator, not a substitute for GCR's importer.
 
