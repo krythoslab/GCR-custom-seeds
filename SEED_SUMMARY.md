@@ -35,7 +35,7 @@
 - 2025 driver champion, runner-up, constructor champion and constructor runner-up awards are included.
 - The 2026 regulations use the 768 kg minimum-weight figure, V6 turbo hybrid power unit, sustainable fuel and 50/50 electrification model; fastest-lap bonus points are disabled.
 - The 2026 calendar uses the final 23-round schedule, including the Malaysia circuit for the relocated Bahrain round.
-- Team and engine performance ratings are GCR gameplay-balance values. They are not claimed to be measured real-world performance data.
+- The five active game suppliers map to the 2026 manufacturer groups: Rage/Red Bull-Ford, Burrari/Ferrari, Mercury/Mercedes, Hondo/Honda and Audas/Audi. Team and engine performance ratings are GCR gameplay-balance values. They are not claimed to be measured real-world performance data.
 
 ## Source material
 
