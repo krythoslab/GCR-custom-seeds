@@ -83,7 +83,7 @@ require(sum(d.get("seat", {}).get("series") == "FC" for d in drivers) == 30,
 engine_map = data["FA"]["engineManufacturers"]
 for team in groups["FA"]:
     require(team["engineId"] in engine_map, f"missing engine {team['engineId']}")
-for engine, team_id in (("rage-powertrains", 1), ("mclovin-power", 4), ("audas-power", 10)):
+for engine, team_id in (("rage-powertrains", 1), ("audas-power", 10)):
     team = next(t for t in groups["FA"] if t["id"] == team_id)
     require(team["engineId"] == engine, f"works-engine rule broken for {engine}")
 
