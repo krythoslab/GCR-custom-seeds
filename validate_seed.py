@@ -45,9 +45,9 @@ require(set(range(1, 23)) <= set(ids), "one or more 2026 FA drivers missing")
 require(set(range(272, 294)) <= set(ids), "one or more 2026 F2 drivers missing")
 require(set(range(294, 324)) <= set(ids), "one or more 2026 F3 drivers missing")
 require(sum(d.get("status") == "RETIRED" for d in drivers) == 263,
-        "expected 189 retired/legacy drivers")
+        "expected 263 retired/legacy drivers")
 require(sum(d.get("status") == "FREE_AGENT" for d in drivers) == 5,
-        "expected two free agents")
+        "expected five free agents")
 
 occupied = {}
 for d in drivers:
@@ -110,7 +110,7 @@ print("PASS: UTF-8 JSON and 10 MB limit")
 print("PASS: schemaVersion 5, 2026 start, 23-round calendar")
 print("PASS: six sprint, fourteen FB and nine FC weekends")
 print("PASS: 22 FA, 22 FB and 30 FC seats filled exactly once")
-print("PASS: 189 retired/legacy drivers and two free agents")
+print("PASS: 263 retired/legacy drivers and five free agents")
 print("PASS: engine references and works-engine constraints")
 print("PASS: summary, historical awards and past-season consistency")
 print(f"PASS: {len(drivers)} total driver records")
