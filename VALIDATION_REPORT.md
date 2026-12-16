@@ -22,7 +22,7 @@ The validator is scoped to `2026_all_generations.json` and checks:
 
 ## Executed structural audit
 
-The committed JSON was independently re-read and checked after the final feeder-calendar correction. Results: 265 unique driver IDs; 22/22/30 occupied FA/FB/FC seats; 263 retired/legacy records; two free agents; 11/11/10 teams; 23 unique rounds; six sprint weekends; 14 FB weekends; nine FC weekends; valid engine references; and the active Rage and Audas works-engine constraints satisfied.
+The committed JSON was independently re-read and checked after the final feeder-calendar correction. Results: 342 unique driver IDs; 22/22/30 occupied FA/FB/FC seats; 263 retired/legacy records; five free agents; 11/11/10 teams; 23 unique rounds; six sprint weekends; 14 FB weekends; nine FC weekends; valid engine references; and the active Rage and Audas works-engine constraints satisfied.
 
 ## Importer status
 
