@@ -1,0 +1,2953 @@
+{
+  "schemaVersion": 5,
+  "meta": {
+    "subtitle": "2026: Current Grid, Full F2/F3 Fields & F1 Legends"
+  },
+  "career": {
+    "startYear": 2026,
+    "summary": {
+      "currentChampionDriverId": 7,
+      "bestDriverIds": [
+        7,
+        1,
+        8,
+        6
+      ],
+      "bestTeamIds": [
+        4,
+        3,
+        1,
+        2
+      ]
+    },
+    "calendar": [
+      {
+        "trackId": 1,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 21,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 8,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 7,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 22,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 3,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 14,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 10,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 6,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 12,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 13,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 17,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 2,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 23,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": true
+      },
+      {
+        "trackId": 11,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 26,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 5,
+        "contractEndYear": 2030,
+        "isSprintWeekend": true,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 18,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 19,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 9,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 20,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": false,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 24,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      },
+      {
+        "trackId": 25,
+        "contractEndYear": 2030,
+        "isSprintWeekend": false,
+        "hasFormulaBWeekend": true,
+        "hasFormulaCWeekend": false
+      }
+    ],
+    "regulations": {
+      "qualifyingFormat": "KNOCKOUT_15_10",
+      "sprintFormat": "TWO_QUALIS",
+      "sprintScheduleMode": "FIXED_COUNT",
+      "mainRacePointsSystem": "TOP10_STANDARD",
+      "sprintPointsSystem": "TOP8_STANDARD",
+      "driverNumberSystem": "DRIVER_CHOICE",
+      "summerBreak": "OFF",
+      "qualifying": {
+        "polePositionPoints": 0
+      },
+      "juniorSeries": {
+        "FB": {
+          "qualifyingFormat": "OPEN_20_MIN",
+          "sprintFormat": "ONE_QUALI_REVERSE_TOP10"
+        },
+        "FC": {
+          "qualifyingFormat": "OPEN_20_MIN",
+          "sprintFormat": "ONE_QUALI_REVERSE_TOP12"
+        }
+      },
+      "engine": {
+        "architecture": "V6",
+        "technology": "TURBO",
+        "fuel": "SUSTAINABLE_FUEL",
+        "electrification": "HYBRID_50"
+      },
+      "performanceModel": {
+        "engineImportance": 1
+      },
+      "engineDevelopmentMode": "ADUO",
+      "aduoPowerDeficitThreshold": 0.05,
+      "aduoMetric": "POWER",
+      "aduoFreeUpgrade": "DEPLOYMENT",
+      "powerUnitComponents": {
+        "engine": 4,
+        "ers": 4,
+        "gearbox": 4
+      },
+      "car": {
+        "minimumWeightKg": 768
+      },
+      "budgetCapMEur": 160,
+      "aero": {
+        "dirtyAirSeverity": 0.65
+      },
+      "tyres": {
+        "tyreCatalog": "MODERN",
+        "compoundsPerWeekend": 3,
+        "minimumCompoundsInRace": 2,
+        "allocationMode": "SOFT_ORIENTED",
+        "compoundWearSpread": "BALANCED",
+        "degradationLevel": "STANDARD"
+      },
+      "race": {
+        "fastestLapBonus": "DISABLED",
+        "refuellingMode": "OFF",
+        "fuelTankSize": "STANDARD",
+        "batteryCapacity": "STANDARD",
+        "virtualSafetyCarMode": "ON",
+        "aeroOvertakeAid": "NONE",
+        "powerOvertakeAid": "OVERTAKE_MODE"
+      }
+    },
+    "historicalAwards": [
+      {
+        "year": 2025,
+        "type": "WORLD_CHAMPION",
+        "winnerId": 7,
+        "teamId": 4,
+        "value": 423,
+        "category": "FA"
+      },
+      {
+        "year": 2025,
+        "type": "RUNNER_UP",
+        "winnerId": 1,
+        "teamId": 1,
+        "value": 421,
+        "category": "FA"
+      },
+      {
+        "year": 2025,
+        "type": "TEAM_CHAMPION",
+        "winnerId": 4,
+        "teamId": 4,
+        "value": 0,
+        "category": "FA"
+      },
+      {
+        "year": 2025,
+        "type": "TEAM_RUNNER_UP",
+        "winnerId": 3,
+        "teamId": 3,
+        "value": 0,
+        "category": "FA"
+      }
+    ]
+  },
+  "FA": {
+    "engineManufacturers": {
+      "rage-powertrains": {
+        "power": 83,
+        "deployment": 84,
+        "reliability": 82
+      },
+      "burrari-engines": {
+        "power": 82,
+        "deployment": 82,
+        "reliability": 83
+      },
+      "mercury-dynamics": {
+        "power": 85,
+        "deployment": 84,
+        "reliability": 87
+      },
+      "mclovin-power": {
+        "power": 84,
+        "deployment": 83,
+        "reliability": 85
+      },
+      "hondo-power": {
+        "power": 80,
+        "deployment": 79,
+        "reliability": 85
+      },
+      "audas-power": {
+        "power": 81,
+        "deployment": 82,
+        "reliability": 84
+      }
+    },
+    "teams": [
+      {
+        "id": 1,
+        "engineId": "rage-powertrains",
+        "colors": {
+          "primary": "#233fde",
+          "secondary": "#ffdf5d"
+        },
+        "car": {
+          "mechanicalGrip": 78,
+          "aerodynamics": 80,
+          "tyreConservation": 72,
+          "driveDifficulty": 75,
+          "dirtyAirEfficiency": 70,
+          "balance": 15,
+          "weightKg": 768
+        },
+        "reliabilityRating": 86
+      },
+      {
+        "id": 2,
+        "engineId": "burrari-engines",
+        "colors": {
+          "primary": "#ed1131",
+          "secondary": "#f5f0a0"
+        },
+        "car": {
+          "mechanicalGrip": 80,
+          "aerodynamics": 82,
+          "tyreConservation": 76,
+          "driveDifficulty": 70,
+          "dirtyAirEfficiency": 71,
+          "balance": 5,
+          "weightKg": 768
+        },
+        "reliabilityRating": 88
+      },
+      {
+        "id": 3,
+        "engineId": "mercury-dynamics",
+        "colors": {
+          "primary": "#27f4d2",
+          "secondary": "#d3d7db"
+        },
+        "car": {
+          "mechanicalGrip": 82,
+          "aerodynamics": 84,
+          "tyreConservation": 79,
+          "driveDifficulty": 67,
+          "dirtyAirEfficiency": 74,
+          "balance": 8,
+          "weightKg": 768
+        },
+        "reliabilityRating": 91
+      },
+      {
+        "id": 4,
+        "engineId": "mclovin-power",
+        "colors": {
+          "primary": "#f47600",
+          "secondary": "#1b1f29"
+        },
+        "car": {
+          "mechanicalGrip": 84,
+          "aerodynamics": 86,
+          "tyreConservation": 82,
+          "driveDifficulty": 63,
+          "dirtyAirEfficiency": 76,
+          "balance": 10,
+          "weightKg": 768
+        },
+        "reliabilityRating": 92
+      },
+      {
+        "id": 5,
+        "engineId": "hondo-power",
+        "colors": {
+          "primary": "#229971",
+          "secondary": "#0b0c0f"
+        },
+        "car": {
+          "mechanicalGrip": 73,
+          "aerodynamics": 74,
+          "tyreConservation": 78,
+          "driveDifficulty": 74,
+          "dirtyAirEfficiency": 62,
+          "balance": 18,
+          "weightKg": 768
+        },
+        "reliabilityRating": 82
+      },
+      {
+        "id": 6,
+        "engineId": "mercury-dynamics",
+        "colors": {
+          "primary": "#479fe2",
+          "secondary": "#fc87ba"
+        },
+        "car": {
+          "mechanicalGrip": 68,
+          "aerodynamics": 70,
+          "tyreConservation": 69,
+          "driveDifficulty": 75,
+          "dirtyAirEfficiency": 58,
+          "balance": 12,
+          "weightKg": 768
+        },
+        "reliabilityRating": 79
+      },
+      {
+        "id": 7,
+        "engineId": "rage-powertrains",
+        "colors": {
+          "primary": "#6a8ad6",
+          "secondary": "#ffffff"
+        },
+        "car": {
+          "mechanicalGrip": 74,
+          "aerodynamics": 75,
+          "tyreConservation": 70,
+          "driveDifficulty": 72,
+          "dirtyAirEfficiency": 64,
+          "balance": 8,
+          "weightKg": 768
+        },
+        "reliabilityRating": 83
+      },
+      {
+        "id": 8,
+        "engineId": "mercury-dynamics",
+        "colors": {
+          "primary": "#3267d4",
+          "secondary": "#e8e8e8"
+        },
+        "car": {
+          "mechanicalGrip": 76,
+          "aerodynamics": 77,
+          "tyreConservation": 72,
+          "driveDifficulty": 68,
+          "dirtyAirEfficiency": 65,
+          "balance": 12,
+          "weightKg": 768
+        },
+        "reliabilityRating": 84
+      },
+      {
+        "id": 9,
+        "engineId": "burrari-engines",
+        "colors": {
+          "primary": "#f0f2f5",
+          "secondary": "#ff2b2b"
+        },
+        "car": {
+          "mechanicalGrip": 72,
+          "aerodynamics": 73,
+          "tyreConservation": 68,
+          "driveDifficulty": 76,
+          "dirtyAirEfficiency": 61,
+          "balance": 14,
+          "weightKg": 768
+        },
+        "reliabilityRating": 81
+      },
+      {
+        "id": 10,
+        "engineId": "audas-power",
+        "colors": {
+          "primary": "#eb4526",
+          "secondary": "#c8d0d8"
+        },
+        "car": {
+          "mechanicalGrip": 70,
+          "aerodynamics": 72,
+          "tyreConservation": 70,
+          "driveDifficulty": 72,
+          "dirtyAirEfficiency": 60,
+          "balance": 10,
+          "weightKg": 768
+        },
+        "reliabilityRating": 80
+      },
+      {
+        "id": 11,
+        "engineId": "burrari-engines",
+        "colors": {
+          "primary": "#505c65",
+          "secondary": "#d6dadf"
+        },
+        "car": {
+          "mechanicalGrip": 66,
+          "aerodynamics": 68,
+          "tyreConservation": 65,
+          "driveDifficulty": 78,
+          "dirtyAirEfficiency": 56,
+          "balance": 15,
+          "weightKg": 768
+        },
+        "reliabilityRating": 76
+      }
+    ]
+  },
+  "feeder": {
+    "FB": {
+      "teams": [
+        {
+          "id": 101,
+          "name": "Invicta Racing",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#f26b21",
+            "secondary": "#101820"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 102,
+          "name": "Hitech TGR",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#172a55",
+            "secondary": "#e5e7eb"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 103,
+          "name": "Campos Racing",
+          "countryCode": "ES",
+          "colors": {
+            "primary": "#e32636",
+            "secondary": "#f5f5f5"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 104,
+          "name": "DAMS Lucas Oil",
+          "countryCode": "FR",
+          "colors": {
+            "primary": "#123b78",
+            "secondary": "#ffffff"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 105,
+          "name": "MP Motorsport",
+          "countryCode": "NL",
+          "colors": {
+            "primary": "#f36f21",
+            "secondary": "#111827"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 106,
+          "name": "PREMA Racing",
+          "countryCode": "IT",
+          "colors": {
+            "primary": "#f4f4f4",
+            "secondary": "#e31b23"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 107,
+          "name": "Rodin Motorsport",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#202a44",
+            "secondary": "#c5d0dc"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 108,
+          "name": "ART Grand Prix",
+          "countryCode": "FR",
+          "colors": {
+            "primary": "#164b9b",
+            "secondary": "#f3f4f6"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 109,
+          "name": "AIX Racing",
+          "countryCode": "DE",
+          "colors": {
+            "primary": "#d71920",
+            "secondary": "#f4f4f4"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 110,
+          "name": "Van Amersfoort Racing",
+          "countryCode": "NL",
+          "colors": {
+            "primary": "#f28c28",
+            "secondary": "#18212b"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 111,
+          "name": "TRIDENT",
+          "countryCode": "IT",
+          "colors": {
+            "primary": "#111827",
+            "secondary": "#d71920"
+          },
+          "driverCount": 2
+        }
+      ]
+    },
+    "FC": {
+      "teams": [
+        {
+          "id": 201,
+          "name": "Campos Racing",
+          "countryCode": "ES",
+          "colors": {
+            "primary": "#e32636",
+            "secondary": "#f5f5f5"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 202,
+          "name": "TRIDENT",
+          "countryCode": "IT",
+          "colors": {
+            "primary": "#111827",
+            "secondary": "#d71920"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 203,
+          "name": "MP Motorsport",
+          "countryCode": "NL",
+          "colors": {
+            "primary": "#f36f21",
+            "secondary": "#111827"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 204,
+          "name": "ART Grand Prix",
+          "countryCode": "FR",
+          "colors": {
+            "primary": "#164b9b",
+            "secondary": "#f3f4f6"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 205,
+          "name": "Van Amersfoort Racing",
+          "countryCode": "NL",
+          "colors": {
+            "primary": "#f28c28",
+            "secondary": "#18212b"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 206,
+          "name": "Rodin Motorsport",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#202a44",
+            "secondary": "#c5d0dc"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 207,
+          "name": "PREMA Racing",
+          "countryCode": "IT",
+          "colors": {
+            "primary": "#f4f4f4",
+            "secondary": "#e31b23"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 208,
+          "name": "Hitech TGR",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#172a55",
+            "secondary": "#e5e7eb"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 209,
+          "name": "AIX Racing",
+          "countryCode": "DE",
+          "colors": {
+            "primary": "#d71920",
+            "secondary": "#f4f4f4"
+          },
+          "driverCount": 3
+        },
+        {
+          "id": 210,
+          "name": "DAMS Lucas Oil",
+          "countryCode": "FR",
+          "colors": {
+            "primary": "#123b78",
+            "secondary": "#ffffff"
+          },
+          "driverCount": 3
+        }
+      ]
+    }
+  },
+  "juniorEngineManufacturer": {
+    "power": 80,
+    "deployment": 80,
+    "reliability": 84
+  },
+  "drivers": [
+    {
+      "catalogueId": 1,
+      "age": 29,
+      "seat": {
+        "series": "FA",
+        "teamId": 1,
+        "seatIndex": 0,
+        "salaryMEur": 45,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 72,
+      "wheelToWheel": 86,
+      "composure": 76,
+      "tyreManagement": 79,
+      "wetWeather": 88,
+      "adaptability": 85,
+      "feedback": 75,
+      "growthBase": 98,
+      "developmentSpeed": 97,
+      "cliffSpeed": 24,
+      "preferredCarStyle": 48,
+      "ambition": 99,
+      "reputation": 95,
+      "happiness": 88,
+      "number": 1,
+      "traits": [
+        "RACER",
+        "RAINMASTER"
+      ],
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "category": "FA",
+          "teamId": 1,
+          "races": 24,
+          "position": 2,
+          "points": 421,
+          "wins": 8,
+          "podiums": 15,
+          "poles": 8,
+          "fastestLaps": 3
+        }
+      ]
+    },
+    {
+      "catalogueId": 22,
+      "age": 22,
+      "seat": {
+        "series": "FA",
+        "teamId": 1,
+        "seatIndex": 1,
+        "salaryMEur": 12,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 83,
+      "consistency": 84,
+      "wheelToWheel": 78,
+      "composure": 67,
+      "tyreManagement": 82,
+      "wetWeather": 80,
+      "adaptability": 74,
+      "feedback": 70,
+      "growthBase": 93,
+      "developmentSpeed": 86,
+      "cliffSpeed": 46,
+      "preferredCarStyle": -21,
+      "ambition": 75,
+      "reputation": 75,
+      "happiness": 74,
+      "number": 4,
+      "traits": [
+        "INTENSE"
+      ]
+    },
+    {
+      "catalogueId": 3,
+      "age": 29,
+      "seat": {
+        "series": "FA",
+        "teamId": 2,
+        "seatIndex": 0,
+        "salaryMEur": 38,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 70,
+      "consistency": 68,
+      "wheelToWheel": 72,
+      "composure": 70,
+      "tyreManagement": 68,
+      "wetWeather": 72,
+      "adaptability": 74,
+      "feedback": 69,
+      "growthBase": 96,
+      "developmentSpeed": 94,
+      "cliffSpeed": 27,
+      "preferredCarStyle": 35,
+      "ambition": 96,
+      "reputation": 88,
+      "happiness": 82,
+      "number": 16,
+      "traits": [
+        "ONE_LAP_WONDER"
+      ]
+    },
+    {
+      "catalogueId": 5,
+      "age": 41,
+      "seat": {
+        "series": "FA",
+        "teamId": 2,
+        "seatIndex": 1,
+        "salaryMEur": 42,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 85,
+      "consistency": 83,
+      "wheelToWheel": 87,
+      "composure": 85,
+      "tyreManagement": 82,
+      "wetWeather": 89,
+      "adaptability": 88,
+      "feedback": 84,
+      "growthBase": 100,
+      "developmentSpeed": 100,
+      "cliffSpeed": 10,
+      "preferredCarStyle": 44,
+      "ambition": 99,
+      "reputation": 98,
+      "happiness": 85,
+      "number": 44,
+      "traits": [
+        "RAINMASTER",
+        "RACER"
+      ]
+    },
+    {
+      "catalogueId": 6,
+      "age": 28,
+      "seat": {
+        "series": "FA",
+        "teamId": 3,
+        "seatIndex": 0,
+        "salaryMEur": 22,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 72,
+      "consistency": 70,
+      "wheelToWheel": 71,
+      "composure": 72,
+      "tyreManagement": 69,
+      "wetWeather": 72,
+      "adaptability": 75,
+      "feedback": 72,
+      "growthBase": 94,
+      "developmentSpeed": 92,
+      "cliffSpeed": 29,
+      "preferredCarStyle": 31,
+      "ambition": 96,
+      "reputation": 75,
+      "happiness": 78,
+      "number": 63,
+      "traits": [
+        "SETUP_SPECIALIST"
+      ]
+    },
+    {
+      "catalogueId": 21,
+      "age": 20,
+      "seat": {
+        "series": "FA",
+        "teamId": 3,
+        "seatIndex": 1,
+        "salaryMEur": 14,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 87,
+      "consistency": 88,
+      "wheelToWheel": 86,
+      "composure": 75,
+      "tyreManagement": 84,
+      "wetWeather": 83,
+      "adaptability": 86,
+      "feedback": 78,
+      "growthBase": 98,
+      "developmentSpeed": 100,
+      "cliffSpeed": 40,
+      "preferredCarStyle": 13,
+      "ambition": 75,
+      "reputation": 80,
+      "happiness": 78,
+      "number": 17,
+      "traits": [
+        "RESTART_GOD"
+      ]
+    },
+    {
+      "catalogueId": 7,
+      "age": 27,
+      "seat": {
+        "series": "FA",
+        "teamId": 4,
+        "seatIndex": 0,
+        "salaryMEur": 18,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 71,
+      "consistency": 69,
+      "wheelToWheel": 72,
+      "composure": 69,
+      "tyreManagement": 70,
+      "wetWeather": 73,
+      "adaptability": 75,
+      "feedback": 70,
+      "growthBase": 95,
+      "developmentSpeed": 94,
+      "cliffSpeed": 27,
+      "preferredCarStyle": 28,
+      "ambition": 95,
+      "reputation": 80,
+      "happiness": 76,
+      "number": 4,
+      "traits": [
+        "ONE_LAP_WONDER"
+      ],
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "category": "FA",
+          "teamId": 4,
+          "races": 24,
+          "position": 1,
+          "points": 423,
+          "wins": 7,
+          "podiums": 18,
+          "poles": 7,
+          "fastestLaps": 6
+        }
+      ]
+    },
+    {
+      "catalogueId": 8,
+      "age": 25,
+      "seat": {
+        "series": "FA",
+        "teamId": 4,
+        "seatIndex": 1,
+        "salaryMEur": 20,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 89,
+      "consistency": 84,
+      "wheelToWheel": 84,
+      "composure": 84,
+      "tyreManagement": 85,
+      "wetWeather": 89,
+      "adaptability": 77,
+      "feedback": 92,
+      "growthBase": 80,
+      "developmentSpeed": 40,
+      "cliffSpeed": 0,
+      "preferredCarStyle": 85,
+      "ambition": 85,
+      "reputation": 82,
+      "happiness": 84,
+      "number": 81,
+      "traits": [
+        "ICE_COLD"
+      ],
+      "pastSeasons": [
+        {
+          "year": 2025,
+          "category": "FA",
+          "teamId": 4,
+          "races": 24,
+          "position": 3,
+          "points": 410,
+          "wins": 7,
+          "podiums": 16,
+          "poles": 6,
+          "fastestLaps": 6
+        }
+      ]
+    },
+    {
+      "catalogueId": 9,
+      "age": 45,
+      "seat": {
+        "series": "FA",
+        "teamId": 5,
+        "seatIndex": 0,
+        "salaryMEur": 35,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 96,
+      "consistency": 95,
+      "wheelToWheel": 96,
+      "composure": 97,
+      "tyreManagement": 97,
+      "wetWeather": 98,
+      "adaptability": 99,
+      "feedback": 97,
+      "growthBase": 100,
+      "developmentSpeed": 100,
+      "cliffSpeed": 1,
+      "preferredCarStyle": 20,
+      "ambition": 75,
+      "reputation": 99,
+      "happiness": 90,
+      "number": 14,
+      "traits": [
+        "RAINMASTER",
+        "CAR_CHAMELEON",
+        "ICE_COLD"
+      ]
+    },
+    {
+      "catalogueId": 10,
+      "age": 28,
+      "seat": {
+        "series": "FA",
+        "teamId": 5,
+        "seatIndex": 1,
+        "salaryMEur": 25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 80,
+      "consistency": 79,
+      "wheelToWheel": 78,
+      "composure": 58,
+      "tyreManagement": 79,
+      "wetWeather": 87,
+      "adaptability": 54,
+      "feedback": 65,
+      "growthBase": 83,
+      "developmentSpeed": 54,
+      "cliffSpeed": 74,
+      "preferredCarStyle": 1,
+      "ambition": 75,
+      "reputation": 68,
+      "happiness": 70,
+      "number": 18,
+      "traits": [
+        "PAY_DRIVER",
+        "WALL_MAGNET"
+      ]
+    },
+    {
+      "catalogueId": 11,
+      "age": 30,
+      "seat": {
+        "series": "FA",
+        "teamId": 6,
+        "seatIndex": 0,
+        "salaryMEur": 15,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 79,
+      "wheelToWheel": 75,
+      "composure": 69,
+      "tyreManagement": 75,
+      "wetWeather": 85,
+      "adaptability": 59,
+      "feedback": 71,
+      "growthBase": 86,
+      "developmentSpeed": 56,
+      "cliffSpeed": 62,
+      "preferredCarStyle": 38,
+      "ambition": 75,
+      "reputation": 72,
+      "happiness": 68,
+      "number": 31,
+      "traits": [
+        "IMMOVABLE_OBJECT"
+      ]
+    },
+    {
+      "catalogueId": 17,
+      "age": 21,
+      "seat": {
+        "series": "FA",
+        "teamId": 6,
+        "seatIndex": 1,
+        "salaryMEur": 16,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 85,
+      "consistency": 88,
+      "wheelToWheel": 86,
+      "composure": 68,
+      "tyreManagement": 79,
+      "wetWeather": 84,
+      "adaptability": 71,
+      "feedback": 74,
+      "growthBase": 93,
+      "developmentSpeed": 96,
+      "cliffSpeed": 44,
+      "preferredCarStyle": -15,
+      "ambition": 75,
+      "reputation": 78,
+      "happiness": 80,
+      "number": 77,
+      "traits": []
+    },
+    {
+      "catalogueId": 13,
+      "age": 24,
+      "seat": {
+        "series": "FA",
+        "teamId": 7,
+        "seatIndex": 0,
+        "salaryMEur": 12,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 80,
+      "wheelToWheel": 85,
+      "composure": 67,
+      "tyreManagement": 82,
+      "wetWeather": 79,
+      "adaptability": 62,
+      "feedback": 72,
+      "growthBase": 88,
+      "developmentSpeed": 70,
+      "cliffSpeed": 80,
+      "preferredCarStyle": -11,
+      "ambition": 75,
+      "reputation": 70,
+      "happiness": 72,
+      "number": 22,
+      "traits": [
+        "RECKLESS"
+      ]
+    },
+    {
+      "catalogueId": 14,
+      "age": 19,
+      "seat": {
+        "series": "FA",
+        "teamId": 7,
+        "seatIndex": 1,
+        "salaryMEur": 8,
+        "yearsRemaining": 4,
+        "startSeason": 1
+      },
+      "pace": 80,
+      "consistency": 74,
+      "wheelToWheel": 79,
+      "composure": 66,
+      "tyreManagement": 76,
+      "wetWeather": 68,
+      "adaptability": 69,
+      "feedback": 65,
+      "growthBase": 90,
+      "developmentSpeed": 89,
+      "cliffSpeed": 58,
+      "preferredCarStyle": 18,
+      "ambition": 75,
+      "reputation": 65,
+      "happiness": 74,
+      "number": 19,
+      "traits": [
+        "COLD_TYRES"
+      ]
+    },
+    {
+      "catalogueId": 15,
+      "age": 30,
+      "seat": {
+        "series": "FA",
+        "teamId": 8,
+        "seatIndex": 0,
+        "salaryMEur": 10,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 67,
+      "consistency": 66,
+      "wheelToWheel": 70,
+      "composure": 67,
+      "tyreManagement": 68,
+      "wetWeather": 70,
+      "adaptability": 72,
+      "feedback": 67,
+      "growthBase": 90,
+      "developmentSpeed": 88,
+      "cliffSpeed": 34,
+      "preferredCarStyle": 18,
+      "ambition": 91,
+      "reputation": 60,
+      "happiness": 68,
+      "number": 24,
+      "traits": [
+        "COMEBACK_KING"
+      ]
+    },
+    {
+      "catalogueId": 4,
+      "age": 32,
+      "seat": {
+        "series": "FA",
+        "teamId": 8,
+        "seatIndex": 1,
+        "salaryMEur": 32,
+        "yearsRemaining": 2,
+        "startSeason": 1
+      },
+      "pace": 77,
+      "consistency": 76,
+      "wheelToWheel": 78,
+      "composure": 75,
+      "tyreManagement": 77,
+      "wetWeather": 80,
+      "adaptability": 80,
+      "feedback": 78,
+      "growthBase": 91,
+      "developmentSpeed": 88,
+      "cliffSpeed": 36,
+      "preferredCarStyle": 12,
+      "ambition": 91,
+      "reputation": 85,
+      "happiness": 80,
+      "number": 55,
+      "traits": [
+        "CAR_CHAMELEON"
+      ]
+    },
+    {
+      "catalogueId": 18,
+      "age": 39,
+      "seat": {
+        "series": "FA",
+        "teamId": 9,
+        "seatIndex": 0,
+        "salaryMEur": 9,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 55,
+      "consistency": 56,
+      "wheelToWheel": 55,
+      "composure": 57,
+      "tyreManagement": 56,
+      "wetWeather": 58,
+      "adaptability": 61,
+      "feedback": 59,
+      "growthBase": 93,
+      "developmentSpeed": 95,
+      "cliffSpeed": 30,
+      "preferredCarStyle": 28,
+      "ambition": 95,
+      "reputation": 85,
+      "happiness": 72,
+      "number": 27,
+      "traits": [
+        "QUALIFIER"
+      ]
+    },
+    {
+      "catalogueId": 20,
+      "age": 22,
+      "seat": {
+        "series": "FA",
+        "teamId": 9,
+        "seatIndex": 1,
+        "salaryMEur": 6,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 79,
+      "consistency": 81,
+      "wheelToWheel": 81,
+      "composure": 86,
+      "tyreManagement": 81,
+      "wetWeather": 78,
+      "adaptability": 73,
+      "feedback": 67,
+      "growthBase": 93,
+      "developmentSpeed": 98,
+      "cliffSpeed": 46,
+      "preferredCarStyle": -23,
+      "ambition": 75,
+      "reputation": 70,
+      "happiness": 72,
+      "number": 23,
+      "traits": []
+    },
+    {
+      "catalogueId": 12,
+      "age": 30,
+      "seat": {
+        "series": "FA",
+        "teamId": 10,
+        "seatIndex": 0,
+        "salaryMEur": 14,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 82,
+      "consistency": 79,
+      "wheelToWheel": 80,
+      "composure": 73,
+      "tyreManagement": 74,
+      "wetWeather": 84,
+      "adaptability": 63,
+      "feedback": 75,
+      "growthBase": 87,
+      "developmentSpeed": 70,
+      "cliffSpeed": 78,
+      "preferredCarStyle": -12,
+      "ambition": 75,
+      "reputation": 74,
+      "happiness": 70,
+      "number": 10,
+      "traits": [
+        "ONE_LAP_WONDER"
+      ]
+    },
+    {
+      "catalogueId": 16,
+      "age": 23,
+      "seat": {
+        "series": "FA",
+        "teamId": 10,
+        "seatIndex": 1,
+        "salaryMEur": 7,
+        "yearsRemaining": 3,
+        "startSeason": 1
+      },
+      "pace": 76,
+      "consistency": 80,
+      "wheelToWheel": 73,
+      "composure": 58,
+      "tyreManagement": 73,
+      "wetWeather": 73,
+      "adaptability": 62,
+      "feedback": 60,
+      "growthBase": 85,
+      "developmentSpeed": 78,
+      "cliffSpeed": 50,
+      "preferredCarStyle": -16,
+      "ambition": 75,
+      "reputation": 58,
+      "happiness": 66,
+      "number": 12,
+      "traits": [
+        "ERRATIC"
+      ]
+    },
+    {
+      "catalogueId": 2,
+      "age": 36,
+      "seat": {
+        "series": "FA",
+        "teamId": 11,
+        "seatIndex": 0,
+        "salaryMEur": 28,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 54,
+      "consistency": 56,
+      "wheelToWheel": 55,
+      "composure": 56,
+      "tyreManagement": 58,
+      "wetWeather": 57,
+      "adaptability": 60,
+      "feedback": 57,
+      "growthBase": 92,
+      "developmentSpeed": 96,
+      "cliffSpeed": 31,
+      "preferredCarStyle": 12,
+      "ambition": 94,
+      "reputation": 78,
+      "happiness": 72,
+      "number": 11,
+      "traits": [
+        "TYRE_WHISPERER"
+      ]
+    },
+    {
+      "catalogueId": 19,
+      "age": 37,
+      "seat": {
+        "series": "FA",
+        "teamId": 11,
+        "seatIndex": 1,
+        "salaryMEur": 11,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      },
+      "pace": 53,
+      "consistency": 57,
+      "wheelToWheel": 53,
+      "composure": 57,
+      "tyreManagement": 56,
+      "wetWeather": 58,
+      "adaptability": 59,
+      "feedback": 60,
+      "growthBase": 93,
+      "developmentSpeed": 97,
+      "cliffSpeed": 30,
+      "preferredCarStyle": 16,
+      "ambition": 95,
+      "reputation": 88,
+      "happiness": 70,
+      "number": 77,
+      "traits": [
+        "METRONOME"
+      ]
+    },
+    {
+      "catalogueId": 23,
+      "status": "FREE_AGENT",
+      "age": 22,
+      "pace": 78,
+      "consistency": 82,
+      "wheelToWheel": 78,
+      "composure": 88,
+      "tyreManagement": 76,
+      "wetWeather": 74,
+      "adaptability": 79,
+      "feedback": 80,
+      "growthBase": 88,
+      "developmentSpeed": 78,
+      "cliffSpeed": 46,
+      "preferredCarStyle": 12,
+      "ambition": 88,
+      "reputation": 72,
+      "happiness": 74,
+      "number": 84,
+      "traits": [
+        "METRONOME"
+      ]
+    },
+    {
+      "catalogueId": 24,
+      "status": "FREE_AGENT",
+      "age": 24,
+      "pace": 77,
+      "consistency": 78,
+      "wheelToWheel": 76,
+      "composure": 80,
+      "tyreManagement": 74,
+      "wetWeather": 79,
+      "adaptability": 78,
+      "feedback": 77,
+      "growthBase": 86,
+      "developmentSpeed": 74,
+      "cliffSpeed": 42,
+      "preferredCarStyle": -8,
+      "ambition": 86,
+      "reputation": 68,
+      "happiness": 70,
+      "number": 3,
+      "traits": [
+        "CONSERVATIVE"
+      ]
+    },
+    {
+      "catalogueId": 26,
+      "age": 66,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 27,
+      "age": 71,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 28,
+      "age": 67,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 29,
+      "age": 62,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 37,
+      "age": 67,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 42,
+      "age": 66,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 46,
+      "age": 74,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 47,
+      "age": 43,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 48,
+      "age": 36,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 50,
+      "age": 43,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 51,
+      "age": 47,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 54,
+      "age": 66,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 55,
+      "age": 37,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 57,
+      "age": 61,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 58,
+      "age": 55,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 59,
+      "age": 72,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 61,
+      "age": 61,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 63,
+      "age": 64,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 66,
+      "age": 62,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 72,
+      "age": 45,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 79,
+      "age": 67,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 80,
+      "age": 53,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 89,
+      "age": 45,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 90,
+      "age": 59,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 92,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 95,
+      "age": 55,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 99,
+      "age": 52,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 100,
+      "age": 62,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 103,
+      "age": 36,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 105,
+      "age": 46,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 108,
+      "age": 62,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 110,
+      "age": 54,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 111,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 115,
+      "age": 40,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 119,
+      "age": 34,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 120,
+      "age": 47,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 129,
+      "age": 50,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 131,
+      "age": 67,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 132,
+      "age": 62,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 133,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 138,
+      "age": 57,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 139,
+      "age": 70,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 141,
+      "age": 58,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 142,
+      "age": 60,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 144,
+      "age": 49,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 146,
+      "age": 74,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 148,
+      "age": 49,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 149,
+      "age": 41,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 152,
+      "age": 73,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 158,
+      "age": 60,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 159,
+      "age": 65,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 161,
+      "age": 41,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 162,
+      "age": 46,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 164,
+      "age": 40,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 166,
+      "age": 55,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 171,
+      "age": 72,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 172,
+      "age": 65,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 174,
+      "age": 51,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 178,
+      "age": 72,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 181,
+      "age": 42,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 185,
+      "age": 40,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 186,
+      "age": 54,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 188,
+      "age": 73,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 190,
+      "age": 39,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 195,
+      "age": 70,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 196,
+      "age": 63,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 200,
+      "age": 49,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 202,
+      "age": 69,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 203,
+      "age": 50,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 204,
+      "age": 44,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 210,
+      "age": 42,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 324,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 325,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 326,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 327,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 328,
+      "age": 89,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 329,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 330,
+      "age": 84,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 331,
+      "age": 83,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 332,
+      "age": 87,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 333,
+      "age": 95,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 334,
+      "age": 90,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 335,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 336,
+      "age": 74,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 337,
+      "age": 113,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 338,
+      "age": 68,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 339,
+      "age": 99,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 340,
+      "age": 68,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 341,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 342,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 343,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 344,
+      "age": 113,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 345,
+      "age": 92,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 346,
+      "age": 76,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 347,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 348,
+      "age": 78,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 349,
+      "age": 75,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 350,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 351,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 352,
+      "age": 107,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 353,
+      "age": 87,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 354,
+      "age": 81,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 355,
+      "age": 83,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 356,
+      "age": 79,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 357,
+      "age": 105,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 358,
+      "age": 89,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 359,
+      "age": 84,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 360,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 361,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 362,
+      "age": 90,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 363,
+      "age": 98,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 364,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 365,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 366,
+      "age": 90,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 367,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 368,
+      "age": 84,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 369,
+      "age": 76,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 370,
+      "age": 92,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 371,
+      "age": 80,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 372,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 373,
+      "age": 104,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 374,
+      "age": 70,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 375,
+      "age": 104,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 376,
+      "age": 115,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 377,
+      "age": 78,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 378,
+      "age": 116,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 379,
+      "age": 91,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 380,
+      "age": 93,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 381,
+      "age": 128,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 382,
+      "age": 102,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 383,
+      "age": 75,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 384,
+      "age": 86,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 385,
+      "age": 109,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 386,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 387,
+      "age": 95,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 388,
+      "age": 77,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 389,
+      "age": 120,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 390,
+      "age": 100,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 391,
+      "age": 98,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 392,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 393,
+      "age": 77,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 394,
+      "age": 86,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 395,
+      "age": 95,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 396,
+      "age": 86,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 397,
+      "age": 87,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 398,
+      "age": 99,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 399,
+      "age": 74,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 400,
+      "age": 120,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 401,
+      "age": 78,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 402,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 403,
+      "age": 105,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 404,
+      "age": 82,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 405,
+      "age": 112,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 406,
+      "age": 97,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 407,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 408,
+      "age": 71,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 409,
+      "age": 77,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 410,
+      "age": 94,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 411,
+      "age": 96,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 412,
+      "age": 89,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 413,
+      "age": 108,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 414,
+      "age": 98,
+      "status": "RETIRED"
+    },
+    {
+      "catalogueId": 272,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 101,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 273,
+      "age": 23,
+      "seat": {
+        "series": "FB",
+        "teamId": 101,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 274,
+      "age": 27,
+      "seat": {
+        "series": "FB",
+        "teamId": 102,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 275,
+      "age": 26,
+      "seat": {
+        "series": "FB",
+        "teamId": 102,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 276,
+      "age": 22,
+      "seat": {
+        "series": "FB",
+        "teamId": 103,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 277,
+      "age": 20,
+      "seat": {
+        "series": "FB",
+        "teamId": 103,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 278,
+      "age": 22,
+      "seat": {
+        "series": "FB",
+        "teamId": 104,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 279,
+      "age": 22,
+      "seat": {
+        "series": "FB",
+        "teamId": 104,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 280,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 105,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 281,
+      "age": 22,
+      "seat": {
+        "series": "FB",
+        "teamId": 105,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 282,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 106,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 283,
+      "age": 22,
+      "seat": {
+        "series": "FB",
+        "teamId": 106,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 284,
+      "age": 20,
+      "seat": {
+        "series": "FB",
+        "teamId": 107,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 285,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 107,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 286,
+      "age": 26,
+      "seat": {
+        "series": "FB",
+        "teamId": 108,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 287,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 108,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 288,
+      "age": 19,
+      "seat": {
+        "series": "FB",
+        "teamId": 109,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 289,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 109,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 290,
+      "age": 26,
+      "seat": {
+        "series": "FB",
+        "teamId": 110,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 291,
+      "age": 25,
+      "seat": {
+        "series": "FB",
+        "teamId": 110,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 292,
+      "age": 21,
+      "seat": {
+        "series": "FB",
+        "teamId": 111,
+        "seatIndex": 0,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 293,
+      "age": 23,
+      "seat": {
+        "series": "FB",
+        "teamId": 111,
+        "seatIndex": 1,
+        "salaryMEur": 0.7,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 294,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 201,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 295,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 201,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 296,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 201,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 297,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 202,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 298,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 202,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 299,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 202,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 300,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 203,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 301,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 203,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 302,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 203,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 303,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 204,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 304,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 204,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 305,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 204,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 306,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 205,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 307,
+      "age": 18,
+      "seat": {
+        "series": "FC",
+        "teamId": 205,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 308,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 205,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 309,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 206,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 310,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 206,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 311,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 206,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 312,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 207,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 313,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 207,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 314,
+      "age": 22,
+      "seat": {
+        "series": "FC",
+        "teamId": 207,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 315,
+      "age": 22,
+      "seat": {
+        "series": "FC",
+        "teamId": 208,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 316,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 208,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 317,
+      "age": 21,
+      "seat": {
+        "series": "FC",
+        "teamId": 208,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 318,
+      "age": 25,
+      "seat": {
+        "series": "FC",
+        "teamId": 209,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 319,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 209,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 320,
+      "age": 21,
+      "seat": {
+        "series": "FC",
+        "teamId": 209,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 321,
+      "age": 19,
+      "seat": {
+        "series": "FC",
+        "teamId": 210,
+        "seatIndex": 0,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 322,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 210,
+        "seatIndex": 1,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    },
+    {
+      "catalogueId": 323,
+      "age": 20,
+      "seat": {
+        "series": "FC",
+        "teamId": 210,
+        "seatIndex": 2,
+        "salaryMEur": 0.25,
+        "yearsRemaining": 1,
+        "startSeason": 1
+      }
+    }
+  ]
+}
