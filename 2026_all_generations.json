@@ -3328,11 +3328,6 @@
           "points": 110
         },
         {
-          "year": 2007,
-          "position": null,
-          "points": 0
-        },
-        {
           "year": 2008,
           "position": 2,
           "points": 151
@@ -4418,11 +4413,6 @@
           "year": 2018,
           "position": 7,
           "points": 52
-        },
-        {
-          "year": 2018,
-          "position": null,
-          "points": 0
         }
       ],
       "30": [
@@ -4735,11 +4725,6 @@
           "year": 1983,
           "position": 7,
           "points": 12
-        },
-        {
-          "year": 1984,
-          "position": null,
-          "points": 0
         },
         {
           "year": 1985,
@@ -11711,12 +11696,6 @@
           "category": "FA",
           "position": 3,
           "points": 59
-        },
-        {
-          "year": 1997,
-          "category": "FA",
-          "position": null,
-          "points": 78
         },
         {
           "year": 1998,
