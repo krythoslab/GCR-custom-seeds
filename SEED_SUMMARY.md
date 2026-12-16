@@ -5,12 +5,12 @@
 - File: `2026_all_generations.json`
 - Schema: GCR custom seed version 5
 - Career start: 2026
-- Driver records: **265**
+- Driver records: **342**
   - Formula A: 22 seated
   - Formula B: 22 seated
   - Formula C: 30 seated
   - Free agents: 2
-  - Retired / legacy Formula A pool: 189
+  - Retired / legacy Formula A pool: 263
 - Teams:
   - Formula A: 11
   - Formula B: 11
@@ -26,7 +26,7 @@
 - Formula A uses the complete 2026 FIA Abu Dhabi entry list (22 drivers).
 - Formula B uses all 22 drivers from the official 2026 FIA Formula 2 season-opening grid.
 - Formula C uses all 30 drivers from the official 2026 FIA Formula 3 season-opening grid.
-- The retired/legacy pool contains 189 GCR catalogue identities selected from historical Formula A / retired appearances across the official 1990, 2005, 2012 and 2026 seed references, plus 27 additional former F1 drivers whose catalogue history otherwise placed them in feeder categories.
+- The retired/legacy pool contains 263 GCR catalogue identities selected from historical Formula A / retired appearances across the official 1990, 2005, 2012 and 2026 seed references, plus 101 additional former F1 drivers whose catalogue history otherwise placed them in feeder categories.
 - Full driver-to-catalogue-ID tables are in `ROSTER_RESEARCH.md`.
 
 ## History and rules
