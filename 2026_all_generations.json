@@ -299,11 +299,6 @@
         "deployment": 84,
         "reliability": 87
       },
-      "mclovin-power": {
-        "power": 84,
-        "deployment": 83,
-        "reliability": 85
-      },
       "hondo-power": {
         "power": 80,
         "deployment": 79,
@@ -372,7 +367,7 @@
       },
       {
         "id": 4,
-        "engineId": "mclovin-power",
+        "engineId": "mercury-dynamics",
         "colors": {
           "primary": "#f47600",
           "secondary": "#1b1f29"
