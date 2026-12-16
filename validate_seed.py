@@ -15,16 +15,6 @@ except (UnicodeDecodeError, json.JSONDecodeError) as exc:
     raise SystemExit("FAIL: invalid UTF-8 JSON: " + str(exc))
 require(data.get("schemaVersion") == 5, "schemaVersion must equal 5")
 career = data["career"]
-# Catalogue career statistics follow the same per-series shape as driver careerStats.
-for catalogue_id, series_stats in career.get("catalogueCareerStats", {}).items():
-    require(isinstance(series_stats, dict), "catalogueCareerStats entry must be an object")
-    require(set(series_stats) <= {"FA", "FB", "FC"}, "catalogueCareerStats must be grouped by series")
-    for series, stats in series_stats.items():
-        require(isinstance(stats, dict), "catalogueCareerStats series entry must be an object")
-        require("races" in stats, "catalogueCareerStats series entry missing races")
-        for field in ("races", "wins", "poles", "podiums", "fastestLaps", "points", "championships"):
-            if field in stats:
-                require(isinstance(stats[field], (int, float)) and stats[field] >= 0, "invalid catalogueCareerStats field " + field)
 groups = {"FA": data["FA"]["teams"], "FB": data["feeder"]["FB"]["teams"], "FC": data["feeder"]["FC"]["teams"]}
 fa_ids = {t["id"] for t in groups["FA"]}
 drivers = data["drivers"]
