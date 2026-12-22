@@ -252,7 +252,7 @@
       "firstName": "Adrian",
       "lastName": "Voss",
       "code": "VOS",
-      "countryCode": "GER",
+      "countryCode": "DE",
       "birthYear": 2008,
       "referenceAge": 27,
       "attributes": {
@@ -278,7 +278,7 @@
       "firstName": "Matteo",
       "lastName": "Bellandi",
       "code": "BEL",
-      "countryCode": "ITA",
+      "countryCode": "IT",
       "birthYear": 2009,
       "referenceAge": 27,
       "attributes": {
@@ -304,7 +304,7 @@
       "firstName": "Elias",
       "lastName": "Nyström",
       "code": "NYS",
-      "countryCode": "SWE",
+      "countryCode": "SE",
       "birthYear": 2007,
       "referenceAge": 27,
       "attributes": {
@@ -356,7 +356,7 @@
       "firstName": "Rafael",
       "lastName": "Azevedo",
       "code": "AZE",
-      "countryCode": "BRA",
+      "countryCode": "BR",
       "birthYear": 2010,
       "referenceAge": 27,
       "attributes": {
@@ -382,7 +382,7 @@
       "firstName": "Lucas",
       "lastName": "Ferreira",
       "code": "FER",
-      "countryCode": "POR",
+      "countryCode": "PT",
       "birthYear": 2013,
       "referenceAge": 24,
       "attributes": {
@@ -408,7 +408,7 @@
       "firstName": "Kenji",
       "lastName": "Arakawa",
       "code": "ARA",
-      "countryCode": "JPN",
+      "countryCode": "JP",
       "birthYear": 2011,
       "referenceAge": 26,
       "attributes": {
@@ -434,7 +434,7 @@
       "firstName": "Ji-hoon",
       "lastName": "Park",
       "code": "PAR",
-      "countryCode": "KOR",
+      "countryCode": "KR",
       "birthYear": 2010,
       "referenceAge": 27,
       "attributes": {
@@ -460,7 +460,7 @@
       "firstName": "Daniel",
       "lastName": "Okafor",
       "code": "OKA",
-      "countryCode": "NGA",
+      "countryCode": "NG",
       "birthYear": 2012,
       "referenceAge": 25,
       "attributes": {
@@ -486,7 +486,7 @@
       "firstName": "Amara",
       "lastName": "Ndlovu",
       "code": "NDL",
-      "countryCode": "ZAF",
+      "countryCode": "ZA",
       "birthYear": 2013,
       "referenceAge": 24,
       "attributes": {
@@ -512,7 +512,7 @@
       "firstName": "Étienne",
       "lastName": "Moreau",
       "code": "MOR",
-      "countryCode": "FRA",
+      "countryCode": "FR",
       "birthYear": 2008,
       "referenceAge": 27,
       "attributes": {
@@ -538,7 +538,7 @@
       "firstName": "Luca",
       "lastName": "Moretti",
       "code": "MOR",
-      "countryCode": "SUI",
+      "countryCode": "CH",
       "birthYear": 2011,
       "referenceAge": 26,
       "attributes": {
@@ -590,7 +590,7 @@
       "firstName": "Diego",
       "lastName": "Navarro",
       "code": "NAV",
-      "countryCode": "MEX",
+      "countryCode": "MX",
       "birthYear": 2011,
       "referenceAge": 26,
       "attributes": {
@@ -616,7 +616,7 @@
       "firstName": "Arjun",
       "lastName": "Mehta",
       "code": "MEH",
-      "countryCode": "IND",
+      "countryCode": "IN",
       "birthYear": 2012,
       "referenceAge": 25,
       "attributes": {
@@ -642,7 +642,7 @@
       "firstName": "Youssef",
       "lastName": "El Amrani",
       "code": "ELA",
-      "countryCode": "MAR",
+      "countryCode": "MA",
       "birthYear": 2012,
       "referenceAge": 25,
       "attributes": {
@@ -668,7 +668,7 @@
       "firstName": "Gabriel",
       "lastName": "Costa",
       "code": "COS",
-      "countryCode": "ARG",
+      "countryCode": "AR",
       "birthYear": 2008,
       "referenceAge": 27,
       "attributes": {
@@ -694,7 +694,7 @@
       "firstName": "Oliver",
       "lastName": "Hayes",
       "code": "HAY",
-      "countryCode": "AUS",
+      "countryCode": "AU",
       "birthYear": 2007,
       "referenceAge": 27,
       "attributes": {
@@ -720,7 +720,7 @@
       "firstName": "Theo",
       "lastName": "van Dijk",
       "code": "VAN",
-      "countryCode": "NED",
+      "countryCode": "NL",
       "birthYear": 2006,
       "referenceAge": 27,
       "attributes": {
@@ -746,7 +746,7 @@
       "firstName": "Alexander",
       "lastName": "Petrov",
       "code": "PET",
-      "countryCode": "BUL",
+      "countryCode": "BG",
       "birthYear": 2007,
       "referenceAge": 27,
       "attributes": {
@@ -772,7 +772,7 @@
       "firstName": "Emil",
       "lastName": "Larsen",
       "code": "LAR",
-      "countryCode": "DEN",
+      "countryCode": "DK",
       "birthYear": 2014,
       "referenceAge": 23,
       "attributes": {
@@ -798,7 +798,7 @@
       "firstName": "Marco",
       "lastName": "Silva",
       "code": "SIL",
-      "countryCode": "URU",
+      "countryCode": "UY",
       "birthYear": 2015,
       "referenceAge": 22,
       "attributes": {
@@ -964,7 +964,7 @@
       "firstName": "Adrian",
       "lastName": "Voss",
       "code": "VOS",
-      "countryCode": "GER"
+      "countryCode": "DE"
     },
     {
       "catalogueId": 900001,
@@ -1087,7 +1087,7 @@
       "firstName": "Matteo",
       "lastName": "Bellandi",
       "code": "BEL",
-      "countryCode": "ITA"
+      "countryCode": "IT"
     },
     {
       "catalogueId": 900002,
@@ -1243,7 +1243,7 @@
       "firstName": "Elias",
       "lastName": "Nyström",
       "code": "NYS",
-      "countryCode": "SWE"
+      "countryCode": "SE"
     },
     {
       "catalogueId": 900003,
@@ -1489,7 +1489,7 @@
       "firstName": "Rafael",
       "lastName": "Azevedo",
       "code": "AZE",
-      "countryCode": "BRA"
+      "countryCode": "BR"
     },
     {
       "catalogueId": 900005,
@@ -1568,7 +1568,7 @@
       "firstName": "Lucas",
       "lastName": "Ferreira",
       "code": "FER",
-      "countryCode": "POR"
+      "countryCode": "PT"
     },
     {
       "catalogueId": 900006,
@@ -1680,7 +1680,7 @@
       "firstName": "Kenji",
       "lastName": "Arakawa",
       "code": "ARA",
-      "countryCode": "JPN"
+      "countryCode": "JP"
     },
     {
       "catalogueId": 900007,
@@ -1792,7 +1792,7 @@
       "firstName": "Ji-hoon",
       "lastName": "Park",
       "code": "PAR",
-      "countryCode": "KOR"
+      "countryCode": "KR"
     },
     {
       "catalogueId": 900008,
@@ -1893,7 +1893,7 @@
       "firstName": "Daniel",
       "lastName": "Okafor",
       "code": "OKA",
-      "countryCode": "NGA"
+      "countryCode": "NG"
     },
     {
       "catalogueId": 900009,
@@ -1961,7 +1961,7 @@
       "firstName": "Amara",
       "lastName": "Ndlovu",
       "code": "NDL",
-      "countryCode": "ZAF"
+      "countryCode": "ZA"
     },
     {
       "catalogueId": 900010,
@@ -2117,7 +2117,7 @@
       "firstName": "Étienne",
       "lastName": "Moreau",
       "code": "MOR",
-      "countryCode": "FRA"
+      "countryCode": "FR"
     },
     {
       "catalogueId": 900011,
@@ -2218,7 +2218,7 @@
       "firstName": "Luca",
       "lastName": "Moretti",
       "code": "MOR",
-      "countryCode": "SUI"
+      "countryCode": "CH"
     },
     {
       "catalogueId": 900012,
@@ -2442,7 +2442,7 @@
       "firstName": "Diego",
       "lastName": "Navarro",
       "code": "NAV",
-      "countryCode": "MEX"
+      "countryCode": "MX"
     },
     {
       "catalogueId": 900014,
@@ -2543,7 +2543,7 @@
       "firstName": "Arjun",
       "lastName": "Mehta",
       "code": "MEH",
-      "countryCode": "IND"
+      "countryCode": "IN"
     },
     {
       "catalogueId": 900015,
@@ -2622,7 +2622,7 @@
       "firstName": "Youssef",
       "lastName": "El Amrani",
       "code": "ELA",
-      "countryCode": "MAR"
+      "countryCode": "MA"
     },
     {
       "catalogueId": 900016,
@@ -2778,7 +2778,7 @@
       "firstName": "Gabriel",
       "lastName": "Costa",
       "code": "COS",
-      "countryCode": "ARG"
+      "countryCode": "AR"
     },
     {
       "catalogueId": 900017,
@@ -2923,7 +2923,7 @@
       "firstName": "Oliver",
       "lastName": "Hayes",
       "code": "HAY",
-      "countryCode": "AUS"
+      "countryCode": "AU"
     },
     {
       "catalogueId": 900018,
@@ -3079,7 +3079,7 @@
       "firstName": "Theo",
       "lastName": "van Dijk",
       "code": "VAN",
-      "countryCode": "NED"
+      "countryCode": "NL"
     },
     {
       "catalogueId": 900019,
@@ -3224,7 +3224,7 @@
       "firstName": "Alexander",
       "lastName": "Petrov",
       "code": "PET",
-      "countryCode": "BUL"
+      "countryCode": "BG"
     },
     {
       "catalogueId": 900020,
@@ -3292,7 +3292,7 @@
       "firstName": "Emil",
       "lastName": "Larsen",
       "code": "LAR",
-      "countryCode": "DEN"
+      "countryCode": "DK"
     },
     {
       "catalogueId": 900021,
@@ -3355,23 +3355,12 @@
           "poles": 0,
           "fastestLaps": 0,
           "teamId": 111
-        },
-        {
-          "year": 2035,
-          "races": 14,
-          "position": 1,
-          "points": 254,
-          "wins": 3,
-          "podiums": 4,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 111
         }
       ],
       "firstName": "Marco",
       "lastName": "Silva",
       "code": "SIL",
-      "countryCode": "URU"
+      "countryCode": "UY"
     }
   ],
   "historyNotes": "Fictional career histories, with a deliberate mix of direct Formula B entries and Formula C-to-B progressions. Past-season rows omit category because the repository's current validator rejects that property; category is inferred from teamId. These are worldbuilding and balancing data, not real-world results."
