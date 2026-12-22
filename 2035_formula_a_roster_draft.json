@@ -38,11 +38,6 @@
         "power": 79,
         "deployment": 81,
         "reliability": 84
-      },
-      "mclovin-power": {
-        "power": 83,
-        "deployment": 82,
-        "reliability": 85
       }
     },
     "teams": [
@@ -84,7 +79,7 @@
       },
       {
         "id": 4,
-        "engineId": "mclovin-power",
+        "engineId": "hondo-power",
         "colors": {
           "primary": "#FF8700",
           "secondary": "#1B1F29"
@@ -557,7 +552,7 @@
       "preferredCarStyle": -2,
       "ambition": 82,
       "traits": [],
-      "debutYear": 2027
+      "debutYear": 2029
     },
     {
       "id": 900012,
@@ -2193,10 +2188,10 @@
       "traits": [],
       "pastSeasons": [
         {
-          "year": 2027,
+          "year": 2029,
           "races": 14,
           "position": 6,
-          "points": 135,
+          "points": 140,
           "wins": 1,
           "podiums": 5,
           "poles": 2,
@@ -2204,10 +2199,10 @@
           "teamId": 108
         },
         {
-          "year": 2028,
+          "year": 2030,
           "races": 14,
           "position": 9,
-          "points": 65,
+          "points": 70,
           "wins": 0,
           "podiums": 2,
           "poles": 0,
@@ -2215,47 +2210,25 @@
           "teamId": 108
         },
         {
-          "year": 2029,
+          "year": 2031,
           "races": 14,
           "position": 2,
-          "points": 230,
-          "wins": 4,
+          "points": 210,
+          "wins": 5,
           "podiums": 9,
           "poles": 5,
           "fastestLaps": 3,
           "teamId": 108
         },
         {
-          "year": 2030,
+          "year": 2032,
           "races": 14,
           "position": 5,
-          "points": 150,
+          "points": 155,
           "wins": 2,
           "podiums": 6,
           "poles": 2,
           "fastestLaps": 2,
-          "teamId": 108
-        },
-        {
-          "year": 2031,
-          "races": 14,
-          "position": 8,
-          "points": 80,
-          "wins": 1,
-          "podiums": 3,
-          "poles": 1,
-          "fastestLaps": 1,
-          "teamId": 108
-        },
-        {
-          "year": 2032,
-          "races": 14,
-          "position": 1,
-          "points": 255,
-          "wins": 6,
-          "podiums": 10,
-          "poles": 6,
-          "fastestLaps": 4,
           "teamId": 108
         },
         {
@@ -3495,5 +3468,6 @@
       "countryCode": "UY"
     }
   ],
-  "historyNotes": "Fictional histories mix direct Formula B entry with Formula C-to-B progression. The final pre-career season position is fixed to the profile's 2034 Formula A standing where applicable; rookies have feeder-series results through 2034. Season lengths and results are series-appropriate. Rows omit category because the repository's current validator rejects that property; series is inferred from teamId."
+  "historyNotes": "Fictional histories mix direct Formula B entry with Formula C-to-B progression. The final pre-career season position is fixed to the profile's 2034 Formula A standing where applicable; rookies have feeder-series results through 2034. Season lengths and results are series-appropriate. Rows omit category because the repository's current validator rejects that property; series is inferred from teamId.",
+  "engineConstraintNote": "McLaren is assigned Honda to preserve the user's supplier choice. The modding guide also describes catalogue team id 4 (McLovin, renamed McLaren by customization) as works-only for mclovin-power, while the repository report/reference seed describe the current team-4 entry using Mercury. This discrepancy must be resolved against the in-game importer before final seed assembly; this draft deliberately does not silently override the user's Honda choice."
 }
