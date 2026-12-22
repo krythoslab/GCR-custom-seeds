@@ -564,7 +564,7 @@
       "firstName": "Santiago",
       "lastName": "Valdés",
       "code": "VAL",
-      "countryCode": "CHI",
+      "countryCode": "CL",
       "birthYear": 2010,
       "referenceAge": 27,
       "attributes": {
@@ -996,28 +996,6 @@
       "traits": [],
       "pastSeasons": [
         {
-          "year": 2025,
-          "races": 10,
-          "position": 4,
-          "points": 142,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 0,
-          "fastestLaps": 1,
-          "teamId": 201
-        },
-        {
-          "year": 2026,
-          "races": 10,
-          "position": 5,
-          "points": 125,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 201
-        },
-        {
           "year": 2027,
           "races": 14,
           "position": 3,
@@ -1147,17 +1125,6 @@
           "points": 128,
           "wins": 0,
           "podiums": 3,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 203
-        },
-        {
-          "year": 2024,
-          "races": 10,
-          "position": 6,
-          "points": 111,
-          "wins": 0,
-          "podiums": 1,
           "poles": 0,
           "fastestLaps": 0,
           "teamId": 203
@@ -1307,28 +1274,6 @@
       "number": 12,
       "traits": [],
       "pastSeasons": [
-        {
-          "year": 2026,
-          "races": 10,
-          "position": 2,
-          "points": 182,
-          "wins": 2,
-          "podiums": 3,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 204
-        },
-        {
-          "year": 2027,
-          "races": 10,
-          "position": 3,
-          "points": 165,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 204
-        },
         {
           "year": 2028,
           "races": 14,
@@ -1576,28 +1521,6 @@
       "traits": [],
       "pastSeasons": [
         {
-          "year": 2029,
-          "races": 10,
-          "position": 2,
-          "points": 176,
-          "wins": 2,
-          "podiums": 3,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 206
-        },
-        {
-          "year": 2030,
-          "races": 10,
-          "position": 3,
-          "points": 159,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 206
-        },
-        {
           "year": 2031,
           "races": 14,
           "position": 7,
@@ -1789,28 +1712,6 @@
       "traits": [],
       "pastSeasons": [
         {
-          "year": 2026,
-          "races": 10,
-          "position": 5,
-          "points": 131,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 208
-        },
-        {
-          "year": 2027,
-          "races": 10,
-          "position": 6,
-          "points": 114,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 208
-        },
-        {
           "year": 2028,
           "races": 14,
           "position": 4,
@@ -1934,17 +1835,6 @@
           "teamId": 209
         },
         {
-          "year": 2029,
-          "races": 10,
-          "position": 2,
-          "points": 173,
-          "wins": 2,
-          "podiums": 3,
-          "poles": 1,
-          "fastestLaps": 1,
-          "teamId": 209
-        },
-        {
           "year": 2030,
           "races": 14,
           "position": 1,
@@ -2034,28 +1924,6 @@
       "number": 77,
       "traits": [],
       "pastSeasons": [
-        {
-          "year": 2030,
-          "races": 10,
-          "position": 6,
-          "points": 108,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 207
-        },
-        {
-          "year": 2031,
-          "races": 10,
-          "position": 7,
-          "points": 91,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 207
-        },
         {
           "year": 2032,
           "races": 14,
@@ -2281,28 +2149,6 @@
       "traits": [],
       "pastSeasons": [
         {
-          "year": 2027,
-          "races": 10,
-          "position": 9,
-          "points": 63,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 201
-        },
-        {
-          "year": 2028,
-          "races": 10,
-          "position": 1,
-          "points": 199,
-          "wins": 3,
-          "podiums": 3,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 201
-        },
-        {
           "year": 2029,
           "races": 14,
           "position": 5,
@@ -2495,7 +2341,7 @@
       "firstName": "Santiago",
       "lastName": "Valdés",
       "code": "VAL",
-      "countryCode": "CHI"
+      "countryCode": "CL"
     },
     {
       "catalogueId": 900013,
@@ -2526,28 +2372,6 @@
       "number": 30,
       "traits": [],
       "pastSeasons": [
-        {
-          "year": 2027,
-          "races": 10,
-          "position": 6,
-          "points": 108,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 204
-        },
-        {
-          "year": 2028,
-          "races": 10,
-          "position": 7,
-          "points": 91,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 204
-        },
         {
           "year": 2029,
           "races": 14,
@@ -2661,17 +2485,6 @@
           "teamId": 205
         },
         {
-          "year": 2029,
-          "races": 10,
-          "position": 2,
-          "points": 179,
-          "wins": 2,
-          "podiums": 3,
-          "poles": 1,
-          "fastestLaps": 1,
-          "teamId": 205
-        },
-        {
           "year": 2030,
           "races": 14,
           "position": 1,
@@ -2761,28 +2574,6 @@
       "number": 11,
       "traits": [],
       "pastSeasons": [
-        {
-          "year": 2029,
-          "races": 10,
-          "position": 5,
-          "points": 131,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 206
-        },
-        {
-          "year": 2030,
-          "races": 10,
-          "position": 6,
-          "points": 114,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 206
-        },
         {
           "year": 2031,
           "races": 14,
@@ -3019,28 +2810,6 @@
       "traits": [],
       "pastSeasons": [
         {
-          "year": 2023,
-          "races": 10,
-          "position": 5,
-          "points": 125,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 208
-        },
-        {
-          "year": 2024,
-          "races": 10,
-          "position": 6,
-          "points": 108,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 208
-        },
-        {
           "year": 2025,
           "races": 14,
           "position": 1,
@@ -3197,17 +2966,6 @@
           "teamId": 209
         },
         {
-          "year": 2024,
-          "races": 10,
-          "position": 9,
-          "points": 60,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "fastestLaps": 0,
-          "teamId": 209
-        },
-        {
           "year": 2025,
           "races": 14,
           "position": 6,
@@ -3352,28 +3110,6 @@
       "number": 9,
       "traits": [],
       "pastSeasons": [
-        {
-          "year": 2023,
-          "races": 10,
-          "position": 2,
-          "points": 182,
-          "wins": 2,
-          "podiums": 3,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 207
-        },
-        {
-          "year": 2024,
-          "races": 10,
-          "position": 3,
-          "points": 165,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 2,
-          "fastestLaps": 1,
-          "teamId": 207
-        },
         {
           "year": 2025,
           "races": 14,
@@ -3520,28 +3256,6 @@
       "traits": [],
       "pastSeasons": [
         {
-          "year": 2030,
-          "races": 10,
-          "position": 3,
-          "points": 156,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 1,
-          "fastestLaps": 1,
-          "teamId": 202
-        },
-        {
-          "year": 2031,
-          "races": 10,
-          "position": 4,
-          "points": 139,
-          "wins": 0,
-          "podiums": 3,
-          "poles": 0,
-          "fastestLaps": 1,
-          "teamId": 202
-        },
-        {
           "year": 2032,
           "races": 14,
           "position": 3,
@@ -3660,5 +3374,5 @@
       "countryCode": "URU"
     }
   ],
-  "historyNotes": "pastSeasons rows intentionally omit category because the repository validator rejects that property; Formula B/C/FA category is inferred from teamId. Histories are fictional worldbuilding and balance data, not real-world results."
+  "historyNotes": "Fictional career histories, with a deliberate mix of direct Formula B entries and Formula C-to-B progressions. Past-season rows omit category because the repository's current validator rejects that property; category is inferred from teamId. These are worldbuilding and balancing data, not real-world results."
 }
