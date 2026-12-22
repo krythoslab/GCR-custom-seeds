@@ -147,50 +147,50 @@
         },
         {
           "id": 2303,
-          "name": "AIX Racing",
-          "countryCode": "AE",
+          "name": "Jenzer Motorsport",
+          "countryCode": "CH",
           "colors": {
-            "primary": "#202020",
-            "secondary": "#D4AF37"
+            "primary": "#D71920",
+            "secondary": "#202020"
           },
           "driverCount": 3
         },
         {
           "id": 2304,
-          "name": "Campos Racing",
-          "countryCode": "ES",
+          "name": "Carlin",
+          "countryCode": "GB",
           "colors": {
-            "primary": "#1F5CA8",
+            "primary": "#1B3F8B",
             "secondary": "#FFFFFF"
           },
           "driverCount": 3
         },
         {
           "id": 2305,
-          "name": "Hitech TGR",
-          "countryCode": "GB",
+          "name": "ART Grand Prix",
+          "countryCode": "FR",
           "colors": {
-            "primary": "#1D3D8F",
+            "primary": "#2458A6",
             "secondary": "#E5F0FF"
           },
           "driverCount": 3
         },
         {
           "id": 2306,
-          "name": "MP Motorsport",
-          "countryCode": "NL",
+          "name": "Lotus",
+          "countryCode": "GB",
           "colors": {
-            "primary": "#F47B20",
-            "secondary": "#111111"
+            "primary": "#006B3C",
+            "secondary": "#D4AF37"
           },
           "driverCount": 3
         },
         {
           "id": 2307,
-          "name": "PREMA Racing",
-          "countryCode": "IT",
+          "name": "MW Arden",
+          "countryCode": "GB",
           "colors": {
-            "primary": "#D71920",
+            "primary": "#C8102E",
             "secondary": "#FFFFFF"
           },
           "driverCount": 3
@@ -207,21 +207,21 @@
         },
         {
           "id": 2309,
-          "name": "Van Amersfoort Racing",
-          "countryCode": "NL",
+          "name": "Koiranen GP",
+          "countryCode": "FI",
           "colors": {
-            "primary": "#E30613",
+            "primary": "#1B4F9C",
             "secondary": "#FFFFFF"
           },
           "driverCount": 3
         },
         {
           "id": 2310,
-          "name": "ART Grand Prix",
-          "countryCode": "FR",
+          "name": "Rapax",
+          "countryCode": "IT",
           "colors": {
-            "primary": "#2458A6",
-            "secondary": "#E5F0FF"
+            "primary": "#263B73",
+            "secondary": "#FFFFFF"
           },
           "driverCount": 3
         }
@@ -3946,9 +3946,10 @@
   "notes": [
     "All 52 feeder drivers are newly created original identities; no 2026 Formula B/C driver is retained.",
     "Lando Fusion and Verstappen Racing are present in both feeder championships.",
-    "F2 returnees have two prior FB seasons; F2 rookies have two FC seasons. F3 entrants are marked rookie.",
     "History rows use documented fields only; no category field is added. All histories end before 2035.",
     "The approved 2035 F2 grid has 11 teams: Lando Fusion, Verstappen Racing, Racing Engineering, iSport International, Campos Racing, Barwa Addax Team, Trident, DAMS, Rapax Team, Manor Motorsport, and Arden International.",
-    "F2 driver pairings are assigned in the team order above; all 22 start with 10 Super Licence points."
+    "F2 driver pairings are assigned in the team order above; all 22 start with 10 Super Licence points.",
+    "The approved 2035 F3 grid has 10 teams: Lando Fusion, Verstappen Racing, Jenzer Motorsport, Carlin, ART Grand Prix, Lotus, MW Arden, Trident, Koiranen GP, and Rapax.",
+    "F3 driver groups remain assigned by team order; all 30 start with 5 Super Licence points."
   ]
 }
