@@ -33,16 +33,26 @@
         },
         {
           "id": 1303,
-          "name": "ART Grand Prix",
-          "countryCode": "FR",
+          "name": "Racing Engineering",
+          "countryCode": "ES",
           "colors": {
-            "primary": "#2458A6",
-            "secondary": "#E5F0FF"
+            "primary": "#003A70",
+            "secondary": "#FFFFFF"
           },
           "driverCount": 2
         },
         {
           "id": 1304,
+          "name": "iSport International",
+          "countryCode": "GB",
+          "colors": {
+            "primary": "#1B365D",
+            "secondary": "#E5B323"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 1305,
           "name": "Campos Racing",
           "countryCode": "ES",
           "colors": {
@@ -52,8 +62,28 @@
           "driverCount": 2
         },
         {
-          "id": 1305,
-          "name": "DAMS Lucas Oil",
+          "id": 1306,
+          "name": "Barwa Addax Team",
+          "countryCode": "ES",
+          "colors": {
+            "primary": "#D71920",
+            "secondary": "#FFFFFF"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 1307,
+          "name": "Trident",
+          "countryCode": "IT",
+          "colors": {
+            "primary": "#202020",
+            "secondary": "#9DCE58"
+          },
+          "driverCount": 2
+        },
+        {
+          "id": 1308,
+          "name": "DAMS",
           "countryCode": "FR",
           "colors": {
             "primary": "#D62828",
@@ -62,62 +92,32 @@
           "driverCount": 2
         },
         {
-          "id": 1306,
-          "name": "Hitech TGR",
-          "countryCode": "GB",
-          "colors": {
-            "primary": "#1D3D8F",
-            "secondary": "#E5F0FF"
-          },
-          "driverCount": 2
-        },
-        {
-          "id": 1307,
-          "name": "Invicta Racing",
-          "countryCode": "GB",
-          "colors": {
-            "primary": "#D4B15A",
-            "secondary": "#111111"
-          },
-          "driverCount": 2
-        },
-        {
-          "id": 1308,
-          "name": "MP Motorsport",
-          "countryCode": "NL",
-          "colors": {
-            "primary": "#F47B20",
-            "secondary": "#111111"
-          },
-          "driverCount": 2
-        },
-        {
           "id": 1309,
-          "name": "PREMA Racing",
+          "name": "Rapax Team",
           "countryCode": "IT",
           "colors": {
-            "primary": "#D71920",
+            "primary": "#263B73",
             "secondary": "#FFFFFF"
           },
           "driverCount": 2
         },
         {
           "id": 1310,
-          "name": "Rodin Motorsport",
-          "countryCode": "NZ",
+          "name": "Manor Motorsport",
+          "countryCode": "GB",
           "colors": {
-            "primary": "#2458A6",
+            "primary": "#C8102E",
             "secondary": "#FFFFFF"
           },
           "driverCount": 2
         },
         {
           "id": 1311,
-          "name": "Trident",
-          "countryCode": "IT",
+          "name": "Arden International",
+          "countryCode": "GB",
           "colors": {
-            "primary": "#202020",
-            "secondary": "#9DCE58"
+            "primary": "#E31B23",
+            "secondary": "#111111"
           },
           "driverCount": 2
         }
@@ -3946,8 +3946,9 @@
   "notes": [
     "All 52 feeder drivers are newly created original identities; no 2026 Formula B/C driver is retained.",
     "Lando Fusion and Verstappen Racing are present in both feeder championships.",
-    "F2 has 11 teams with two seats each; F3 has 10 teams with three seats each.",
     "F2 returnees have two prior FB seasons; F2 rookies have two FC seasons. F3 entrants are marked rookie.",
-    "History rows use documented fields only; no category field is added. All histories end before 2035."
+    "History rows use documented fields only; no category field is added. All histories end before 2035.",
+    "The approved 2035 F2 grid has 11 teams: Lando Fusion, Verstappen Racing, Racing Engineering, iSport International, Campos Racing, Barwa Addax Team, Trident, DAMS, Rapax Team, Manor Motorsport, and Arden International.",
+    "F2 driver pairings are assigned in the team order above; all 22 start with 10 Super Licence points."
   ]
 }
