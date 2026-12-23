@@ -6,18 +6,18 @@
   "career": {
     "startYear": 2035,
     "summary": {
-      "currentChampionDriverId": 7,
+      "currentChampionDriverId": 900002,
       "bestDriverIds": [
-        7,
-        1,
-        8,
-        6
+        900002,
+        900006,
+        900019,
+        900010
       ],
       "bestTeamIds": [
-        4,
+        52,
         3,
-        1,
-        2
+        5,
+        10
       ]
     },
     "calendar": [
