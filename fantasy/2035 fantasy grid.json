@@ -205,10 +205,10 @@
         }
       },
       "engine": {
-        "architecture": "V6",
-        "technology": "TURBO",
-        "fuel": "SUSTAINABLE_FUEL",
-        "electrification": "HYBRID_50"
+        "architecture": "V8",
+        "technology": "NATURALLY_ASPIRATED",
+        "fuel": "SYNTHETIC_FUEL",
+        "electrification": "HYBRID_30"
       },
       "performanceModel": {
         "engineImportance": 1
@@ -223,11 +223,11 @@
         "gearbox": 4
       },
       "car": {
-        "minimumWeightKg": 768
+        "minimumWeightKg": 750
       },
       "budgetCapMEur": 160,
       "aero": {
-        "dirtyAirSeverity": 0.65
+        "dirtyAirSeverity": 0.45
       },
       "tyres": {
         "tyreCatalog": "MODERN",
