@@ -7,7 +7,7 @@
     "deployment": 80,
     "reliability": 84
   },
-  "juniorEngineManufacturerNote": "Mecachrome as requested; the documented schema field stores the junior supplier's performance ratings, not a supplier ID.",
+  "juniorEngineManufacturerNote": "Mitsubishi Motorsports is the fictional shared supplier identity for Formula B and Formula C. The documented seed field stores only shared junior-engine performance ratings, not a supplier ID.",
   "feeder": {
     "FB": {
       "teams": [
@@ -3951,5 +3951,6 @@
     "F2 driver pairings are assigned in the team order above; all 22 start with 10 Super Licence points.",
     "The approved 2035 F3 grid has 10 teams: Lando Fusion, Verstappen Racing, Jenzer Motorsport, Carlin, ART Grand Prix, Lotus, MW Arden, Trident, Koiranen GP, and Rapax.",
     "F3 driver groups remain assigned by team order; all 30 start with 5 Super Licence points."
-  ]
+  ],
+  "juniorTeamStatsNote": "Formula B and Formula C teams are equal in configurable team performance: the documented junior-team schema supports only id, name, countryCode, colors, and driverCount, with no team performance-stat fields. No unsupported stats are added."
 }
