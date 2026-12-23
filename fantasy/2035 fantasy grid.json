@@ -9669,8 +9669,8 @@
         "id": 5,
         "engineId": "hondo-power",
         "colors": {
-          "primary": "#6A1B9A",
-          "secondary": "#F2C94C"
+          "primary": "#229971",
+          "secondary": "#0B0C0F"
         },
         "car": {
           "mechanicalGrip": 77,
