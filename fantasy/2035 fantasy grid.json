@@ -192,14 +192,14 @@
     ],
     "regulations": {
       "qualifyingFormat": "KNOCKOUT_15_10",
-      "sprintFormat": "TWO_QUALIS",
+      "sprintFormat": "ONE_QUALI_REVERSE_TOP10",
       "sprintScheduleMode": "FIXED_COUNT",
-      "mainRacePointsSystem": "TOP10_STANDARD",
+      "mainRacePointsSystem": "TOP10_WINNER_HEAVY",
       "sprintPointsSystem": "TOP8_STANDARD",
       "driverNumberSystem": "DRIVER_CHOICE",
       "summerBreak": "OFF",
       "qualifying": {
-        "polePositionPoints": 0
+        "polePositionPoints": 1
       },
       "juniorSeries": {
         "FB": {
@@ -208,7 +208,7 @@
         },
         "FC": {
           "qualifyingFormat": "OPEN_20_MIN",
-          "sprintFormat": "ONE_QUALI_REVERSE_TOP12"
+          "sprintFormat": "ONE_QUALI_REVERSE_TOP10"
         }
       },
       "engine": {
@@ -223,7 +223,7 @@
       "engineDevelopmentMode": "ADUO",
       "aduoPowerDeficitThreshold": 0.05,
       "aduoMetric": "POWER",
-      "aduoFreeUpgrade": "DEPLOYMENT",
+      "aduoFreeUpgrade": "POWER",
       "powerUnitComponents": {
         "engine": 4,
         "ers": 4,
@@ -241,7 +241,7 @@
         "compoundsPerWeekend": 3,
         "minimumCompoundsInRace": 2,
         "allocationMode": "SOFT_ORIENTED",
-        "compoundWearSpread": "BALANCED",
+        "compoundWearSpread": "WIDE",
         "degradationLevel": "STANDARD"
       },
       "race": {
@@ -250,7 +250,7 @@
         "fuelTankSize": "STANDARD",
         "batteryCapacity": "STANDARD",
         "virtualSafetyCarMode": "ON",
-        "aeroOvertakeAid": "NONE",
+        "aeroOvertakeAid": "DRS",
         "powerOvertakeAid": "OVERTAKE_MODE"
       }
     },
@@ -9615,7 +9615,7 @@
         "id": 2,
         "engineId": "burrari-engines",
         "colors": {
-          "primary": "#DC0000",
+          "primary": "#D50000",
           "secondary": "#FFFFFF"
         },
         "car": {
@@ -9633,8 +9633,8 @@
         "id": 3,
         "engineId": "mercury-dynamics",
         "colors": {
-          "primary": "#00A19B",
-          "secondary": "#FFFFFF"
+          "primary": "#00A6A6",
+          "secondary": "#071B2C"
         },
         "car": {
           "mechanicalGrip": 80,
@@ -9651,8 +9651,8 @@
         "id": 4,
         "engineId": "hondo-power",
         "colors": {
-          "primary": "#FF8700",
-          "secondary": "#1B1F29"
+          "primary": "#FF6B00",
+          "secondary": "#101820"
         },
         "car": {
           "mechanicalGrip": 79,
@@ -9669,8 +9669,8 @@
         "id": 5,
         "engineId": "hondo-power",
         "colors": {
-          "primary": "#006F62",
-          "secondary": "#FFFFFF"
+          "primary": "#6A1B9A",
+          "secondary": "#F2C94C"
         },
         "car": {
           "mechanicalGrip": 77,
@@ -9687,7 +9687,7 @@
         "id": 8,
         "engineId": "costworth-power",
         "colors": {
-          "primary": "#005AFF",
+          "primary": "#0057B8",
           "secondary": "#FFFFFF"
         },
         "car": {
@@ -9705,8 +9705,8 @@
         "id": 10,
         "engineId": "audas-power",
         "colors": {
-          "primary": "#E53226",
-          "secondary": "#C8D0D8"
+          "primary": "#E6C229",
+          "secondary": "#202020"
         },
         "car": {
           "mechanicalGrip": 79,
@@ -9723,7 +9723,7 @@
         "id": 34,
         "engineId": "hondo-power",
         "colors": {
-          "primary": "#008C45",
+          "primary": "#00A650",
           "secondary": "#FFFFFF"
         },
         "car": {
@@ -9741,8 +9741,8 @@
         "id": 35,
         "engineId": "costworth-power",
         "colors": {
-          "primary": "#006B3C",
-          "secondary": "#FFFFFF"
+          "primary": "#8A1538",
+          "secondary": "#F0E6D2"
         },
         "car": {
           "mechanicalGrip": 77,
@@ -9759,8 +9759,8 @@
         "id": 45,
         "engineId": "burrari-engines",
         "colors": {
-          "primary": "#F4C400",
-          "secondary": "#111111"
+          "primary": "#F2F2F2",
+          "secondary": "#151515"
         },
         "car": {
           "mechanicalGrip": 81,
@@ -9777,8 +9777,8 @@
         "id": 52,
         "engineId": "mercury-dynamics",
         "colors": {
-          "primary": "#003A70",
-          "secondary": "#FFFFFF"
+          "primary": "#6E7B8B",
+          "secondary": "#00D1FF"
         },
         "car": {
           "mechanicalGrip": 78,
@@ -9795,8 +9795,8 @@
         "id": 28,
         "engineId": "lowtus-power",
         "colors": {
-          "primary": "#006F3C",
-          "secondary": "#F4D000"
+          "primary": "#4B2E1F",
+          "secondary": "#D6B36A"
         },
         "car": {
           "mechanicalGrip": 80,
@@ -9819,8 +9819,8 @@
           "name": "Lando Fusion",
           "countryCode": "GB",
           "colors": {
-            "primary": "#FF8000",
-            "secondary": "#183B66"
+            "primary": "#DFFF00",
+            "secondary": "#0A1F44"
           },
           "driverCount": 2
         },
@@ -9829,8 +9829,8 @@
           "name": "Verstappen Racing",
           "countryCode": "NL",
           "colors": {
-            "primary": "#14213D",
-            "secondary": "#F36B21"
+            "primary": "#0050A4",
+            "secondary": "#D9E2EA"
           },
           "driverCount": 2
         },
@@ -9839,8 +9839,8 @@
           "name": "Racing Engineering",
           "countryCode": "ES",
           "colors": {
-            "primary": "#003A70",
-            "secondary": "#FFFFFF"
+            "primary": "#E31B23",
+            "secondary": "#F7D117"
           },
           "driverCount": 2
         },
@@ -9849,8 +9849,8 @@
           "name": "iSport International",
           "countryCode": "GB",
           "colors": {
-            "primary": "#1B365D",
-            "secondary": "#E5B323"
+            "primary": "#5C2D91",
+            "secondary": "#FFFFFF"
           },
           "driverCount": 2
         },
@@ -9859,8 +9859,8 @@
           "name": "Campos Racing",
           "countryCode": "ES",
           "colors": {
-            "primary": "#1F5CA8",
-            "secondary": "#FFFFFF"
+            "primary": "#969494",
+            "secondary": "#EFC100"
           },
           "driverCount": 2
         },
@@ -9869,8 +9869,8 @@
           "name": "Barwa Addax Team",
           "countryCode": "ES",
           "colors": {
-            "primary": "#D71920",
-            "secondary": "#FFFFFF"
+            "primary": "#00A6A6",
+            "secondary": "#102A43"
           },
           "driverCount": 2
         },
@@ -9889,8 +9889,8 @@
           "name": "DAMS",
           "countryCode": "FR",
           "colors": {
-            "primary": "#D62828",
-            "secondary": "#111111"
+            "primary": "#0693E3",
+            "secondary": "#0B1927"
           },
           "driverCount": 2
         },
@@ -9899,8 +9899,8 @@
           "name": "Rapax Team",
           "countryCode": "IT",
           "colors": {
-            "primary": "#263B73",
-            "secondary": "#FFFFFF"
+            "primary": "#6B8E23",
+            "secondary": "#F5F5DC"
           },
           "driverCount": 2
         },
@@ -9909,7 +9909,7 @@
           "name": "Manor Motorsport",
           "countryCode": "GB",
           "colors": {
-            "primary": "#C8102E",
+            "primary": "#006DC1",
             "secondary": "#FFFFFF"
           },
           "driverCount": 2
@@ -9919,7 +9919,7 @@
           "name": "Arden International",
           "countryCode": "GB",
           "colors": {
-            "primary": "#E31B23",
+            "primary": "#FF4F00",
             "secondary": "#111111"
           },
           "driverCount": 2
@@ -9933,8 +9933,8 @@
           "name": "Lando Fusion",
           "countryCode": "GB",
           "colors": {
-            "primary": "#FF8000",
-            "secondary": "#183B66"
+            "primary": "#DFFF00",
+            "secondary": "#0A1F44"
           },
           "driverCount": 3
         },
@@ -9943,8 +9943,8 @@
           "name": "Verstappen Racing",
           "countryCode": "NL",
           "colors": {
-            "primary": "#14213D",
-            "secondary": "#F36B21"
+            "primary": "#0050A4",
+            "secondary": "#D9E2EA"
           },
           "driverCount": 3
         },
@@ -9963,8 +9963,8 @@
           "name": "Carlin",
           "countryCode": "GB",
           "colors": {
-            "primary": "#1B3F8B",
-            "secondary": "#FFFFFF"
+            "primary": "#F4C542",
+            "secondary": "#102A43"
           },
           "driverCount": 3
         },
@@ -9973,8 +9973,8 @@
           "name": "ART Grand Prix",
           "countryCode": "FR",
           "colors": {
-            "primary": "#2458A6",
-            "secondary": "#E5F0FF"
+            "primary": "#000000",
+            "secondary": "#ED1C24"
           },
           "driverCount": 3
         },
@@ -9993,8 +9993,8 @@
           "name": "MW Arden",
           "countryCode": "GB",
           "colors": {
-            "primary": "#C8102E",
-            "secondary": "#FFFFFF"
+            "primary": "#8A1538",
+            "secondary": "#F5F5F5"
           },
           "driverCount": 3
         },
@@ -10003,8 +10003,8 @@
           "name": "Trident",
           "countryCode": "IT",
           "colors": {
-            "primary": "#202020",
-            "secondary": "#9DCE58"
+            "primary": "#5B2C83",
+            "secondary": "#F5F5F5"
           },
           "driverCount": 3
         },
@@ -10013,8 +10013,8 @@
           "name": "Koiranen GP",
           "countryCode": "FI",
           "colors": {
-            "primary": "#1B4F9C",
-            "secondary": "#FFFFFF"
+            "primary": "#00A6A6",
+            "secondary": "#101820"
           },
           "driverCount": 3
         },
@@ -10023,8 +10023,8 @@
           "name": "Rapax",
           "countryCode": "IT",
           "colors": {
-            "primary": "#263B73",
-            "secondary": "#FFFFFF"
+            "primary": "#6D597A",
+            "secondary": "#F2E9E4"
           },
           "driverCount": 3
         }
